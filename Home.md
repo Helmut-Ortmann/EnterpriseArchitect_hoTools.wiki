@@ -5,11 +5,11 @@ Welcome to the EnterpriseArchitect_hoTools wiki!
 hoTools is a graphical EA Addin to make work with EA easier. The main features are:
 
 
-| Name                  | Brief                             |
-|-----------------------|-----------------------------------|        
-| hoTools               | Assortment of tools               |
-| SQL Query             | Run SQL query, Insert,..          |
-| Script                | Run script on query Results       |
-| Search & Replace      | Search and Replace                |
+| Tool                  | Brief                             | Features                                                          |
+|-----------------------|-----------------------------------|-------------------------------------------------------------------|        
+| hoTools               | Assortment of tools               | LineStyle, Toolbar, Favorite, Navigate, Ports, Version Control,.. |
+| SQL Query             | Run SQL query, Insert,..          | Select, Insert, Update & Delete, Macros, Templates, Tab Editing,..|
+| Script                | Run script on query Results       | Run a vbScript, JScript, JavaScript on found query rows           |
+| Search & Replace      | Search and Replace                | Regular expression support                                        |
 
  
