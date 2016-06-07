@@ -14,7 +14,7 @@ as
 
 With hoTools Templates you get runnable SQL statements for almost every macro and major EA SQL task, just a few clicks!
 
-
+![](http://i.imgur.com/VDgkqKN.png)
 
 | Macro                       | Select            | Replaced by                                                    | Example                                              |
 |-----------------------------|-------------------|----------------------------------------------------------------|------------------------------------------------------|

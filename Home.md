@@ -14,6 +14,27 @@ hoTools is a graphical EA Addin to make work with EA easier. Many functions are 
 ![](http://i.imgur.com/IEqWlFq.png) ![](http://i.imgur.com/CDutaZc.png)
 ![](http://i.imgur.com/j6MIsal.png) ![](http://i.imgur.com/FVRCJcE.png)
 
+## Installation
+
+
+- hoTools.msi (just run, delete an old one)
+- Start, play and customize
+ - Settings General
+ - Settings Toolbar for Searches and Services
+ - Settings SQL and Scripts
+ - Settings Global Keys
+- Enjoy
+
+### Preconditions
+
+- Windows
+- .NET 4 or greatet
+- EA 9.0 or greater
+
+
+## Thanks a lot
+Thanks a lot to Geert Bellekens. I've got a lot of ideas and code from his great NAVIGATOR.
+
 
 
  
