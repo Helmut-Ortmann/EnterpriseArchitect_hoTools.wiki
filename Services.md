@@ -8,8 +8,13 @@ A service contains:
 * Name
 * Description which is used as Tooltip
 
+You can assign Services to:
+* Toolbar buttons (5 currently available)
+* Global Keys
+
 A lot of services are to special for general usage. Therefore only the most important Services are listed below. Feel free to explore them or make proposals for useful new services.
  
-| Name                           | Description              |
-|--------------------------------|--------------------------|
-| Add selected item to Favorite  |                          |
+| Name                           | Description                          |
+|--------------------------------|--------------------------------------|
+| Add selected item to Favorite  |                                      |
+| Checkin                        | Checkin package with Version Control |
