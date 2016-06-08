@@ -1,3 +1,4 @@
 ## EA SQL Templates
 
-EA Templates gives you an SQL in just a view clicks. 
+EA SQL Templates gives you an SQL in just a view clicks. 
+
