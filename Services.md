@@ -17,4 +17,5 @@ A lot of services are to special for general usage. Therefore only the most impo
 | Name                           | Description                          |
 |--------------------------------|--------------------------------------|
 | Add selected item to Favorite  |                                      |
-| Checkin                        | Checkin package with Version Control |
+| Check in                       | Checkin package with Version Control |
+| Check out                      | Checkin package with Version Control |
