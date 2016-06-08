@@ -7,3 +7,7 @@ Services are features you may use by:
 A service contains:
 * Name
 * Description which is used as Tooltip
+
+A lot of services are to special for general usage. Therefore only the most important Services are listed below. Feel free to explore them or make proposals for useful new services.
+ 
+^ Name  ^ Description              ^
