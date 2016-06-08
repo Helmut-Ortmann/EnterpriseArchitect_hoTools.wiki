@@ -20,3 +20,6 @@ A lot of services are to special for general usage. Therefore only the most impo
 | Check in                       | Checkin package with Version Control                              |
 | Check out                      | Checkin package with Version Control                              |
 | Check in with get latest       | It updates VC macros, usage in documentation for Version, user,.. |
+| Create Activity for operation  | Activity Diagram, Activity with parameters,..                     |
+| Handle embedded elements       | Like port (left, right, up, down,..)                              |
+| Show Favorites                 | Run EA Search to see all Favorites                                |
