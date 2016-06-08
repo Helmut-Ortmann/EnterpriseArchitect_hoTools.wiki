@@ -22,6 +22,7 @@ A lot of services are to special for general usage. Therefore only the most impo
 | Check in with get latest       | It updates VC macros, usage in documentation for Version, user,.. |
 | Create Activity for operation  | Activity Diagram, Activity with parameters,..                     |
 | Handle embedded elements       | Like port (left, right, up, down,..)                              |
+| Remove item from Favorite      | Remove selected item from Favorite                                |
 | Show Favorites                 | Run EA Search to see all Favorites                                |
 | Show Folder of (*.xml,code,..) | Select package                                                    |
 | Update Version Control State   | Update version Control state of selected package (recursive)      |                                                    |
