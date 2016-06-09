@@ -17,7 +17,7 @@ Example:
 
 
 
-**Run your your Script with the results of one of your SQL Queries**
+**Run your Script with the results of one of your SQL Queries**
 ![](http://i.imgur.com/AU40RPo.png)
 
 **Load Standard Scripts to get some experiences**
