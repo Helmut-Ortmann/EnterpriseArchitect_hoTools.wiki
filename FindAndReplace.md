@@ -19,13 +19,19 @@ You may choose in what fields to search:
 
 You may replace the found string by a 'Replace String' (replaced by).
 
-Procedure:
+### Procedure
+1. Define search and possible replace string and click **Find**
+2. See count of found items
+3. If you want to see the details click **Show**
+4. See the details, replace, edit, store,..
 
 
 
-**Find & Replace**
+### Find & Replace
 ![](http://i.imgur.com/6TpwLki.png)
 
-**Find & Replace after Click on Find**
+### Find & Replace after Click on Find
+![](http://i.imgur.com/XGGUd7G.png)
 
-**Find & Replace after 
+### Find & Replace after 
+![](http://i.imgur.com/Q0im93c.png)
