@@ -13,7 +13,7 @@ Example:
 - Make a short Query (templates obey to Script rules)
   - Column 1: AS CLASSGUID (ea_guid)
   - Column 2: AS CLASSTYPE (object_type, diagram_type, 'Package', 'Attribute', 'Operation')
-- Run Script or Run Scripot with ask for every found row (whether to execute, skip or break)
+- Run Script or Run Script with ask for every found row (whether to execute, skip or break)
 
 
 
