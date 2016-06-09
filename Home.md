@@ -7,7 +7,7 @@ hoTools is a graphical EA Addin to make work with EA easier. Many functions are 
 |-----------------------|-----------------------------------|-------------------------------------------------------------------|        
 | hoTools               | Assortment of tools               | LineStyle, Toolbar, global Keys, Favorites, Navigate, Ports, Version Control, Quick Search.. |
 | [[SQL|sql]]             | Run SQL           | Select, Insert, Update & Delete, Macros, Templates, Tab Editing,..|
-| Script                | Run script on query results       | Run a vbScript, JScript, JavaScript on found query rows           |
+| [[Script|scripts]]                | Run script on query results       | Run a vbScript, JScript, JavaScript on found query rows           |
 | Search & Replace      | Search and Replace                | Regular expression support                                        |
 | General               | Configurable, Tooltips,..         | Configure Toolbar, global Keys, Quick Search, GUI content, ..     |
 
