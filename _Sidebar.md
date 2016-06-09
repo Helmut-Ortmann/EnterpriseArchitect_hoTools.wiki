@@ -11,6 +11,7 @@
 * [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL)
 * [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Script)
 * [Find&Replace](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindAndReplace)
+   * [Edit Item](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EditFoundItem)
 * References
  * [SQL Macros](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlMacros)
  * [SQL Templates](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlTemplates)
