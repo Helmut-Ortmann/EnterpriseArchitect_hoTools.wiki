@@ -19,10 +19,13 @@ You may choose in what fields to search:
 
 You may replace the found string by a 'Replace String' (replaced by).
 
-The following strategies to find and replace exists:
-- Found items in an separate Window
-- All at once
+Procedure:
+
 
 
 **Find & Replace**
 ![](http://i.imgur.com/6TpwLki.png)
+
+**Find & Replace after Click on Find**
+
+**Find & Replace after 
