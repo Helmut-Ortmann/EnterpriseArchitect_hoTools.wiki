@@ -6,6 +6,7 @@ Your Favorites:
 - Element
 - Operation
 - Attribut
+
 one click away.
 
 ![](http://i.imgur.com/gI4TAeI.png)
@@ -16,6 +17,8 @@ Handle your Favorites by one click:
 - 'F' Show all Favorites in EA Search Window
 
 ### Display Favorites
+
+Click on 'F' and you see your Favorites in the EA Model Search Window.
 
 ![](http://i.imgur.com/IOsQTfi.png)
 
