@@ -30,8 +30,12 @@ You may replace the found string by a 'Replace String' (replaced by).
 ### Find & Replace
 ![](http://i.imgur.com/6TpwLki.png)
 
+Define the search criteria and click find.
+
 ### Find & Replace after Click on Find
 ![](http://i.imgur.com/XGGUd7G.png)
 
 ### Find & Replace after 
 ![](http://i.imgur.com/Q0im93c.png)
+
+Just edit the text. Find parts are yellow.
