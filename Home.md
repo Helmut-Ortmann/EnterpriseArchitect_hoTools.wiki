@@ -5,7 +5,7 @@ hoTools is a graphical EA Addin to make work with EA easier. Many functions are 
 
 | Tool                  | Brief                             | Features                                                          |
 |-----------------------|-----------------------------------|-------------------------------------------------------------------|        
-| [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools)               | Assortment of tools               | LineStyle, Toolbar, global Keys, Favorites, Navigate, Ports, Version Control, Quick Search.. |
+| [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools)               | Assortment of tools               | [Linestyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LineStyle), Toolbar, global Keys, Favorites, Navigate, Ports, Version Control, Quick Search.. |
 | [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/sql)                  | Run SQL                           | Select, Insert, Update & Delete, Macros, Templates, Tab Editing,..|
 | [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts)                | Run script on query results       | Run a vbScript, JScript, JavaScript on found query rows           |
 | [Find & Replace](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts)      | Find and Replace                | Regular expression support                                        |

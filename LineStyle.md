@@ -1,9 +1,10 @@
 ## Set Linestyle 
 
-Set the linestyle of selected diagram
+Set the linestyle of selected diagram elements
 
 - Connector (only the connector)
-- Elements (all incoming and outgoing connectors)
+- Elements (all incoming and outgoing connectors of the element)
+- None/nothing All Elements of Diagram
 
 Possible Styles
 - LV Lateral Vertical
@@ -15,7 +16,7 @@ Possible Styles
 - C  Custom
 - D  Direct
 - A  Automatic
-- B  Bezier
+- B  Bezier (EA supports Bezier only for a subset of Diagrams, Statemachine,..)
 
 
 ![](http://i.imgur.com/ZXtyfUk.png)
