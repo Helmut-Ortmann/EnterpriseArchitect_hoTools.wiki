@@ -1,25 +1,35 @@
-## Settings for Toolbars and Services
+## Settings for Toolbars with EA Searches and hoTools Services
 
 Toolbar for one Click:
-- Service
-   - Check in
-   - Check out
-   - Favorite
-   - and a lot more
-- Search
+
+- EA Search (all EA Searches, standard, MDG,..)
    - My Modules
    - My Dokumentation
-   - With your ToolTip
-
-You can define the string to visualize on the Toolbar like CI,CO,Mod, Doc.
- 
+   - Specify:
+     - Button Text to show on Toolbar 
+     - The Search Name (has to exists, currently no check)
+     - <Search Term> to run the EA Search
+     - A Tool to show
+- [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) (in hoTools implemented because of usage in projects)
+   - Check in
+   - Check out
+   - Favorite (show, add, remove)
+   - and a lot more
+   - Specify:
+     - Enter Button Text to show on Toolbar
+     - Choose [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) from the available [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Servicess).
 
 
 **Settings Toolbar:**
 ![](http://i.imgur.com/tmAuAIs.png)
 
-**Toolbar Example with Help Text**
-![](http://i.imgur.com/SlFKiLt.png)
+**Toolbar Examples with Help Text**
+
+
+*** Example EA Searches ***
+![](http://i.imgur.com/SKbaNBd.png)
+*** Example Service ***
+![](http://i.imgur.com/o2JJ88C.png)
 
 
 
