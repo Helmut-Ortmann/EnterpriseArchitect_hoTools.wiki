@@ -4,6 +4,7 @@
  * [Menu VC](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/VcAndSvn)
  * [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/GlobalKeys) 
  * [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar)  
+ * [Quick Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/QuickSearch)
  * [Linestyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LineStyle)
  * [Favorite](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Favorite)    
  * [Port](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Port-features)  
@@ -21,7 +22,8 @@
 * References
  * [SQL Macros](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlMacros)
  * [SQL Templates](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlTemplates)
- * [SQL Error](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlError)  
+ * [SQL Error](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlError)
+ * [Generate Activity](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ActivityFromOperation)  
  * [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
  * [Show Folder](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowFolder)
  * [Show Specifications](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowSpecifications)
