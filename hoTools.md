@@ -1,10 +1,10 @@
-## hoTools
+## hoTools Assortment of tools
 
-hoTtols offers you the following different tools. 
-- Toolbar Search
-- Toolbar Service
+hoTools offers you the following different tools. 
+- [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar) EA Searches
+- [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar) hoTools Services
 - Quick Search (here 'Simple')
-- Linestyle
+- [Linestyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LineStyle)
 - Conveyed Items
 - Favorites (+,-, F=Find)
 - Advanced Features
