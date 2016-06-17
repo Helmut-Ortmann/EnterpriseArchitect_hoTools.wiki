@@ -1,9 +1,5 @@
 ## Settings Default Linestyle
 
-hoTools shows you what you needs to analyse what happens by:
-- Show the last error
-- Show the last SQL hoTools send to your database
-- When the error occurs or
-- Via Menu 
+You can set the default line style for diagram types.
 
-![](http://i.imgur.com/nOQpZn1.png)
+![](http://i.imgur.com/xmlHimA.png)
