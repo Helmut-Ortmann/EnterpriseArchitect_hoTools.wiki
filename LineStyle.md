@@ -20,6 +20,13 @@ Possible Styles
 
 ![](http://i.imgur.com/ZXtyfUk.png)
 
-### Examples Linestyle
-![](http://i.imgur.com/50a5Ctc.png)
+See the beneath examples from the EA Example Model.
+
+### Examples Non Tree - Linestyle
+![](http://i.imgur.com/iEj3Nah.png)
+
+### Examples Tree - Linestyle
+
+![](http://i.imgur.com/P56fBex.png)
+
 
