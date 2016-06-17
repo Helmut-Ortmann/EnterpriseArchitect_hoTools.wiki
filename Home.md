@@ -5,11 +5,11 @@ hoTools is a graphical EA Addin to make work with EA easier. Many functions are 
 
 | Tool                  | Brief                             | Features                                                          |
 |-----------------------|-----------------------------------|-------------------------------------------------------------------|        
-| [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools)               | Assortment of tools               | [Linestyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LineStyle), Toolbar, global Keys, Favorites, Navigate, Ports, Version Control, Quick Search.. |
+| [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools)               | Assortment of tools               | [Linestyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LineStyle), [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar), global Keys, Favorites, Navigate, Ports, Version Control, Quick Search,VC+SVN, Activity from Operation, .. |
 | [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/sql)                  | Run SQL                           | Select, Insert, Update & Delete, Macros, Templates, Tab Editing,..|
 | [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts)                | Run script on query results       | Run a vbScript, JScript, JavaScript on found query rows           |
-| [Find & Replace](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts)      | Find and Replace                | Regular expression support                                        |
-| [General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/General)               | Configurable, Tooltips,..         | Configure Toolbar, global Keys, Quick Search, GUI content, ..     |
+| [Find & Replace](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts)      | Find and Replace                | Find in Description,Name, Stereotype, Tagged Value with or without Regular Expression support                                        |
+| [General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/General)               | Configurable, Tooltips,..         | Configure [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices), [Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys), Quick Search, GUI content, ..     |
 
 ![](http://i.imgur.com/IEqWlFq.png) ![](http://i.imgur.com/CDutaZc.png)
 ![](http://i.imgur.com/j6MIsal.png) ![](http://i.imgur.com/FVRCJcE.png)
@@ -19,10 +19,11 @@ hoTools is a graphical EA Addin to make work with EA easier. Many functions are 
 
 - hoTools.msi (just run, delete an old one)
 - Start, play and customize
- - Settings General
- - Settings Toolbar for Searches and Services
- - Settings SQL and Scripts
- - Settings Global Keys
+ - [Settings General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)Settings General
+ - [Settings LineStyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings_Default_Linestyle)
+ - [Settings Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
+ - [Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
+ - [Settings SQL + Script ](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsSqlAndScript) 
 - Enjoy
 
 ### Preconditions
