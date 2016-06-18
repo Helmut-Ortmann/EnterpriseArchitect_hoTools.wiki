@@ -56,3 +56,5 @@ With hoTools Templates you get runnable SQL statements for almost every macro an
 |#DB=SQLSVR#                  |                   | SQL Server specific between #DB=SQLSVR#    ..#DB=SQLSVR#       |                                                      |
 
 ### Configuration
+
+![](http://i.imgur.com/uUTxMRJ.png)
