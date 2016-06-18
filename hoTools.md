@@ -7,9 +7,9 @@ hoTools offers you the following different tools.
 - [Set Linestyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LineStyle)
 - Conveyed Items (Get Connectors which uses an Item as conveyed Items, Get conveyed Items from Connector)
 - [Favorites (+,-, F=Find / Show)](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Favorite)
-- Advanced Features
-- Create Element or Digram -Note
-- Ports and Label navigation
+- [Navigate](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Navigate)
+- Create Element or Diagram -Note
+- [Port](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Port-features)
 
 
 Each of these tools may be configured to be seen or not.
