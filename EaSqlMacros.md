@@ -8,14 +8,9 @@ Macros are an efficient way to use EA selected items in SQL like:
 - Item  (Element, Package, Attribute, Operation, #CurrentItemID#, #CurrentItemGUID#)
 - Package (#Branch#, #PackageID#,#Package#)
 - Diagram Elements (#DiagramElements_IDS#, #DiagramSelectedElements_IDS#)
-- Attribute
-- Operation
+- Attribute (#CurrentItemID#, #CurrentItemGUID#)
+- Operation (#CurrentItemID#, #CurrentItemGUID#)
 - Browser (#TreeSelectedGUIDS#)
-as 
-- Context Item (Single item, Package, Diagram, Element, Attribute, Operation)
-- Context Element (single Element)
-- Diagram Elements (multiple elements)
-- Tree selected browser Elements
 
 Also:
 - Comments
@@ -60,3 +55,4 @@ With hoTools Templates you get runnable SQL statements for almost every macro an
 |#DB=POSTGRES#                |                   | POSTGRES   specific between #DB=POSTGRES#  ..#DB=POSTGRES#     |                                                      |
 |#DB=SQLSVR#                  |                   | SQL Server specific between #DB=SQLSVR#    ..#DB=SQLSVR#       |                                                      |
 
+### Configuration
