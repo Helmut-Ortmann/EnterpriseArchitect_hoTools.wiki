@@ -1,16 +1,24 @@
 ## EA SQL Macros
 
+In the [SQL Templates](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlTemplates) you see the macros at work.
+
 Macros are an efficient way to use EA selected items in SQL like:
-- Element
-- Package
-- Diagram
+- Item  (Element, Package, Attribute, Operation, #CurrentItemID#, #CurrentItemGUID#)
+- Package (#Branch#, #PackageID#,#Package#)
+- Diagram Elements (#DiagramElements_IDS#, #DiagramSelectedElements_IDS#)
 - Attribute
 - Operation
+- Browser (#TreeSelectedGUIDS#)
 as 
-- Context Item (single item, Package, Diagram, Element, Attribute, Operation)
+- Context Item (Single item, Package, Diagram, Element, Attribute, Operation)
 - Context Element (single Element)
 - Diagram Elements (multiple elements)
 - Tree selected browser Elements
+
+Also:
+- Comments
+- DB specific
+- Wild Cards
 
 With hoTools Templates you get runnable SQL statements for almost every macro and major EA SQL task, just a few clicks!
 
