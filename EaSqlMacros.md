@@ -1,5 +1,7 @@
 ## EA SQL Macros
 
+### General
+
 In the [SQL Templates](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlTemplates) you see the macros at work.
 
 Macros are an efficient way to use EA selected items in SQL like:
@@ -22,8 +24,11 @@ Also:
 
 With hoTools Templates you get runnable SQL statements for almost every macro and major EA SQL task, just a few clicks!
 
+### Insert Macros
+
 ![](http://i.imgur.com/VDgkqKN.png)
 
+### List of Macros
 | Macro                       | Select            | Replaced by                                                    | Example                                              |
 |-----------------------------|-------------------|----------------------------------------------------------------|------------------------------------------------------|
 |//                           |                   | empty                                                          | // my comment										  |  
