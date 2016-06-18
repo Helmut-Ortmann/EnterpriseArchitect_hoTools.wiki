@@ -1,4 +1,4 @@
-## VC + SVN
+## Version Control (VC + SVN)
 
 Version Control + SVN features:
 - VC general
