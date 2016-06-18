@@ -28,8 +28,8 @@
  * [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
  * [Show Folder](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowFolder)
  * [Show Specifications](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowSpecifications)
- * SQL
-   * [SQL Macros](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlMacros)
-   * [SQL Templates](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlTemplates)
-   * [SQL Error](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlError)
+ * SQL 
+    * [SQL Macros](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlMacros)
+    * [SQL Templates](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlTemplates)
+    * [SQL Error](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlError)
 * [Installation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Installation) 
