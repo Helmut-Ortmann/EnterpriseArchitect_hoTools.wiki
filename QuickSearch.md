@@ -1,7 +1,7 @@
 ## Quick Search
 
 With 'Quick Search' you have your most important EA Search at your finger tip. Just:
-- Enter <Search Term>
+- If EA Search needs: Insert &lt;Search Term>&gt;
 - Enter
 
 and you get your results in EA Model Search Window.

@@ -3,12 +3,12 @@
 hoTools offers you the following different tools. 
 - [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar) EA Searches
 - [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar) hoTools Services
-- Quick Search (here 'Simple')
-- [Linestyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LineStyle)
-- Conveyed Items
-- Favorites (+,-, F=Find)
+- [Quick Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LineStyle) (here 'Simple')
+- [Set Linestyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LineStyle)
+- Conveyed Items (Get Connectors which uses an Item as conveyed Items, Get conveyed Items from Connector)
+- [Favorites (+,-, F=Find / Show)](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Favorite)
 - Advanced Features
-- Element Note
+- Create Element or Digram -Note
 - Ports and Label navigation
 
 
