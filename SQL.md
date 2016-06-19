@@ -27,7 +27,10 @@ Features:
   - Show last error
   - Show SQL as sent to EA 
 - You may edit it outside EA with your favourite Editor (change monitoring)
+
+
 ## Tab Editing
+
 
 Tabbed Editor. You may also use this as an separated EA Window (see [SQL Settings](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsSqlAndScript))
 
