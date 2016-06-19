@@ -20,7 +20,7 @@ Features:
 - Wild Card transformation to current used database (*,%,_,?,^,!) 
 - Keys
   - CTRL+L Load from file
-  - CTRL+R Run
+  - CTRL+R [Run](#run-sql-query)
   - CTRL+S Store
   - CTRL+SHIFT+S  Store all
 - [Help, SQL Error](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlError)
@@ -62,10 +62,11 @@ Just right click and insert the Macro at the cursor position.
 ## Comments
 
 Use comments to understand your queries after your great holidays. Just use the familiar:
+```
 //----------------------------------------------
 // This is my most worthy Query
 //---------------------------------------------
-
+```
 
 ## ToolTips guide you
 Almost every input field has a detaild Tooltip. Just hover the Mouse over the input field.
