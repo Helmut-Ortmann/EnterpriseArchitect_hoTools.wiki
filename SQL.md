@@ -7,15 +7,15 @@ Run SQL and output results in EA Model Search Window with macros, <Search Term>,
 - Remove
 
 Features:
-- SQL on drive
+- SQL on file system, you may also use your beloved Editor (*.sql files)
 - Tab Editor
-- Macros (the well known + a lot more)
-- Templates (give it a try)
+- [SQL Macros](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlMacros) (the well known + a lot more)
+- [SQL Templates](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlTemplates) (give it a try)
 - <Search Term> (as you know it from EA)
 - Undo/Redo
 - Toolbar
 - Recent files
-- Comments
+- [Comments](#comments)
 - DB specific
 - Wild Card transformation to current used database (*,%,_,?,^,!) 
 - Keys
@@ -23,17 +23,52 @@ Features:
   - CTRL+R Run
   - CTRL+S Store
   - CTRL+SHIFT+S  Store all
-- Help
+- [Help, SQL Error](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlError)
   - Show last error
   - Show SQL as sent to EA 
 - You may edit it outside EA with your favourite Editor (change monitoring)
 
 
-** Run query with <Search Term>, Results in EA Model Search **
+## Run SQL Query
+
+Enter your &lt;Search Term&gt;, here 'XX', and
+
+
+- Use &lt;Search Term&gt; in your query like 'name = &lt;Search Term&gt;'
+- Run by
+  - Click on Run Icon
+  - 'Enter' in Text Field
+  - CTRL+R (Run)
+- The results you show in the EA Model Search Window  
+
 ![](http://i.imgur.com/wHKZ961.png)
 
-** Load Tab from recent files**
+## Load Tab from recent files
 ![](http://i.imgur.com/Y5v9Cda.png)
 
-**ToolTips guide you**
+## Insert Template
+
+Template give you a small but runnable example how to achieve something. 
+
+![](http://i.imgur.com/YuCgfiI.png)
+
+
+## Insert Macro
+
+Just right click and insert the Macro at the cursor position.
+
+![](http://i.imgur.com/9xPHOlB.png)
+
+## Comments
+
+Use comments to understand your queries after your great holidays. Just use the familiar:
+//----------------------------------------------
+// This is my most worthy Query
+//---------------------------------------------
+
+
+## ToolTips guide you
+Almost every input field has a detaild Tooltip. Just hover the Mouse over the input field.
+For most tasks you don't need any Documentation or [WiKi](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki).
+ 
 ![](http://i.imgur.com/ZNB49XZ.png)
