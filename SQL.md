@@ -8,7 +8,7 @@ Run SQL and output results in EA Model Search Window with macros, <Search Term>,
 
 Features:
 - SQL on file system, you may also use your beloved Editor (*.sql files)
-- Tab Editor
+- [Tab Editor](#tab-editor)
 - [SQL Macros](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlMacros) (the well known + a lot more)
 - [SQL Templates](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlTemplates) (give it a try)
 - <Search Term> (as you know it from EA)
@@ -27,7 +27,11 @@ Features:
   - Show last error
   - Show SQL as sent to EA 
 - You may edit it outside EA with your favourite Editor (change monitoring)
+## Tab Editing
 
+Tabbed Editor. You may also use this as an separated EA Window (see [SQL Settings], (https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsSqlAndScript))
+
+![](http://i.imgur.com/X5k9J44.png)
 
 ## Run SQL Query
 
