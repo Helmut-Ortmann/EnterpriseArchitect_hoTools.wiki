@@ -7,11 +7,11 @@ You can:
 1. Define Operation
 2. Run Generation (select Operation, Element / Class, Package)
 3. Find Activity with:
- 3.1 Package with name of Operation
- 3.2 Activity Diagram 
- 3.3 Activity in Activity Diagram
- 3.4 Activity with Parameter
- 3.5 Link between Operation and Activity to automatic update Parameter
+  3.1 Package with name of Operation
+  3.2 Activity Diagram 
+  3.3 Activity in Activity Diagram
+  3.4 Activity with Parameter
+  3.5 Link between Operation and Activity to automatic update Parameter
 
 You may work on (selected):
 - Operation, just generate one Operation

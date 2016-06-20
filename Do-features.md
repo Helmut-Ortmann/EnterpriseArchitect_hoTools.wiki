@@ -4,7 +4,7 @@ Some more features I found useful.
 
 | Name                                 | Description                                 |
 |--------------------------------------|---------------------------------------------|
-| Create Activity for Operation        | Activity diagram, Activity, parameter,..    |
-| Show folder (Package, Code, File,..) |                                             |
-| Change Author                        |                                             |
-| Change Author (recursive)            |                                             |
+| Create Activity for Operation        | [Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ActivityFromOperation)    |
+| Show Folder (Package if VC, Code) |  [Show Folder](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowFolder)                                           |
+| Change Author                        | Change the Author of selected Packagage or Element                                           |
+| Change Author (recursive)            | Change the author of selected Packagage or Element (recursive)                                |

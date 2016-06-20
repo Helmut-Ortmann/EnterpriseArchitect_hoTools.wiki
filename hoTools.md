@@ -5,7 +5,7 @@ hoTools offers you the following different tools.
 - [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar) hoTools Services
 - [Quick Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LineStyle) (here 'Simple')
 - [Set Linestyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LineStyle)
-- Conveyed Items (Get Connectors which uses an Item as conveyed Items, Get conveyed Items from Connector)
+- [Conveyed Items](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ConveyedItems) Get Conveyed Items, Get Connector of Conveyed Items
 - [Favorites (+,-, F=Find / Show)](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Favorite)
 - [Navigate](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Navigate)
 - Create Element or Diagram -Note

@@ -80,3 +80,9 @@ Almost every input field has a detaild Tooltip. Just hover the Mouse over the in
 For most tasks you don't need any Documentation or [WiKi](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki).
  
 ![](http://i.imgur.com/ZNB49XZ.png)
+
+## Settings
+
+![](http://i.imgur.com/1y2oLRW.png)
+
+see also: [Settings SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsSqlAndScript) 
