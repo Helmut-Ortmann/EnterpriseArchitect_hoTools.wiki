@@ -2,7 +2,9 @@
 
 Locates the Type of a selected item:
 - Type if object / instance / part
-- Return type if Method
+- Type if Method
+- Trigger if selected on Statemachine
+- Signal if selected ????
 
 
 
