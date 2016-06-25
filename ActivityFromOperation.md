@@ -2,7 +2,7 @@
 
 You can:
 - generate Activity from Operation
-- update Activity Parameter from Operation
+- [update Activity Parameter from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/UpdateParameter) 
 
 1. Define Operation
 2. Run Generation (select Operation, Element / Class, Package)
