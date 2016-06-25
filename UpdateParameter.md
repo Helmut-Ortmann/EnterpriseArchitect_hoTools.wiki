@@ -3,10 +3,15 @@
 hoTools can generate Activity with parameters and more from an Operation (see [Generate Activity](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ActivityFromOperation))
 
 Update Parameter updates for the selected Operation the Activity:
-- Parameters and type
-- Returntype
+- Parameters and their type
+- Return type
 - Name of Activity
 - Name of Activity Diagram
+
+You may work on (selected):
+- Operation, just generate one Operation
+- Element, all Operations of the Element / Class
+- Package, all Elements of the Package
 
 
 
