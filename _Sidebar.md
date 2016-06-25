@@ -15,7 +15,7 @@
  * [Linestyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindUsage)
  * [Conveyed Items](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ConveyedItems)
  * [Show Folder](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowFolder)
- * [Show Specifications](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowSpecifications)   
+ * [Show Specifications](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowSpecification)   
  * [Port](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Port-features)  
  * Settings
     * [General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
@@ -35,7 +35,7 @@
  * [MdgCompilation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MdgCompilation)  
  * [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
  * [Show Folder](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowFolder)
- * [Show Specifications](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowSpecifications)
+ * [Show Specifications](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowSpecification)
  * SQL 
     * [SQL Macros](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlMacros)
     * [SQL Templates](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlTemplates)
