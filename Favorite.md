@@ -5,7 +5,7 @@ Your Favorites:
 - Diagram
 - Element
 - Operation
-- Attribut
+- Attribute
 
 one click away.
 
@@ -14,11 +14,11 @@ one click away.
 Handle your Favorites by one click:
 - '+' Add to Favorite
 - '-' Remove from Favorite
-- 'F' Show all Favorites in EA Search Window
+- 'S' **S**how all Favorites in EA Model Search Window
 
 ### Display Favorites
 
-Click on 'F' and you see your Favorites in the EA Model Search Window.
+Click on 'S' (show) and you see your Favorites in the EA Model Search Window.
 
 ![](http://i.imgur.com/IOsQTfi.png)
 
