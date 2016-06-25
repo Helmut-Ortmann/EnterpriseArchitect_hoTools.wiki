@@ -8,7 +8,7 @@
     * [Display Behaviour](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DisplayBehavior)
     * [Locate Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LocateOperation)
     * [Locate Type](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LocateType)
-    * [Find Usage](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LineStyle)
+    * [Find Usage](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindUsage)
     * [Quick Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/QuickSearch)
     * [Composite](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Composite) 
  * [Favorite](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Favorite) 
