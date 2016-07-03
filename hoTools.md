@@ -17,11 +17,11 @@ Each of these tools may be configured to be seen or not.
 
 
 
-**hoTools**
+### hoTools
 
 ![](http://i.imgur.com/83iy3VH.png)
 
-** Configurable **
+### Configure
 
  * [General (Toolbar, Buttons, Quick Search)](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
  * [Default LineStyle for Diagram Type](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings_Default_Linestyle)
