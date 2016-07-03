@@ -22,11 +22,6 @@ Toolbar for one Click:
      - Choose [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) from the available [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Servicess).
 
 
-### Settings Toolbar
-
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ExampleHoToolsServices.png)
-
-### Toolbar Examples with Help Text
 
 
 ### Example EA Searches
@@ -35,6 +30,11 @@ Toolbar for one Click:
 ### Example Service
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ToolbarWithService.png)
+
+
+### Settings
+
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ExampleHoToolsServices.png)
 
 
 
