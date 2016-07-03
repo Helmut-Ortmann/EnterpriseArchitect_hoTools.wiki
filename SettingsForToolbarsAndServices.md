@@ -1,10 +1,13 @@
 ## Settings Toolbar EA Searches and hoTools Services
 
+Configure the beneath Toolbar for:
+- EA Searches
+- hoTools Services
+ 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ExampleEASearches.png)
-Toolbar for one Click:
 
 
-- EA Search (all EA Searches, standard, MDG,..)
+### EA Search (all EA Searches, standard, MDG,..)
    - My Modules
    - My Dokumentation
    - Specify:
@@ -12,7 +15,9 @@ Toolbar for one Click:
      - The Search Name (has to exists, currently no check)
      - <Search Term> to run the EA Search
      - A Tool to show
-- [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) (in hoTools implemented because of usage in projects)
+     
+### hoTools Service
+[see: Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) (in hoTools implemented because of usage in projects)
    - Check in
    - Check out
    - Favorite (show, add, remove)

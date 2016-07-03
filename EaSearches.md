@@ -1,16 +1,24 @@
-## EA Searches to define
+## Searches 
 
-For an EA search you can define in the context of Toolbar or Keys:
-- Caption of Button to show in Toolbar
-- Tooltip to show in Toolbar
-- Name (has to be a valid EA Search)
-- <Search Term> 
+You can run Searches by Button in [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar) and [Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/GlobalKeys):
+- EA Searches
+- hoTools [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL) queries (in fact a *.sql file which is in the SQL path (see [Settings SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsSqlAndScript)) )
+
+### Define Search
+For a Search you can define in the context of [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar) or Keys:
+- Caption of Button to show in [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar)
+- Tooltip to show in [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar)
+- Search
+  -  EA Search Name (has to be a valid EA Search)
+  -  SQL file name (*.sql) which is in paths (see [Settings SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsSqlAndScript))
+- &lt;Search Term> (The text which replaces &lt;Search Term> at run time (as you know from EA)) 
+  - e.g. 'My*' for a SQL like statement
+  - Note: hoTools SQL files handles whild cards for you (*,%,..) 
 
 ### Toolbar with Search
-![](http://i.imgur.com/N44sNAX.png)
 
-### Toolbar Settings
-![](http://i.imgur.com/tFB8rp5.png)
+[[https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ToolbarSettingSearchExample.png]]
+
 
 ### Define a global Key
 ![](http://i.imgur.com/XXYGwxY.png)
