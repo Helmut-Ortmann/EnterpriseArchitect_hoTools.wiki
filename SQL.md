@@ -64,11 +64,8 @@ Template give you a small but runnable example how to achieve something.
 
 Just right click and insert the Macro at the cursor position.
 
-[[https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/sqlmacros.png]]
-
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SqlMacros.png)
 
-![](http://i.imgur.com/9xPHOlB.png)
 
 ## Comments
 
@@ -80,10 +77,12 @@ Use comments to understand your queries after your great holidays. Just use the 
 ```
 
 ## ToolTips guide you
-Almost every input field has a detaild Tooltip. Just hover the Mouse over the input field.
+Almost every input field has a detailed Tooltip. Just hover the Mouse over the input field.
 For most tasks you don't need any Documentation or [WiKi](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki).
- 
-![](http://i.imgur.com/ZNB49XZ.png)
+
+
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SqlToolTipAdvanced.png) 
+
 
 ## Settings
 
