@@ -21,5 +21,5 @@ The paths hoTools searches for the SQL file as semicolon delimiter list like:
 
 ### Settings 
 
-[[https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsQueryAndScript.png]]
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsQueryAndScript.png)
 

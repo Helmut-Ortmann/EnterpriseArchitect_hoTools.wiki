@@ -17,9 +17,9 @@ For a Search you can define in the context of [Toolbar](https://github.com/Helmu
 
 ### Toolbar with Search
 
-[[https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ToolbarSettingSearchExample.png]]
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ToolbarSettingSearchExample.png)
 
 
 ### Define a global Key
 
-[[https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsGlobalKeys.png]]
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsGlobalKeys.png)
