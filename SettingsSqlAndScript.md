@@ -19,7 +19,7 @@ The paths hoTools searches for the SQL file as semicolon delimiter list like:
 - c:temp\sql;d:\temp\sql
 
 
-### Settings dialog
+### Settings 
 
 [[https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsQueryAndScript.png]]
 

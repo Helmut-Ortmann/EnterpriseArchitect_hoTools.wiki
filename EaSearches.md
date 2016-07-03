@@ -5,7 +5,7 @@ You can run Searches by Button in [Toolbar](https://github.com/Helmut-Ortmann/En
 - hoTools [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL) queries (in fact a *.sql file which is in the SQL path (see [Settings SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsSqlAndScript)) )
 
 ### Define Search
-For a Search you can define in the context of [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar) or Keys:
+For a Search you can define in the context of [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar) or [Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/GlobalKeys):
 - Caption of Button to show in [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar)
 - Tooltip to show in [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar)
 - Search
@@ -21,5 +21,5 @@ For a Search you can define in the context of [Toolbar](https://github.com/Helmu
 
 
 ### Define a global Key
-![](http://i.imgur.com/XXYGwxY.png)
 
+[[https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsGlobalKeys.png]]
