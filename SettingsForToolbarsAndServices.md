@@ -1,6 +1,8 @@
-## Settings for Toolbars with EA Searches and hoTools Services
+## Settings Toolbar EA Searches and hoTools Services
 
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ExampleEASearches.png)
 Toolbar for one Click:
+
 
 - EA Search (all EA Searches, standard, MDG,..)
    - My Modules
@@ -20,16 +22,19 @@ Toolbar for one Click:
      - Choose [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) from the available [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Servicess).
 
 
-**Settings Toolbar:**
-![](http://i.imgur.com/tmAuAIs.png)
+### Settings Toolbar
 
-**Toolbar Examples with Help Text**
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ExampleHoToolsServices.png)
+
+### Toolbar Examples with Help Text
 
 
-*** Example EA Searches ***
-![](http://i.imgur.com/SKbaNBd.png)
-*** Example Service ***
-![](http://i.imgur.com/o2JJ88C.png)
+### Example EA Searches
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ExampleEASearches.png)
+
+### Example Service
+
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ToolbarWithService.png)
 
 
 

@@ -5,9 +5,10 @@ Toolbar for one Click:
 - Run hoTools [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Service)
 - Configurable with [Settings Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndService)
 
-*** Example EA Searches ***
+### Example EA Searches
 
-![](http://i.imgur.com/SKbaNBd.png)
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ExampleEASearches.png)
+
 
 You can configure:
 - Caption of Button
@@ -16,9 +17,9 @@ You can configure:
 - Tooltip
 
 
-*** Example Service ***
+### Example Service
 
-![](http://i.imgur.com/o2JJ88C.png)
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ToolbarWithService.png)
 
 
 You can configure:
@@ -29,6 +30,12 @@ The [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wik
 - Service Name
 - Description=Tooltip
 - Service Name
+
+### Configuration / Settings
+
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ExampleHoToolsServices.png)
+
+see also: [Settings, Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
 
 
 
