@@ -66,6 +66,8 @@ Just right click and insert the Macro at the cursor position.
 
 [[https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/sqlmacros.png]]
 
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SqlMacros.png)
+
 ![](http://i.imgur.com/9xPHOlB.png)
 
 ## Comments
