@@ -64,6 +64,8 @@ Template give you a small but runnable example how to achieve something.
 
 Just right click and insert the Macro at the cursor position.
 
+[[https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/sqlmacros.png]]
+
 ![](http://i.imgur.com/9xPHOlB.png)
 
 ## Comments
