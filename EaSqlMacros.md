@@ -2,15 +2,16 @@
 
 ### General
 
-In the [SQL Templates](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlTemplates) you see the macros at work.
+In [SQL Templates](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlTemplates) you see macros at work.
 
 Macros are an efficient way to use EA selected items in SQL like:
 - Item  (Element, Package, Attribute, Operation, #CurrentItemID#, #CurrentItemGUID#)
-- Package (#Branch#, #PackageID#,#Package#)
+- Package (#Branch#, #Branch={....guid}#, #PackageID#,#Package#)
 - Diagram Elements (#DiagramElements_IDS#, #DiagramSelectedElements_IDS#)
 - Attribute (#CurrentItemID#, #CurrentItemGUID#)
 - Operation (#CurrentItemID#, #CurrentItemGUID#)
 - Browser (#TreeSelectedGUIDS#)
+- Design time constants (#Branch={....guid}#, ID or GUID of an EA item (Package, Diagram, Element, Operation, Attribute)
 
 Also:
 - Comments
@@ -21,14 +22,26 @@ With hoTools Templates you get runnable SQL statements for almost every macro an
 
 ### Insert Macros
 
-![](http://i.imgur.com/VDgkqKN.png)
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SqlMacros.png)
 
-### List of Macros
+#### Helper 
+
+There are some helper functions integrated in macro functionality to quickly get some EA values at design time.
+
+| Function                    | Select            | Replaced by                                                    | Example                                              |
+|-----------------------------|-------------------|----------------------------------------------------------------|------------------------------------------------------|
+| Insert ID                   | Package, Element, Diagram, Operation, Attribute| ID of the EA item at design time (constant), It copies the value also to clipboard| 145  |
+| Insert GUID                 | Package, Element, Diagram, Operation, Attribute| ID of the EA item at design time (constant), It copies the value also to clipboard| {0E702249-BFFA-43cd-86C9-41D3324A7617}|
+| #Branch={...guid...}#       | Package           | Branch Macro with the constant GUID at design time. In fact a constant Package|#Branch={0E702249-BFFA-43cd-86C9-41D3324A7617}#|
+
+
+#### List of Macros
 | Macro                       | Select            | Replaced by                                                    | Example                                              |
 |-----------------------------|-------------------|----------------------------------------------------------------|------------------------------------------------------|
 |//                           |                   | empty                                                          | // my comment										  |  
 |<Search Term>                |                   | Search Term of input field (like EA)                           | where name like '<Search Term>%'                     |           
 |#Branch#                     | Package           | List of package IDs (selected + nested(recursive))             | where Package_ID in (#Branch#)                       |
+|#Branch={...guid...}#        | Package at design time or guid| List of package IDs (package according to guid + nested(recursive))  where pkg.package_ID in (#Branch={0E702249-BFFA-43cd-86C9-41D3324A7617}#)                       |
 |#ConnectorID#                | Connector         | ID                                                             | where Connector_ID = #ConnectorID#                   |
 |#ConveyedItemIDS#            | Connector         | List of conveyed items                                         | where Object_ID in ( #ConveyedItemIDS# )             |
 |#CurrentElementGUID#         | Element           | GUID                                                           | where ea_guid = #CurrentElementGUID#                 |
