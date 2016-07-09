@@ -1,6 +1,10 @@
 ## Installation 
 
-hoTools is shipped with an setup.msi file. 
+hoTools is shipped with:
+
+
+- hoTools.msi file
+- sql.zip Example sql files 
 
 ### Requirements
 - Windows
@@ -10,7 +14,7 @@ hoTools is shipped with an setup.msi file.
 
 ### Install
 - Uninstall a previous release
-- Click on Setup.msi and follow the instructions
+- Click on hoTools.msi and follow the instructions
 
 ### Settings
 - EA

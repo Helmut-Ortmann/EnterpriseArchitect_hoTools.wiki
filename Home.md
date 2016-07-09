@@ -16,25 +16,25 @@ hoTools is a graphical EA Addin to make work with EA easier. Many functions are 
 
 ## Installation
 
-
-- hoTools.msi (just run, delete an old one)
-- Start, play and customize
- - [Settings General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)Settings General
- - [Settings LineStyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings_Default_Linestyle)
- - [Settings Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
- - [Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
- - [Settings SQL + Script ](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsSqlAndScript) 
-- Enjoy
-
-### Preconditions
-
-- Windows
-- .NET 4 or greatet
-- EA 9.0 or greater
-
+see: [Installation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Installation) 
 
 ## Thanks a lot
-Thanks a lot to Geert Bellekens. I've got a lot of ideas and code from his great NAVIGATOR.
+Thanks a lot to Geert Bellekens. I've got a lot of ideas and code from his great:
+
+
+- Navigator
+- EA-Matic
+- VBScript Library 
+- Shapescript Library
+
+Thanks a lot to Thomas Kilian, his great e-books about EA and his endless contributions to the EA Forum:
+- Inside EA
+- ScriptingEA
+- Shapescript
+- EA-MDG Profiles
+
+
+Have a look. It's worth the effort!
 
 
 

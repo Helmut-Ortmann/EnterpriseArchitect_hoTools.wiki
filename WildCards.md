@@ -1,6 +1,6 @@
 ## Wild card 
 
-All SQL queries and &lt;Search String> (Search Term) supports the following wild cards:
+All SQL queries and &lt;Search Term> supports the following wild cards:
 
 - &#35;WC#  no or arbitrary characters
 - '*' or '%' no or arbitrary characters
@@ -8,7 +8,7 @@ All SQL queries and &lt;Search String> (Search Term) supports the following wild
 
 The wild cards are translated to the DB specific wild card of the current DB (database).
 
-### Example
+### Examples
 
 - 'myString*' finds everything which starts with 'myString'
 - 'myString%' finds everything which starts with 'myString' 
