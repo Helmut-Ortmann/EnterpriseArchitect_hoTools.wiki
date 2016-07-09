@@ -1,6 +1,6 @@
 ## What is hoTools?
 
-hoTools is a graphical EA Addin to make work with EA easier. Many functions are tuned to perform everyday work with as least mouse click as possible. The main features are:
+hoTools is a graphical EA Addin to make work with EA easier. Many functions are tuned to perform everyday work with as least mouse clicks as possible. The main features are:
 
 
 | Tool                  | Brief                             | Features                                                          |
@@ -32,6 +32,7 @@ Thanks a lot to Thomas Kilian, his great e-books about EA and his endless contri
 - ScriptingEA
 - Shapescript
 - EA-MDG Profiles
+- ..
 
 
 Have a look. It's worth the effort!
