@@ -42,4 +42,5 @@
     * [SQL Macros](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlMacros)
     * [SQL Templates](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlTemplates)
     * [SQL Error](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlError)
+    * [Wild cards](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/WildCards)
 * [Installation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Installation) 
