@@ -1,18 +1,24 @@
 ## Settings Global Keys
 
 You can define global keys which aren't used by EA for Searches and Services. Just select
-- Key-Kombination
+- Key-Kombination 
   - CTRL
   - SHIFT
   - ALT
   - Window Key
-  - F1...
-  - Key
+  - F1, F2...
+  - Key like A-Z,...
 - What to do
-  - Search with a fix <Search Term>
-  - Service from a list of services 
+  - EA Search or [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL) Search with a specified &lt;Search Term>
+  - [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) from a list of services 
+    - Lock
+    - Unlock
+    - Checkout
+    - Checkin
+    - Favorites
+    - ..
 
-![](http://i.imgur.com/MTFWePV.png)
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsGlobalKeys.png)
 
 ### Table free Global Keys
 

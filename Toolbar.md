@@ -1,7 +1,7 @@
 ## Toolbars for EA Searches and Services
 
 Toolbar for one Click:
-- Run EA Search
+- Run EA Search or [SQL Searches](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSearches) 
 - Run hoTools [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Service)
 - Configurable with [Settings Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndService)
 

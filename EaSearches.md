@@ -1,8 +1,20 @@
-## Searches 
+## Searches
+### Define Searches
+You can define Searches by:
+- EA
+- [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL) hoTools SQL development environment
 
+All SQL Searches and the &lt;Search Term> allow to use [wild card](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/WildCards). hoTools automatically transforms the wild card into the one supported by your DB (database).
+
+ 
+### Run Searches
 You can run Searches by Button in [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar) and [Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/GlobalKeys):
 - EA Searches
 - hoTools [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL) queries (in fact a *.sql file which is in the SQL path (see [Settings SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsSqlAndScript)) )
+
+### Quick Search
+
+With [Quick Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/QuickSearch) you can insert your string to search and just press Enter.
 
 ### Define Search
 For a Search you can define in the context of [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar) or [Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/GlobalKeys):
@@ -18,6 +30,12 @@ For a Search you can define in the context of [Toolbar](https://github.com/Helmu
 ### Toolbar with Search
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ToolbarSettingSearchExample.png)
+
+### Find a SQL Search
+
+You can define the SQL file by:
+- SQL file name with 'mySearch.sql' (set the SQL Path in Settings) 
+- SQL file name with path like 'c:\..\..\mySearch.sql'
 
 
 ### Define a global Key

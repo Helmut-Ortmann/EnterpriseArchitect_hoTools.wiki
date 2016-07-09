@@ -1,4 +1,4 @@
-## Do Features
+## Menu Do 
 
 Some more features I found useful and are accessible via Menu Do in hoTools.
 
