@@ -1,4 +1,6 @@
 ## SQL 
+Environment to develop and run SQLs. Part of [installation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Installation) is an sql.zip file with a lot of example scripts. You can start with these or with elaborate [SQL templates](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlTemplates).
+To easily access EA items you can choose from a wide range of [SQL Macros](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlMacros). All the sqls are stores as files.
 
 Run SQL and output results in EA Model Search Window with macros, <Search Term>, ..:
 - Query
@@ -17,7 +19,7 @@ Features:
 - Recent files
 - [Comments](#comments)
 - DB specific
-- Wild Card transformation to current used database (*,%,_,?,^,!) 
+- [Wild cards](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/WildCards) transformation to current used database ('*','%','_','?','#WC#') 
 - Keys
   - CTRL+L Load from file
   - CTRL+R [Run](#run-sql-query)
