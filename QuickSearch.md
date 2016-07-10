@@ -4,13 +4,18 @@ With 'Quick Search' you have your most important EA Searches or hoTools [SQL](ht
 
 Just enter:
 - Search Term (here: 'mySearchTerm') you want to search for
-- Press Enter or Double Mouse Click
+  - '*','%','#WC#' as arbitrary characters (see [Wild cards](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/WildCards))
+  - '_','?' as one single character 
+- Press Enter to run
+- Double Mouse Click to past Clipboard content and run Search
 
 and you get your results in EA Model Search Window.
 
 At run time you may change the:
 - EA Search name
 - [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL) Query file name ('mySql.sql') which is in the defined path (see: [Settings SQL ](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsSqlAndScript) )
+  - mySearch.sql (see SQL Paths)
+  - c:\..\..\mySearch.sql (absolute path)
 
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/QuickSearch.png)
