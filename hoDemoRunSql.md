@@ -1,10 +1,12 @@
-## hoDemo3Par.vb
+## hoDemoRunSql.vb
 
-Example VB Script to use with hoTools to run SQL from Script. Just:
+Example VB Script to use with hoTools to run [SQL Searches](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSearches)  from Script or other language which supports Windows COM. Just:
 
 - Create a Normal Script Group
 - Create a VB Script
 - Copy and past / replace existing code with the following code into a VB Script.
+
+This is an example to use hoTools as a [COM Server](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ComServer). In this case: Advanced SQL Searches.
 
 ### Code   
 ~~~
