@@ -4,6 +4,14 @@ Run your Scripts (VB Script, JScript or JavaScript) with the results of your [SQ
 
 With that you can easily perform your task by your script in your preferred language on the result set.
 
+###Run your Script with the results of one of your SQL Queries
+
+- Create your [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL) Query. 
+- Choose your script to run on the Query results
+- Run your Query (CTRL+R, Icon on Toolbar, Context Menue, Buttons)
+
+![](http://i.imgur.com/AU40RPo.png)
+
 ### Load Standard VB Scripts
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ScriptLoadStandardSripts.png)
@@ -34,10 +42,7 @@ The easiest way is just to copy them and change according to your needs.
 
 
 
-###Run your Script with the results of one of your SQL Queries
-![](http://i.imgur.com/AU40RPo.png)
 
-You
 
 
 ### Thanks
