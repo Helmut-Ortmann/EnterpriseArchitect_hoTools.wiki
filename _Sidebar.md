@@ -39,7 +39,7 @@
     - [hoDemo3Par.vb](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoDemo3Par)
  * [Searches](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSearches) 
  * [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
- * [Show Folder](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowFolder)
+ * [Show Folder](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowFile)
  * [Show Specifications](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowSpecification)
  * SQL 
     * [SQL Macros](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlMacros)
