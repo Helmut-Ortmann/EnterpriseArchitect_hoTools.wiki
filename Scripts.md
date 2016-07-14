@@ -6,7 +6,7 @@ With that you can easily perform your task by your script in your preferred lang
 
 ### Load Standard VB Scripts
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ScriptLoadStandardSripts.png)
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ScriptLoadStandardSripts.png)
 
 - Load Standard Scripts
   - File, LoadStandardScripts
@@ -37,8 +37,8 @@ The easiest way is just to copy them and change according to your needs.
 ###Run your Script with the results of one of your SQL Queries
 ![](http://i.imgur.com/AU40RPo.png)
 
-###Load Standard Scripts to get some experiences
-![](http://i.imgur.com/EJNsoSq.png)
+You
+
 
 ### Thanks
 
