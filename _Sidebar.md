@@ -33,7 +33,10 @@
  * [Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ActivityFromOperation) 
  * [Generate Activity](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ActivityFromOperation) 
  * [MdgBasic](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MdgBasic)
- * [MdgCompilation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MdgCompilation) 
+ * [MdgCompilation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MdgCompilation)
+ * Demo Scripts
+   *  [hoDemo2Par.vb](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoDemo2Par)
+   *  [hoDemo3Par.vb](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoDemo3Par)
  * [Searches](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSearches) 
  * [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
  * [Show Folder](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowFolder)

@@ -29,17 +29,20 @@ A lot of services are to special for general usage. Therefore only the most impo
 | Find usage of selected item    |                                                                   |
 | Get Version Control State      | Get Version Control State of selected Package                     |
 | Handle embedded elements       | Like port (left, right, up, down,..)                              |
-| Lock selected item             | Lock the selected item (Package, Diagram, Element)                |
-| Lock selected package recursive| Lock selected Package recursive                                   |
+| Lock selected Item             | Lock the selected Item (Package, Diagram, Element)                |
+| Lock selected Package recursive| Lock selected Package recursive                                   |
 | Scan XML and reconcile (VC)    | If you use private repositories do it from time to time           |
 | Remove item from Favorite      | Remove selected item from Favorite                                |
 | Show Favorites                 | Run EA Search to see all Favorites                                |
 | Show Folder of (*.xml,code,..) | Select package                                                    |
-| Unlock selected item           | Unlock the selected item (Package, Diagram, Element)              |
-| Unlock selected package recursive| Unlock selected Package recursive                               |
+| Unlock all locked Items by user| Unlock all locked items by current user (Package, Diagram, Element|
+| Unlock selected Item           | Unlock the selected Item (Package, Diagram, Element)              |
+| Unlock selected Package        | Unlock selected Package                                           |
+| Unlock selected Package recursive| Unlock selected Package recursive                               |
 | Update Version Control State   | Update version Control state of selected package (recursive)      |  
 | ...                            | and a lot more                                                    |
 
 ### Configuration / Settings
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ExampleHoToolsServices.png)
+

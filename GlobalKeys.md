@@ -15,8 +15,9 @@ with a global key combination.
 
 - 'F1+Shift+Ctrl' may run the Search to display my modules
 - 'F2+Shift+Ctrl' may run the SQL Query TopDiagrams.sql
-- 'F1+Ctrl' may lock the selected package
-- 'F2+Ctrl' may unlock the selected package
+- 'F1+Ctrl' may lock the selected Package
+- 'F2+Ctrl' may unlock the selected Package
+- 'F3+Ctrl' may unlock all items locked by current user
 
 
 
