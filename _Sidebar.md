@@ -28,6 +28,7 @@
 * [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts)
 * [Find&Replace](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindAndReplace)
    * [Edit Found Items](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EditFoundItem)
+* [hoTools as COM server](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ComServer)
 * [General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/General) 
 * References
  * [Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ActivityFromOperation) 
@@ -37,6 +38,7 @@
  * Scripts (Demo)
     - [hoDemo2Par.vb](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoDemo2Par)
     - [hoDemo3Par.vb](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoDemo3Par)
+    - [hoDemoRunSql.vb](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoDemoRunSql)
  * [Searches](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSearches) 
  * [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
  * [Show Folder](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowFile)
