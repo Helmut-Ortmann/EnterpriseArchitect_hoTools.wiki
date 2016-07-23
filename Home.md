@@ -9,12 +9,15 @@ hoTools is a graphical EA Addin to make work with EA easier. Many functions are 
 | [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/sql)                  | Run SQL                           | Select, Insert, Update & Delete, [EA Macros](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlMacros), [SQL Templates](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlTemplates), Tab Editing,..|
 | [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts)                | Run Script on [SQL Query results](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/sql)       | Run a vbScript, JScript, JavaScript on found query rows, run advanced SQL from Script           |
 | [Find & Replace](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts)      | Find and Replace                | Find in Description,Name, Stereotype, Tagged Value with or without Regular Expression support                                        |
-| [General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/General)               | Configurable, Tooltips,..         | Configure [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices), [Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys), [Quick Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/QuickSearch), GUI appearance, ..     |
+| [General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/General)               | Configurable, Tooltips,..         | Configure [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices), [Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys), [Quick Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/QuickSearch), [Find & run Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindSearch), GUI appearance, ..     |
 | [COM Server](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ComServer) | Windows COM Server | Run hoTools as COM Server. Currently: Advanced [SQL Searches](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSearches)|
 
 
 ![](http://i.imgur.com/IEqWlFq.png) ![](http://i.imgur.com/CDutaZc.png)
 ![](http://i.imgur.com/j6MIsal.png) ![](http://i.imgur.com/FVRCJcE.png)
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/QuickSearchAutocomplete.png)
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/QuickSearchFind.png)
+
 
 ## Installation
 
