@@ -3,7 +3,7 @@
 With 'Quick Search' you have your most important EA Searches or hoTools [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL) searches at your finger tip:
 
 
-- [Quick Search](#Quick Search) with default or entered Search Name
+- [Quick Search](#QuickSearch) with default or entered Search Name
 - [Autocomplete](#Autocomplete)Type the Search Name (Autocomplete)
 - [Find Search](#Find Search) by typing a part of the Search Name with Blank to see all matching Searches
 - [Just type Blank](#Find Search) to see all Searches. 
