@@ -8,9 +8,9 @@ There are a lot of Searches
 
 To easily find use [Quick Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/QuickSearch)  by:
 
-- [Quick Search](#Quick_Search) with default Search for the standard task
-- [Autocomplete](#Autocomplete) if you know the characters the Search Name starts
-- [Find Search](#Find_Search) if you only know a part or nothing of the Search
+- [Quick Search](#quick-search) with default Search for the standard task
+- [Autocomplete](#autocomplete) if you know the characters the Search Name starts
+- [Find Search](#find-search) if you only know a part or nothing of the Search
 
 ### Quick Search
 

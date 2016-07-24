@@ -30,6 +30,7 @@
    * [Edit Found Items](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EditFoundItem)
 * [hoTools as COM server](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ComServer)
 * [General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/General) 
+  * [Tips & Tricks](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/tips&tricks)  
 * References
  * [Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ActivityFromOperation) 
  * [Generate Activity](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ActivityFromOperation) 

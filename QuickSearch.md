@@ -3,10 +3,10 @@
 With 'Quick Search' you have your most important EA Searches or hoTools [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL) searches at your finger tip:
 
 
-- [Quick Search](#QuickSearch) with default or entered Search Name
-- [Autocomplete](#Autocomplete)Type the Search Name (Autocomplete)
-- [Find Search](#Find Search) by typing a part of the Search Name with Blank to see all matching Searches
-- [Just type Blank](#Find Search) to see all Searches. 
+- [Quick Search](#quick-search) with default or entered Search Name
+- [Autocomplete](#autocomplete)Type the Search Name (Autocomplete)
+- [Find Search](#find-search) by typing a part of the Search Name with Blank to see all matching Searches
+- [Just type Blank](#find-search) to see all Searches. 
 
 The results you see in the EA Model Search Window, as usual.
 ### Quick Search
@@ -60,8 +60,8 @@ hoTools searches and display Searches with their Category:
 You can define a default 'Search Name' for a Quick Search. You may overwrite the Search Name or *.sql file at run time. See:
 
 
-- [Autocomplete](#Autocomplete) or 
-- [Find Search](#Find_Search)
+- [Autocomplete](#autocomplete) or 
+- [Find Search](#find-search)
  
 
 [General Settings](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
