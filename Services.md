@@ -1,5 +1,10 @@
 ## Services
 
+- Lock Package
+- Favorites
+- etc.
+with e.g. 'CTRL+F1'
+
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ToolbarWithService.png)
 
 Services are features you may use by:
@@ -45,4 +50,8 @@ A lot of services are to special for general usage. Therefore only the most impo
 ### Configuration / Settings
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ExampleHoToolsServices.png)
+
+### Need Services
+
+If you need Services just contact me.
 

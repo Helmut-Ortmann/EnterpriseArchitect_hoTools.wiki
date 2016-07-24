@@ -1,5 +1,8 @@
 ## Settings Global Keys
 
+Your beloved Search or your Service with a Key combination like 'CTRL+F1'. 
+
+
 You can define global keys which aren't used by EA for Searches and Services. Just select
 - Key-Kombination 
   - CTRL
@@ -11,10 +14,10 @@ You can define global keys which aren't used by EA for Searches and Services. Ju
 - What to do
   - EA Search or [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL) Search with a specified &lt;Search Term>
   - [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) from a list of services 
-    - Lock
-    - Unlock
-    - Checkout
-    - Checkin
+    - Lock Package
+    - Unlock Package
+    - Checkout Package
+    - Checkin Package
     - Favorites
     - ..
 
@@ -41,3 +44,7 @@ There are possible errors and other keys are free. Give it a try and a feedback!
 | F10+CTRL+Shft| F10+Ctrl| F10+Shft| F10+Alt| F10+Ctrl+Alt|F10+Win+Ctrl|F10+Win+Shft|F10+Win+Alt|
 | F11+CTRL+Shft| F11+Ctrl| F11+Shft| F11+Alt| F11+Ctrl+Alt|F11+Win+Ctrl|F11+Win+Shft|F11+Win+Alt|
 | F12+CTRL+Shft| F12+Ctrl|         | F12+Alt| F12+Ctrl+Alt|F12+Win+Ctrl|F12+Win+Shft|F12+Win+Alt|
+
+### Services you need
+
+If you need a Service just contact me.

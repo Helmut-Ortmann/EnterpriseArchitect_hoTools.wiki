@@ -2,7 +2,7 @@
 
 Toolbar for one Click:
 - Run EA Search or [SQL Searches](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSearches) 
-- Run hoTools [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Service)
+- Run hoTools [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
 - Configurable with [Settings Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndService)
 
 ### Example EA Searches
@@ -24,9 +24,9 @@ You can configure:
 
 You can configure:
 - Caption of Button
-- [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Service)
+- [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
 
-The [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Service) contains:
+The [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) contains:
 - Service Name
 - Description=Tooltip
 - Service Name
