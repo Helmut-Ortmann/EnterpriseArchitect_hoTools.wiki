@@ -1,6 +1,6 @@
 ## Settings Global Keys
 
-Run Search, Script, Service with a Key combination like 'CTRL+F1'. 
+Run EA Search, [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL), [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Script), [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) with a Key combination like 'CTRL+F1'. 
 
 ## Features
 - EA Search (all EA Searches)
