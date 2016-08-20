@@ -1,6 +1,6 @@
 ## SQL 
-Environment to develop and run SQLs. Part of [installation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Installation) is an sql.zip file with a lot of example scripts. You can start with these or with elaborate [SQL templates](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlTemplates).
-To easily access EA items you can choose from a wide range of [SQL Macros](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlMacros). All the sqls are stores as files.
+Environment to develop and run SQL scripts. Part of [installation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Installation) is an sql.zip file with a lot of example scripts. You can start with these or with elaborate [SQL templates](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlTemplates).
+To easily access EA Items you can choose from a wide range of [SQL Macros](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlMacros). All sql scripts are stored as files.
 
 Run SQL and output results in EA Model Search Window with macros, <Search Term>, ..:
 - Query
@@ -8,12 +8,12 @@ Run SQL and output results in EA Model Search Window with macros, <Search Term>,
 - Update
 - Remove
 
-Features:
+## Features
 - SQL on file system, you may also use your beloved Editor (*.sql files)
 - [Tab Editor](#tab-editing)
 - [SQL Macros](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlMacros) (the well known + a lot more)
 - [SQL Templates](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlTemplates) (give it a try)
-- <Search Term> (as you know it from EA)
+- &lt;Search Term> (as you know it from EA)
 - Undo/Redo
 - Toolbar
 - Recent files
