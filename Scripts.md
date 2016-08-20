@@ -26,7 +26,7 @@ With that you can easily perform your task by your script in your preferred lang
 
 ![](http://i.imgur.com/AU40RPo.png)
 
-### Load Standard VB Scripts
+### Load Example VB Scripts
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ScriptLoadStandardSripts.png)
 
