@@ -24,15 +24,6 @@ With hoTools Templates you get runnable SQL statements for almost every macro an
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SqlMacros.png)
 
-### Helper 
-
-There are some helper functions integrated in macro functionality to quickly get some EA values at design time.
-
-| Function                    | Select            | Replaced by                                                    | Example                                              |
-|-----------------------------|-------------------|----------------------------------------------------------------|------------------------------------------------------|
-| Insert ID                   | Package, Element, Diagram, Operation, Attribute| ID of the EA item at design time (constant), It copies the value also to clipboard| 145  |
-| Insert GUID                 | Package, Element, Diagram, Operation, Attribute| ID of the EA item at design time (constant), It copies the value also to clipboard| {0E702249-BFFA-43cd-86C9-41D3324A7617}|
-| #Branch={...guid...}#       | Package           | Branch Macro with the constant GUID at design time. In fact a constant Package|#Branch={0E702249-BFFA-43cd-86C9-41D3324A7617}#|
 
 
 ### List of Macros
@@ -67,6 +58,18 @@ There are some helper functions integrated in macro functionality to quickly get
 |#DB=ORACLE#                  | NA                | ORACLE     specific between #DB=ORACLE#    ..#DB=ORACLE#       | #DB=ORACLE#    ..#DB=ORACLE#                         |
 |#DB=POSTGRES#                | NA                | POSTGRES   specific between #DB=POSTGRES#  ..#DB=POSTGRES#     | #DB=POSTGRES#  ..#DB=POSTGRES#                       |
 |#DB=SQLSVR#                  | NA                | SQL Server specific between #DB=SQLSVR#    ..#DB=SQLSVR#       | #DB=SQLSVR#    ..#DB=SQLSVR#                         |
+
+### Helper 
+
+There are some helper functions integrated in macro functionality to quickly get some EA values at design time.
+
+| Function                    | Select            | Replaced by                                                    | Example                                              |
+|-----------------------------|-------------------|----------------------------------------------------------------|------------------------------------------------------|
+| Insert ID                   | Package, Element, Diagram, Operation, Attribute| ID of the EA item at design time (constant), It copies the value also to clipboard| 145  |
+| Insert GUID                 | Package, Element, Diagram, Operation, Attribute| ID of the EA item at design time (constant), It copies the value also to clipboard| {0E702249-BFFA-43cd-86C9-41D3324A7617}|
+| #Branch={...guid...}#       | Package           | Branch Macro with the constant GUID at design time. In fact a constant Package|#Branch={0E702249-BFFA-43cd-86C9-41D3324A7617}#|
+
+
 
 ### Configuration
 
