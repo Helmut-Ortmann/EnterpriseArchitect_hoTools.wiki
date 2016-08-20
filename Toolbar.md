@@ -1,4 +1,4 @@
-## Toolbars for EA Searches and Services
+## Toolbar for EA Searches, Services and Scripts
 
 Toolbar for one Click:
 - Run EA Search or [SQL Searches](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSearches) 
