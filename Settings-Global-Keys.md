@@ -1,7 +1,14 @@
 ## Settings Global Keys
 
-Your beloved Search or your Service with a Key combination like 'CTRL+F1'. 
+Run Search, Script, Service with a Key combination like 'CTRL+F1'. 
 
+## Features
+- EA Search (all EA Searches)
+- [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL) Searches of hoTools with advanced features 
+- Your beloved [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Script)
+- Predefined [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
+
+## Configuration
 
 You can define global keys which aren't used by EA for Searches and Services. Just select
 - Key-Kombination 
@@ -11,15 +18,8 @@ You can define global keys which aren't used by EA for Searches and Services. Ju
   - Window Key
   - F1, F2...
   - Key like A-Z,...
-- What to do
-  - EA Search or [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL) Search with a specified &lt;Search Term>
-  - [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) from a list of services 
-    - Lock Package
-    - Unlock Package
-    - Checkout Package
-    - Checkin Package
-    - Favorites
-    - ..
+- EA Search, [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL),  [Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) or [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Script)
+ 
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsGlobalKeys.png)
 
@@ -48,3 +48,10 @@ There are possible errors and other keys are free. Give it a try and a feedback!
 ### Services you need
 
 If you need a Service just contact me.
+
+### Scripts
+
+Geert Bellekens [VBScript-Library](https://github.com/GeertBellekens/Enterprise-Architect-VBScript-Library) is a great source for:
+- Learn how to use VBScript with EA
+- Find useful Scripts
+- Inspire you what is possible

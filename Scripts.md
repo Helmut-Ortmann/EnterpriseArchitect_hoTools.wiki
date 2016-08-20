@@ -1,7 +1,10 @@
 ## Script
 
-- Run your Scripts (VB Script, JScript or JavaScript) with the results of your [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL) Query. 
+- Run your Script by pressing a [Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys) combination like CTRL+F1
+- Run your Script by clicking on a [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar) Button
+- Run your Scripts with the results of your [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL) Query. 
 - Run [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL) Query from Script
+- Supported: VB Script, JScript or JavaScript
 
 ### Run SQL from Script
 
