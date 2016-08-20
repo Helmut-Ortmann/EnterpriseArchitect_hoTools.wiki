@@ -24,7 +24,7 @@ With hoTools Templates you get runnable SQL statements for almost every macro an
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SqlMacros.png)
 
-#### Helper 
+### Helper 
 
 There are some helper functions integrated in macro functionality to quickly get some EA values at design time.
 
@@ -35,13 +35,13 @@ There are some helper functions integrated in macro functionality to quickly get
 | #Branch={...guid...}#       | Package           | Branch Macro with the constant GUID at design time. In fact a constant Package|#Branch={0E702249-BFFA-43cd-86C9-41D3324A7617}#|
 
 
-#### List of Macros
+### List of Macros
 | Macro                       | Select            | Replaced by                                                    | Example                                              |
 |-----------------------------|-------------------|----------------------------------------------------------------|------------------------------------------------------|
-|//                           |                   | empty                                                          | // my comment										  |  
-|<Search Term>                |                   | Search Term of input field (like EA)                           | where name like '<Search Term>%'                     |           
+|//                           | no                | empty                                                          | // my comment										  |  
+|&lt;Search Term>             | no                | Search Term of input field (like EA)                           | where name like '<Search Term>%'                     |           
 |#Branch#                     | Package           | List of package IDs (selected + nested(recursive))             | where Package_ID in (#Branch#)                       |
-|#Branch={...guid...}#        | Package at design time or guid| List of package IDs (package according to guid + nested(recursive))  where pkg.package_ID in (#Branch={0E702249-BFFA-43cd-86C9-41D3324A7617}#)                       |
+|#Branch={...guid...}#        | Package at design time or guid| List of package IDs (package according to guid + nested(recursive))|  where pkg.package_ID in (#Branch={0E702249-BFFA-43cd-86C9-41D3324A7617}#)                       |
 |#ConnectorID#                | Connector         | ID                                                             | where Connector_ID = #ConnectorID#                   |
 |#ConveyedItemIDS#            | Connector         | List of conveyed items                                         | where Object_ID in ( #ConveyedItemIDS# )             |
 |#CurrentElementGUID#         | Element           | GUID                                                           | where ea_guid = #CurrentElementGUID#                 |
@@ -53,20 +53,20 @@ There are some helper functions integrated in macro functionality to quickly get
 |#Package#                    | Package, sub item | Package ID from Package, Diagram, Element, Attribut, Operation | where Package_ID = #Package#                         |
 |#PackageID#				  | Package, sub item | Package ID from Package, Diagram, Element, Attribut, Operation | where Package_ID = #PackageID#                       |
 |#TreeSelectedGUIDS#          | Browser Items     | List of GUIDs (Diagram, Package, Element, Operation, Attribut  | where ea_guid in (#TREE_SELECTED_GUIDS#)             |
-|#WC#                         |                   | SQL Wildcard like '%','*', db specific, not needed any more    | where name like '<Search Term>#WC#'                  |
-|*                            |                   | SQL Wildcard, transformed into the correct DB format '*' or '%'| where name like '<Search Term>*'                     |
-|%                            |                   | SQL Wildcard, transformed into the correct DB format '*' or '%'| where name like '<Search Term>%'                     |
-|_                            |                   | SQL Wildcard, transformed into the correct DB format '?' or '_'| where name like '<Search Term>__'                    |
-|?                            |                   | SQL Wildcard, transformed into the correct DB format '?' or '_'| where name like '<Search Term>??'                    |
-|'^' or '!'                   |                   |               transformed into the correct DB format '^' or '!'|                                                      |
-|#DB=ACCESS2007#              |                   | ACCESS2007 specific between #DB=ACCESS2007#..#DB=ACCESS2007#   |                                                      |
-|#DB=ASA#                     |                   | ASA        specific between #DB=ASA#       ..#DB=ASA#          |                                                      |
-|#DB=FIREBIRD#                |                   | FIREBIRD   specific between #DB=FIREBIRD#  ..#DB=FIREBIRD#     |                                                      |
-|#DB=JET#                     |                   | JET        specific between #DB=JET#       ..#DB=JET#          |                                                      |
-|#DB=MYSQL#                   |                   | MYSQL      specific between #DB=MYSQL#     ..#DB=MYSQL#        |                                                      |
-|#DB=ORACLE#                  |                   | ORACLE     specific between #DB=ORACLE#    ..#DB=ORACLE#       |                                                      |
-|#DB=POSTGRES#                |                   | POSTGRES   specific between #DB=POSTGRES#  ..#DB=POSTGRES#     |                                                      |
-|#DB=SQLSVR#                  |                   | SQL Server specific between #DB=SQLSVR#    ..#DB=SQLSVR#       |                                                      |
+|#WC#                         | NA                | SQL Wildcard like '%','*', db specific, not needed any more    | where name like '<Search Term>#WC#'                  |
+|*                            | NA                | SQL Wildcard, transformed into the correct DB format '*' or '%'| where name like '<Search Term>*'                     |
+|%                            | NA                | SQL Wildcard, transformed into the correct DB format '*' or '%'| where name like '<Search Term>%'                     |
+|_                            | NA                | SQL Wildcard, transformed into the correct DB format '?' or '_'| where name like '<Search Term>__'                    |
+|?                            | NA                | SQL Wildcard, transformed into the correct DB format '?' or '_'| where name like '<Search Term>??'                    |
+|'^' or '!'                   | NA                |               transformed into the correct DB format '^' or '!'|                                                      |
+|#DB=ACCESS2007#              | NA                | ACCESS2007 specific between #DB=ACCESS2007#..#DB=ACCESS2007#   | #DB=ACCESS2007#..#DB=ACCESS2007#                     |
+|#DB=ASA#                     | NA                | ASA        specific between #DB=ASA#       ..#DB=ASA#          | #DB=ASA#       ..#DB=ASA#                            |
+|#DB=FIREBIRD#                | NA                | FIREBIRD   specific between #DB=FIREBIRD#  ..#DB=FIREBIRD#     | #DB=FIREBIRD#  ..#DB=FIREBIRD#                       |
+|#DB=JET#                     | NA                | JET        specific between #DB=JET#       ..#DB=JET#          | #DB=JET#       ..#DB=JET#                            |
+|#DB=MYSQL#                   | NA                | MYSQL      specific between #DB=MYSQL#     ..#DB=MYSQL#        | #DB=MYSQL#     ..#DB=MYSQL#                          |
+|#DB=ORACLE#                  | NA                | ORACLE     specific between #DB=ORACLE#    ..#DB=ORACLE#       | #DB=ORACLE#    ..#DB=ORACLE#                         |
+|#DB=POSTGRES#                | NA                | POSTGRES   specific between #DB=POSTGRES#  ..#DB=POSTGRES#     | #DB=POSTGRES#  ..#DB=POSTGRES#                       |
+|#DB=SQLSVR#                  | NA                | SQL Server specific between #DB=SQLSVR#    ..#DB=SQLSVR#       | #DB=SQLSVR#    ..#DB=SQLSVR#                         |
 
 ### Configuration
 
