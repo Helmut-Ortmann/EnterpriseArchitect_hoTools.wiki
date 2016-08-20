@@ -6,6 +6,12 @@
 - Run [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL) Query from Script
 - Supported: VB Script, JScript or JavaScript
 
+### Script preconditions
+- Script contains one line 'EA-Matic
+- First parameter: EA Object (Element, Package, Diagram,..)
+- Second parameter: EA Object type as eNumeration (otElement, otPackage, otDiagram, otAttribute, otOperation)
+- see [Example](#demo-vb-scripts)
+
 ### Run SQL from Script
 
 You can run the hoTools SQL files from Script by using hoTools as COM server. See: [hoDemoRunSql](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoDemoRunSql) 
