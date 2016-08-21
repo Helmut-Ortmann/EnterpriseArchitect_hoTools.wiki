@@ -1,8 +1,8 @@
 ## Settings Global Keys
 
-Run EA Search, [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL), [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Script), [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) with a Key combination like 'CTRL+F1'. 
+Run EA Search, [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL), [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Script), [Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) with a Key combination like 'CTRL+F1'. 
 
-You may also use the hoTools [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices) to quickly run [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL), [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Script), [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services).
+You may also use the hoTools [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices) to quickly run [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL), [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Script), [Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services).
 
 ## Features
 - EA Search (all EA Searches)

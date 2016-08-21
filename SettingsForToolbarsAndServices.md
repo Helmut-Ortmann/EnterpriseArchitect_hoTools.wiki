@@ -1,10 +1,17 @@
 ## Settings Toolbar EA Searches and hoTools Services
 
+Run [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL), [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Script), [Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) by clicking on a Toolbar button.
+
+You may also use the [Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys) to quickly run [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL), [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Script), [Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services).
+
+### Features
 Configure the beneath Toolbar for:
-- EA Searches
-- [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL)
-- [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
-- [Scripts](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts)
+- 5 Searches
+ - EA Searches
+ - [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL) from file
+- 5 Service and Scripts
+ - [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
+ - [Scripts](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts)
  
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ExampleEASearches.png)
 
@@ -34,7 +41,7 @@ Configure the beneath Toolbar for:
 ### Example EA Searches
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ExampleEASearches.png)
 
-### Example Service
+### Example Service + Script
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ToolbarWithService.png)
 
@@ -42,6 +49,8 @@ Configure the beneath Toolbar for:
 ### Settings
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsToolbar.png)
+
+The Scripts you find at the end of the Combo Box.
 
 
 
