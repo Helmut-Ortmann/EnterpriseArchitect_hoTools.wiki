@@ -2,6 +2,8 @@
 
 Run EA Search, [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL), [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Script), [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) with a Key combination like 'CTRL+F1'. 
 
+You may also use the hoTools [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices) to quickly run [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL), [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Script), [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services).
+
 ## Features
 - EA Search (all EA Searches)
 - [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL) Searches of hoTools with advanced features 
@@ -20,8 +22,14 @@ You can define global keys which aren't used by EA for Searches and Services. Ju
   - Key like A-Z,...
 - EA Search, [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL),  [Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) or [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Script)
  
-
+## Window Settings Global Keys
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsGlobalKeys.png)
+
+Note:
+Scripts are shown at the end of the Combo Boxes!
+
+## Window Settings Global Keys for Scripts
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsScripts.png)
 
 ### Table free Global Keys
 
