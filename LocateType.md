@@ -1,10 +1,15 @@
 ## Locate Type
 
-Locates the Type of a selected item. There is a lot, give it a try.
+Locates the Type of a selected item or connector. There are a lot of possibilities, give it a try.
 
+Select ...
 ### Connector
-Locate Trigger in Diagram.
-Show Behavior of Connector
+
+
+- Locate Trigger in Browser
+- Show Behavior
+
+
 ### Method
 Locate type
 ### Attribute
