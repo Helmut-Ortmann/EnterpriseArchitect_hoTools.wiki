@@ -6,7 +6,7 @@ Here you find information related to understand and enhance the implementation.
 
 ### Structure
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/dependenciesgraph.png)
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/DependenciesGraph.png)
 
 | Projects | Description | Addin Tab |
 |--------|-------------|-----------|
