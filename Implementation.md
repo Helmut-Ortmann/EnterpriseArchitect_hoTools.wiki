@@ -4,6 +4,8 @@ Here you find information related to understand and enhance the implementation.
 
 ### IDE: Vissual Studio 2015 Community
 
+VS2015 sollte als Administrator gestartet werden damit VS die COM *.dlls richtig registrieren kann!
+
 ### Structure
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/DependenciesGraph.png)
