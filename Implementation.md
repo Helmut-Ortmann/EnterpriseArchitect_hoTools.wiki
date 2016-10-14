@@ -6,7 +6,7 @@ Here you find information related to understand and enhance the implementation.
 
 ### Structure
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/DependenciesPath.png)
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/dependenciesgraph.png)
 
 | Projects | Description | Addin Tab |
 |--------|-------------|-----------|
@@ -28,14 +28,6 @@ Here you find information related to understand and enhance the implementation.
 | Json.NET    | JSON framework for .NET              |Newtonsoft.Json.dll|
 | WIX TOOLSET | To create Windows installer package  ||
 
-#### WIX TOOLSET
-I use WIX TOOLSET to create a Windows installation package.
-
-
-
-
-
-
 
 ### Folders involved
 It may slightly differ dependent of the Windows release.
@@ -43,8 +35,16 @@ It may slightly differ dependent of the Windows release.
 #### Application / Software
 users\<userName>AppData\Local\Apps\hoTools\
 
+| Name | Description |
+|------|-------------|
+| ActiveX.dll.config| Default configuration |
+| EaStandardSearches.json | Documentation EA Standard Searches for Searching |
+| SQL.zip | Some of my searches you may use to see how it works |
+
 #### Configuration
-users\<userName>AppData\Roaming\Apps\ho\hoTools\.user.config
+
+Delete to get default configuration.
+users\<userName>AppData\Roaming\Apps\ho\hoTools\user.config
 
 #### SQL error
 The files are also accessable via hoTools, Help menu.

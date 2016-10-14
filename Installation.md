@@ -38,8 +38,16 @@ It may slightly differ dependent of the Windows release.
 #### Application / Software
 users\<userName>AppData\Local\Apps\hoTools\
 
+| Name | Description |
+|------|-------------|
+| ActiveX.dll.config| Default configuration |
+| EaStandardSearches.json | Documentation EA Standard Searches for Searching |
+| SQL.zip | Some of my searches you may use to see how it works |
+
+
 #### Configuration
-users\<userName>AppData\Roaming\Apps\ho\hoTools\.user.config
+Delete to get default configuration.
+* users\<userName>AppData\Roaming\Apps\ho\hoTools\user.config
 
 #### SQL error
 The files are also accessable via hoTools, Help menu.
