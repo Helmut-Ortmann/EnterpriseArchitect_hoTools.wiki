@@ -13,6 +13,7 @@
     * [Composite](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Composite) 
  * [Favorite](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Favorite) 
  * [Linestyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindUsage)
+ * [Reverse](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ReverseEdgeDirection)
  * [Conveyed Items](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ConveyedItems)
  * [Update Parameter](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/UpdateParameter)
  * [Show Folder](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowFile)
