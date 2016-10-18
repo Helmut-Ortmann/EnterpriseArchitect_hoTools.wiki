@@ -1,11 +1,11 @@
 ## Quick Search
 
-With 'Quick Search' you have your most important EA Searches or hoTools [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL) searches at your finger tip:
+With 'Quick Search' you have EA Searches and hoTools [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL) Searches at your finger tip:
 
 
-- [Quick Search](#quick-search) with default or entered Search Name
+- [Quick Search](#quick-search) with default Search Name
 - [Autocomplete](#autocomplete)Type the Search Name (Autocomplete)
-- [Find Search](#find-search) by typing a part of the Search Name with Blank to see all matching Searches
+- [Fuzzy Find Search](#find-search) by typing a part of the Search Name with Blank to see all matching Searches
 - [Just type Blank](#find-search) to see all Searches. 
 
 The results you see in the EA Model Search Window, as usual.
