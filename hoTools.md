@@ -4,7 +4,7 @@ hoTools offers you the following different tools.
 - [Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/GlobalKeys) Lock Package, Checkin,.. EA Searches & [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Sql) 
 - [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar) EA Searches & [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Sql) 
 - [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar) hoTools Services
-- [Quick Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LineStyle) (here 'Simple')
+- [Quick Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/QuickSearch) (here 'Simple')
 - [Set Linestyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LineStyle)
 - [Conveyed Items](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ConveyedItems) Get Conveyed Items, Get Connector of Conveyed Items
 - [Favorites (+,-, F=Find / Show)](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Favorite)
