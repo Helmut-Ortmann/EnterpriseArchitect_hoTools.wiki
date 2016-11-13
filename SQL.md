@@ -3,7 +3,7 @@ Environment to develop and run SQL scripts. Part of [installation](https://githu
 To easily access EA Items you can choose from a wide range of [SQL Macros](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlMacros). All sql scripts are stored as files.
 
 Run SQL and output results in EA Model Search Window with Macros and <Search Term>:
-- Query
+- Query, [Copy SQL results to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Do-Features.md)
 - Insert
 - Update
 - Remove
