@@ -39,6 +39,19 @@ Thanks a lot to Thomas Kilian, his great e-books about EA and his endless contri
 - EA-MDG Profiles
 - ..
 
+Thanks a lot for the great packages which make work a lot easier:
+- KBCsc, handle CSV
+- ClosedXML, Excel export without Excel
+- DocumentFormat.OpenXml, makes Excel export working
+- JSON.NET
+- WIX Toolset for installtion
+- DuoVia.FuzzyStrings, FUZZY search
+- and more
+
+Thanks for the great websites from which I got ideas, snippets and more. Here nameless but not forgotten.
+
+Sorry to all I benefited from but wasn't able to mention. 
+
 
 Have a look. It's worth the effort!
 

@@ -2,14 +2,16 @@
 
 hoTools is shipped with:
 
-
-- hoTools.msi file
-- sql.zip Example sql files 
+| Name               | Description       |
+|--------------------|-------------------|
+| hoTools.msi file   | Install           |
+| sql.zip            | Example sql files |
+| UserSearches.json  | Example of user searche definitions to easier find your searches, not required, make some dialogs easier|
 
 ### Requirements
 - Windows
 - .NET 4.5 or greater
-- EA 9.0 or greater
+- EA 9.0 or greater (some functions are not supported with EA 9.0, possible Exception)
 - Local administration rights for installation
 
 ### Install
@@ -46,8 +48,15 @@ users\<userName>AppData\Local\Apps\hoTools\
 
 
 #### Configuration
-Delete to get default configuration.
-* users\<userName>AppData\Roaming\Apps\ho\hoTools\user.config
+
+users\<userName>AppData\Roaming\Apps\ho\hoTools\..
+
+| Name              | Description                                                                             |
+|-------------------|-----------------------------------------------------------------------------------------|
+| user.config       | Current configuration, delete to get the default configuration                          |
+| UserSearches.json | Definition of user searches to easily find them, just an easier access to your searches |
+
+
 
 #### SQL error
 The files are also accessable via hoTools, Help menu.

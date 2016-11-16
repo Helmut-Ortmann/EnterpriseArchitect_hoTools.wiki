@@ -22,7 +22,9 @@ VS2015 sollte als Administrator gestartet werden damit VS die COM *.dlls richtig
 |Setup| WIX project to create a Windows installer *.msi||
 |Util| Utilities||   
 
-### Needed
+### Needed 
+
+I use nuget packages. To build the *.msi with WIX Setup Project I use paths to the dlls. I haven't found a better way.
 
 | Name                      | Package                   | Description                          | *.dll             |
 |---------------------------|---------------------------|--------------------------------------|-------------------|
