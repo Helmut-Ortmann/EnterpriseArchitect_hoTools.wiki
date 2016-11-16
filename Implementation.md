@@ -24,11 +24,15 @@ VS2015 sollte als Administrator gestartet werden damit VS die COM *.dlls richtig
 
 ### Needed
 
-| Name        | Description                          | *.dll|
-|-------------|--------------------------------------|------|
-| Interop.EA.dll| EA DLL to connect .NET to COM (SPARX). Use from your EA Installation (not delivered!)|Interop.EA.dll|
-| Json.NET    | JSON framework for .NET              |Newtonsoft.Json.dll|
-| WIX TOOLSET | To create Windows installer package  ||
+| Name                      | Package                   | Description                          | *.dll             |
+|---------------------------|---------------------------|--------------------------------------|-------------------|
+| ClosedXML                 | ClosedXML.0.81            | XML access for Excel                 | ClosedXML.dll     |
+| DocumentFormat.OpenXml    | DocumentFormat.OpenXml.2.5| XML library                          | DocumentFormat.OpenXml.dll|
+| Interop.EA.dll            | no                        | EA DLL to connect .NET to COM (SPARX). Use from your EA Installation (not delivered!)|Interop.EA.dll  |         
+| Json.NET                  | Newtonsoft.Json.9         | JSON framework for .NET              |Newtonsoft.Json.dll|
+| KBCsv                     | KBCsv.5.0.0               | CSV import                           |KBCsv.dll       |
+| KBCsv.Extension.Data      | KBCsv.Extension.Data.5.0.0| CSV import Extensions                |KBCsv.Extensions.Data.dll       |
+| WIX TOOLSET               | no                        | To create Windows installer package  |no       |
 
 
 ### Folders involved
@@ -47,6 +51,11 @@ users\<userName>AppData\Local\Apps\hoTools\
 
 Delete to get default configuration.
 users\<userName>AppData\Roaming\Apps\ho\hoTools\user.config
+
+| Name             | Description                      |
+|------------------|----------------------------------|
+|user.config       | User configuration and settings  |
+|userSearches.json | Documentation of user Searches (see EaStandardSearches.json)|
 
 #### SQL error
 The files are also accessable via hoTools, Help menu.
