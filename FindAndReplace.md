@@ -16,6 +16,8 @@ You may choose in what fields to search:
 - Description / Notes
 - Stereotype
 - Tagged Values (Names of Tagged Values) are a comma separated list 
+  Note: Find & Replace only handles simple text and no sophisticated Tagged Value types
+
 
 You may replace the found string by a 'Replace String' (replaced by).
 
@@ -24,6 +26,13 @@ You may replace the found string by a 'Replace String' (replaced by).
 2. See count of found items
 3. If you want to see the details click **Show**
 4. See the details, replace, edit, store,..
+
+### Other approaches
+
+Often the easiest approach is to:
+- Export as *.xml
+- Modify with you favourable text editor
+- Import 
 
 
 
