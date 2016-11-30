@@ -35,7 +35,7 @@ At run time you may change the:
 
 ### Autocomplete
 
-Type the starting characters of your search. Autocomplete will show you the search.
+Type the starting characters of your search. Autocomplete shows you the search.
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/QuickSearchAutocomplete.png)
 
@@ -53,7 +53,7 @@ Type some characters and then Blank. hoTools find matching searches. See:
 hoTools searches and display Searches with their Category:
 - EA Standard Searches
 - Users Searches
-- MDGs Searches which are loaded
+- MDGs Searches
 
 
 ### Configure

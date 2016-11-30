@@ -32,7 +32,7 @@ Thanks a lot to Geert Bellekens. I've got a lot of ideas and code from his great
 - VBScript Library 
 - Shapescript Library
 
-Thanks a lot to Thomas Kilian, his great e-books about EA and his endless contributions to the EA Forum:
+Thanks a lot to Thomas Kilian, his great e-books about EA and his countless contributions to the EA Forum:
 - Inside EA
 - ScriptingEA
 - Shapescript

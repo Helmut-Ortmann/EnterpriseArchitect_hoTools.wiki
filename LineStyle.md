@@ -1,10 +1,10 @@
 ## Set Linestyle 
 
-Set the linestyle of selected diagram elements
+Set the line style of selected diagram elements
 
 - Connector (only the connector)
 - Elements (all incoming and outgoing connectors of the element)
-- None/nothing All Elements of Diagram
+- None / Nothing All Elements of Diagram
 
 Possible Styles
 - LV Lateral Vertical
@@ -23,10 +23,10 @@ Possible Styles
 
 See the beneath examples from the EA Example Model.
 
-### Examples Non Tree - Linestyle
+### Examples Non Tree - Line style
 ![](http://i.imgur.com/iEj3Nah.png)
 
-### Examples Tree - Linestyle
+### Examples Tree - Line style
 
 ![](http://i.imgur.com/P56fBex.png)
 

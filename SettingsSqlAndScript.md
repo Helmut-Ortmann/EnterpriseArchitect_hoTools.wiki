@@ -9,7 +9,7 @@ The hoTools Windows [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_
 - Not shown at all
 
 ### Ask for update
-If you select Ask for Update... the you will be informed if the file has changed outside hoTools. 
+If you select Ask for Update then you are informed if the file has changed outside hoTools. 
 
 You may use your own Editor.
 

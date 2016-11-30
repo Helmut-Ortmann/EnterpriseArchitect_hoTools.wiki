@@ -28,7 +28,7 @@ Define the Search name for [Quick Search](https://github.com/Helmut-Ortmann/Ente
 - absolute SQL file like c:\..\..\mySearch.sql
 
 ### SQL Paths
-Define the paths hoTools shall search for sqls. It is a semicolon separated list. You can always use the complete paths.
+Define the paths hoTools shall search for SQL. It is a semicolon separated list. You can always use the complete paths.
 
 ### Load MDG during startup
 You may load the hoTools example MDGs

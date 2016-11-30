@@ -12,11 +12,11 @@ Navigating is supported by:
 
 ###Display Behavior
 
-If you select an operation it will show to Behavior Diagram.
+If you select an Operation, it shows to Behavior Diagram.
 
 ### Locate Operation
 
-If you select the Behavior of an Operation it selects the Operation in Browser.
+If you select the Behavior of an Operation, it selects the Operation in Browser.
 - Statechart Message => Operation
 
 ### Locate Type
@@ -27,8 +27,8 @@ Select the item you want to locate the type:
 hoTools select the Attribute Type in the Browser
 
 #### Connector
-hoTools select the Trigger it it represents the connector (Statemachine).
-hoTools selects the Operation if it represents the connector (Statechart).
+hoTools select the Trigger if it represents the connector (Statemachine).
+hoTools select the Operation if it represents the connector (Statechart).
 
 #### Operation 
 hoTools select the Operation Return type in the Browser

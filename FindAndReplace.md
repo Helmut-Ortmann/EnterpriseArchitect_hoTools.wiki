@@ -25,13 +25,13 @@ You may replace the found string by a 'Replace String' (replaced by).
 1. Define search and possible replace string and click **Find**
 2. See count of found items
 3. If you want to see the details click **Show**
-4. See the details, replace, edit, store,..
+4. See the details, replace, edit, store
 
 ### Other approaches
 
 Often the easiest approach is to:
 - Export as *.xml
-- Modify with you favourable text editor
+- Modify with you favorable text editor
 - Import 
 
 

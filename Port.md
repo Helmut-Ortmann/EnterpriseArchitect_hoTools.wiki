@@ -1,8 +1,8 @@
 ## Port
 
-The Port features were mostly intended for embedded systems. Behind the scene are feature to support AUTOSAR receive/ send Ports. If you need such things ask. 
+The Port features were mostly intended for embedded systems. Behind the scene are feature to support AUTOSAR receive/ send Ports. If you need such things, ask me. 
 
-It should work with SysML but I haven't tested it.
+It should work with SysML, but I haven't tested it.
 
 ### Features
 

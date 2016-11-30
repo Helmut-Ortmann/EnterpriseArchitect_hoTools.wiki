@@ -1,6 +1,6 @@
 ## Conveyed Items Connectors (CI Connector)
 
-It Searches for connectors which has the selected Item as conveyed Element. The procedure is:
+It Searches for connectors which have the selected Item as conveyed Element. The procedure is:
 
 - Select Item
 - Click on Button 'CI Connector'

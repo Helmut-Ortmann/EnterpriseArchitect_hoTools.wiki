@@ -4,9 +4,9 @@ hoTools is shipped with:
 
 | Name               | Description       |
 |--------------------|-------------------|
-| hoTools.msi file   | Install           |
-| sql.zip            | Example sql files |
-| UserSearches.json  | Example of user searche definitions to easier find your searches, not required, make some dialogs easier|
+| hoTools.msi File   | Install           |
+| sql.zip            | Example SQL files |
+| UserSearches.json  | Example of user search definitions to easier find your searches, not required, make some dialogs easier|
 
 ### Requirements
 - Windows
@@ -32,10 +32,10 @@ hoTools is shipped with:
   - SQL and Script Tab
    * [SQL + Script ](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-for-Toolbars-and-Services) 
 
-  The settings are saved.
+  hoTools saves the settings.
 
 ### Folders involved
-It may slightly differ dependent of the Windows release.
+It may slightly differ dependent on the Windows release.
 
 #### Application / Software
 users\<userName>AppData\Local\Apps\hoTools\
@@ -53,7 +53,7 @@ users\<userName>AppData\Roaming\Apps\ho\hoTools\..
 
 | Name              | Description                                                                             |
 |-------------------|-----------------------------------------------------------------------------------------|
-| user.config       | Current configuration, delete to get the default configuration                          |
+| user.config       | Current configuration, delete to get the default settings                               |
 | UserSearches.json | Definition of user searches to easily find them, just an easier access to your searches |
 
 

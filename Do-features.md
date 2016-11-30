@@ -8,8 +8,8 @@ Some more features I found useful and are accessible via Menu Do in hoTools, SQL
 | Export CSV of Clipboard to Excel     | Exports the CSV text of Clipboard to an Excel. No Excel is required.|
 | Create Activity for Operation        | [Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ActivityFromOperation)    |
 | Show Folder (Package if VC, Code) |  [Show Folder](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowFolder)                                           |
-| Change Author                        | Change the Author of selected Packagage or Element                                           |
-| Change Author (recursive)            | Change the author of selected Packagage or Element (recursive)                                |
+| Change Author                        | Change the author of selected Package or Element                                           |
+| Change Author (recursive)            | Change the author of selected Package or Element (recursive)                                |
 
 ### Menu Do in hoTools
 

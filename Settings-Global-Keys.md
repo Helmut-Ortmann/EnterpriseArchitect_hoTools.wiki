@@ -26,16 +26,16 @@ You can define global keys which aren't used by EA for Searches and Services. Ju
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsGlobalKeys.png)
 
 Note:
-Scripts are shown at the end of the Combo Boxes!
+hoTools shows Scripts at the end of the Combo Boxes!
 
 ## Window Settings Global Keys for Scripts
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsScripts.png)
 
 ### Table free Global Keys
 
-The following list shows the free EA Global Keys. If a key is bound to EA nothing will happen.
+The following list shows the free EA Global Keys. If a key is bound to EA nothing happens.
 
-There are possible errors and other keys are free. Give it a try and a feedback!
+There are possible errors, and other keys are free. Give it a try and feedback!
 
 
 | 1            | 2      | 3      |  4    | 5          |  6        | 7         |  8       |     

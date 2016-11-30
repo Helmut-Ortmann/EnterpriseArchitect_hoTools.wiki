@@ -7,7 +7,7 @@ You can:
 
 Procedure:
 1. Define Operation
-2. Run Generation (select Operation, Element / Class, Package)
+2. Run Generation (Select Operation, Element / Class, Package)
 3. Find Activity with:
   - Package with name of Operation
   - Activity Diagram 

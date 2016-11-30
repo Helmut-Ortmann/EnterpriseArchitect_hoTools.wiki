@@ -7,10 +7,10 @@ Support for CI (Conveyed Items).
 ### CI Connector (Get Connectors)
 
 Get Connectors of selected Element:
-1. Select Element with potential Conncector which conveyes it
+1. Select Element with potential Connector which conveys it
 2. Click on CI  Connector
 3. EA outputs the Connectors together with the Source of the Connector in the Model Search
-4. Find in Diagram to see the Conncetor with the selected Source of the Connector
+4. Find in Diagram to see the Connector with the selected Source of the Connector
 
 ![](http://i.imgur.com/eARMQQp.png)
 

@@ -5,7 +5,7 @@ Example VB Script to use with hoTools Script. Just:
 
 - Create a Normal Script Group
 - Create a VB Script
-- Copy and past / replace existing code with the following code into a VB Script.
+- Replace existing code with the following code into a VB Script.
 
 ### Code   
 ~~~

@@ -28,7 +28,7 @@ Beneath you find a subset.
 
 ### Configuration
 
-In General Setting you can define that the Basic MDG is loaded during startup of Addin.
+In General, Setting you can define that hoTools load the Basic MDG during startup.
 
 ![](http://i.imgur.com/AUQyA9l.png)
 

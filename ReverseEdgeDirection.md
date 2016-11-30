@@ -6,7 +6,7 @@ Reverse the direction of an edge like:
 - Connector (also SysML Items)
 - ..
 
-By selecting define which edge(s) TO REVERSE
+By selecting which edge(s) TO REVERSE
 - All if nothing selected
 - Edges connected to selected Items
 - Selected connector 

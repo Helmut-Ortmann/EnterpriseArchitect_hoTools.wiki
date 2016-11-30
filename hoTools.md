@@ -1,5 +1,7 @@
 ## hoTools Assortment of tools
 
+Just click .. and immediately see your results!
+
 hoTools offers you the following different tools. 
 - [Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/GlobalKeys) Lock Package, Checkin,.. EA Searches & [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Sql) 
 - [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar) EA Searches & [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Sql) 
@@ -15,7 +17,7 @@ hoTools offers you the following different tools.
 - [Copy CSV of Clipboard to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Do-Features.md)
 
 
-Each of these tools may be configured to be seen or not.
+Each of these tools may be configured to be recognized or not.
 
 
 

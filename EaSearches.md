@@ -24,8 +24,8 @@ For a Search you can define in the context of [Toolbar](https://github.com/Helmu
   -  EA Search Name (has to be a valid EA Search)
   -  SQL file name (*.sql) which is in paths (see [Settings SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsSqlAndScript))
 - &lt;Search Term> (The text which replaces &lt;Search Term> at run time (as you know from EA)) 
-  - e.g. 'My*' for a SQL like statement
-  - Note: hoTools SQL files handles whild cards for you (*,%,..) 
+  - e.g. 'My*' for a SQL like a statement
+  - Note: hoTools SQL files handles wildcards for you (*,%,..) 
 
 ### Toolbar with Search
 

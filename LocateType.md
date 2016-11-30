@@ -1,6 +1,6 @@
 ## Locate Type
 
-Locates the Type of a selected item or connector. There are a lot of possibilities, give it a try.
+The Click locates the type of a selected item, attribute or connector. There are many possibilities, give it a try.
 
 Select ...
 ### Connector

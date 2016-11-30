@@ -17,7 +17,7 @@ Example VB Script to use with hoTools Script. Just:
 
 !INC Local Scripts.EAConstants-VBScript
 '----------------------------------------------------------------------
-' Dim doesn't work (syntax error, used in EA for intellissense)
+' Dim doesn't work (syntax error, used in EA for IntelliSense)
 ' Object 'Session' doesn't exist (use  Repository.WriteOutput "Script", "MyTest",0)
 ' Var 'Repository' is loaded by script environment
 ' You may create an instance 'EAAddinFramework.Utils.Model' of the first running EA-Instance

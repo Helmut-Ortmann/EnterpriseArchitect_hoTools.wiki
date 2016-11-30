@@ -1,6 +1,6 @@
 ## COM Server
 
-You can use hoTools as COM Server. This means you can use features like:
+You can use hoTools as COM Server. The COM Server features are:
 - SQL [Searches](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSearches) 
 
 from any language which supports COM Objects (e.g. C#, F#, VB Script, JavaScript, JScript).
@@ -22,7 +22,7 @@ See also the example Script: [hoDemoRunSql.vb](https://github.com/Helmut-Ortmann
 ~~~
 
 ### Future
-If there is interest I will over time add features. 
+If there is interest, I will over time add features. 
 
 
 

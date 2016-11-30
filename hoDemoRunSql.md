@@ -1,12 +1,12 @@
 ## hoDemoRunSql.vb
 
-Example VB Script to use with hoTools to run [SQL Searches](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSearches)  from Script or other language which supports Windows COM. Just:
+Example VB Script to use with hoTools to run [SQL Searches](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSearches)  from Script or another language which supports Windows COM. Just:
 
 - Create a Normal Script Group
 - Create a VB Script
-- Copy and past / replace existing code with the following code into a VB Script.
+- Replace existing code with the following code into a VB Script.
 
-This is an example to use hoTools as a [COM Server](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ComServer). In this case: Advanced SQL Searches.
+Beneath you see how to use hoTools as a [COM Server](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ComServer). In this case: Advanced SQL Searches.
 
 ### Code   
 ~~~
@@ -18,7 +18,7 @@ This is an example to use hoTools as a [COM Server](https://github.com/Helmut-Or
 
 !INC Local Scripts.EAConstants-VBScript
 '----------------------------------------------------------------------
-' Dim doesn't work (syntax error, used in EA for intellissense)
+' Dim doesn't work (syntax error, used in EA for IntelliSense)
 ' Object 'Session' doesn't exist (use  Repository.WriteOutput "Script", "MyTest",0)
 ' Var 'Repository' is loaded by script environment
 ' You may create an instance 'EAAddinFramework.Utils.Model' of the first running EA-Instance

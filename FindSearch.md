@@ -1,6 +1,6 @@
 ## Find Search
 
-There are a lot of Searches
+There are many Searches
 - EA Standard Searches
 - Your EA Searches
 - MDG Searches
@@ -14,7 +14,7 @@ To easily find use [Quick Search](https://github.com/Helmut-Ortmann/EnterpriseAr
 
 ### Quick Search
 
-- Press Enter to run the choosen Search
+- Press Enter to run the chosen Search
 - Double Mouse Click to past Clipboard content and run Search
 
 
@@ -40,5 +40,5 @@ Type some characters and then Blank. hoTools find matching searches. See:
 hoTools searches and display Searches with their Category:
 - EA Standard Searches
 - Users Searches
-- MDGs Searches which are loaded
+- MDGs Searches
 

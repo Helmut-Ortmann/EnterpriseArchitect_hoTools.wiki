@@ -44,7 +44,7 @@ A lot of services are to special for general usage. Therefore only the most impo
 | Unlock selected Item           | Unlock the selected Item (Package, Diagram, Element)              |
 | Unlock selected Package        | Unlock selected Package                                           |
 | Unlock selected Package recursive| Unlock selected Package recursive                               |
-| Update Version Control State   | Update version Control state of selected package (recursive)      |  
+| Update Version Control State   | Update Version Control state of selected package (recursive)      |  
 | ...                            | and a lot more                                                    |
 
 ### Configuration / Settings

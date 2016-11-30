@@ -1,10 +1,10 @@
 ## Implementation 
 
-Here you find information related to understand and enhance the implementation.
+Here you find information related to understanding and enhance the implementation.
 
 ### IDE: Vissual Studio 2015 Community
 
-VS2015 sollte als Administrator gestartet werden damit VS die COM *.dlls richtig registrieren kann!
+Start VS2015 as Administrator to ensure installation of COM *.dlls!
 
 ### Structure
 
@@ -24,7 +24,7 @@ VS2015 sollte als Administrator gestartet werden damit VS die COM *.dlls richtig
 
 ### Needed 
 
-I use nuget packages. To build the *.msi with WIX Setup Project I use paths to the dlls. I haven't found a better way.
+I use NuGet packages. To build the *.msi with WIX Setup Project I use paths to the dlls. I haven't found a better way.
 
 | Name                      | Package                   | Description                          | *.dll             |
 |---------------------------|---------------------------|--------------------------------------|-------------------|
@@ -38,7 +38,7 @@ I use nuget packages. To build the *.msi with WIX Setup Project I use paths to t
 
 
 ### Folders involved
-It may slightly differ dependent of the Windows release.
+It may slightly differ dependent on the Windows release.
 
 #### Application / Software
 users\<userName>AppData\Local\Apps\hoTools\
@@ -60,7 +60,7 @@ users\<userName>AppData\Roaming\Apps\ho\hoTools\user.config
 |userSearches.json | Documentation of user Searches (see EaStandardSearches.json)|
 
 #### SQL error
-The files are also accessable via hoTools, Help menu.
+The files are also accessible via hoTools, Help menu.
   
 * %APPDATA%\Sparx Systems\EA\dberror.txt (Last SQL error, deleted before SQL is processed)
 * %APPDATA%\Sparx Systems\EA\hoTools_LastSql.txt (The SQL string send to database)

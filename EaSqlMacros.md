@@ -61,7 +61,7 @@ With hoTools Templates you get runnable SQL statements for almost every macro an
 
 ### Helper 
 
-There are some helper functions integrated in macro functionality to quickly get some EA values at design time.
+There are some helper functions integrated into macro functionality to get some EA values at design time.
 
 | Function                    | Select            | Replaced by                                                    | Example                                              |
 |-----------------------------|-------------------|----------------------------------------------------------------|------------------------------------------------------|

@@ -1,6 +1,6 @@
 ## Jump between Element and the Composite Diagram
 
-Sometimes the Composite Diagram of an Element is difficult to find. There is no rule that it's only nested to Element.
+Sometimes the Composite Diagram of an Element is hard to find. 
 
 ![](http://i.imgur.com/g7XHgPm.png)
 

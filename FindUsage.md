@@ -6,7 +6,7 @@ Find usage of the selected
 - Method
 - Connector
 
-with one click. The results are shown in the EA Model Search Window.
+with one click. hoTools shows the result in the EA Model Search Window.
 
 ### Configure
 
