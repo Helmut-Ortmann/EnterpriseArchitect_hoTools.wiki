@@ -1,16 +1,16 @@
-## Wild card 
+## Wildcard 
 
 All SQL queries and &lt;Search Term> supports the following wild cards:
 
 - &#35;WC#  no or arbitrary characters
 - '*' or '%' no or arbitrary characters
-- '_' or '?' one arbitrary character
+- '_' or '?' one random character
 
-The wild cards are translated to the DB specific wild card of the current DB (database).
+hoTools translates the DB particular wild card of the current DB (database).
 
 ### Examples
 
 - 'myString*' finds everything which starts with 'myString'
 - 'myString%' finds everything which starts with 'myString' 
 - 'myString#WC#' finds everything which starts with 'myString'    
-- 'my_String' finds everything which starts with 'my' follwed by one character and by the string 'String'   
+- 'my_String' finds everything which starts with 'my' followed by one character and by the string 'String' 

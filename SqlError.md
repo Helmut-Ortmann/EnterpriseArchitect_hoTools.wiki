@@ -1,6 +1,6 @@
 ## SQL Errors
 
-hoTools shows you what you needs to analyse what happens by:
+hoTools shows you what you needs to analyze what happens by:
 - Show the last error
 - Show the last SQL hoTools send to your database
 - When the error occurs or

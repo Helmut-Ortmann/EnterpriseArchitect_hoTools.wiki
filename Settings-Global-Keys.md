@@ -12,8 +12,8 @@ You may also use the hoTools [Toolbar](https://github.com/Helmut-Ortmann/Enterpr
 
 ## Configuration
 
-You can define global keys which aren't used by EA for Searches and Services. Just select
-- Key-Kombination 
+You can define global keys which EA don't uses for Searches and Services. Just select
+- Key-Combination 
   - CTRL
   - SHIFT
   - ALT
@@ -33,7 +33,7 @@ hoTools shows Scripts at the end of the Combo Boxes!
 
 ### Table free Global Keys
 
-The following list shows the free EA Global Keys. If a key is bound to EA nothing happens.
+The following list shows the free EA Global Keys. If a key is bound to EA, nothing happens.
 
 There are possible errors, and other keys are free. Give it a try and feedback!
 
@@ -55,11 +55,11 @@ There are possible errors, and other keys are free. Give it a try and feedback!
 
 ### Services you need
 
-If you need a Service just contact me.
+If you require, a Service just contacts me.
 
 ### Scripts
 
-Geert Bellekens [VBScript-Library](https://github.com/GeertBellekens/Enterprise-Architect-VBScript-Library) is a great source for:
+Geert Bellekens [VBScript-Library](https://github.com/GeertBellekens/Enterprise-Architect-VBScript-Library) is an excellent source for:
 - Learn how to use VBScript with EA
 - Find useful Scripts
 - Inspire you what is possible

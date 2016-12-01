@@ -1,6 +1,6 @@
 ## SQL 
-Environment to develop and run SQL scripts. Part of [installation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Installation) is an sql.zip file with a lot of example scripts. You can start with these or with elaborate [SQL templates](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlTemplates).
-To easily access EA Items you can choose from a wide range of [SQL Macros](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlMacros). All sql scripts are stored as files.
+Environment to develop and run SQL scripts. Part of [installation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Installation) is a sql.zip file with a lot of example scripts. You can start with these or with elaborate [SQL templates](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlTemplates).
+To quickly access EA Items you can choose from a wide range of [SQL Macros](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlMacros). hoTools stores all SQL scripts as files.
 
 Run SQL and output results in EA Model Search Window with Macros and <Search Term>:
 - Query, [Copy SQL results to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Do-Features.md)
@@ -27,14 +27,14 @@ Run SQL and output results in EA Model Search Window with Macros and <Search Ter
   - CTRL+SHIFT+S  Store all
 - [Help, SQL Error](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlError)
   - Show last error
-  - Show SQL as sent to EA 
-- You may edit it outside EA with your favourite Editor (change monitoring)
+  - Show SQL as send to EA 
+- You may edit it outside EA with your favorite Editor (change monitoring)
 
 
 ## Tab Editing
 
 
-Tabbed Editor. You may also use this as an separated EA Window (see [SQL Settings](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsSqlAndScript))
+Tabbed Editor. You may also use this as a separated EA Window (see [SQL Settings](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsSqlAndScript))
 
 ![](http://i.imgur.com/X5k9J44.png)
 
@@ -79,8 +79,8 @@ Use comments to understand your queries after your great holidays. Just use the 
 ```
 
 ## ToolTips guide you
-Almost every input field has a detailed Tooltip. Just hover the Mouse over the input field.
-For most tasks you don't need any Documentation or [WiKi](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki).
+Almost every input field has a detailed Tooltip. Just hover the Mouse over the field of entry.
+For most tasks, you don't need any Documentation or [WiKi](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki).
 
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SqlToolTipAdvanced.png) 
