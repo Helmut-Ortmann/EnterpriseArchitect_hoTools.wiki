@@ -28,7 +28,7 @@ You decide what you see and use. Configuration makes it possible!
 - Quick Search
 - Linestyle
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/hoToolsWithLinestyle.png)
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/hoToolsWithLineStyle.png)
 
 
 ### Configure
