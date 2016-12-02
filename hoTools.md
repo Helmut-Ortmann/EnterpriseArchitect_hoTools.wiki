@@ -22,9 +22,14 @@ You decide what you see and use. Configuration makes it possible!
 
 
 
-### hoTools
+### hoTools Full
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/hoToolsFull.png)
-![](http://i.imgur.com/83iy3VH.png)
+### hoTools Linestyle
+- Quick Search
+- Linestyle
+
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/hoToolsWithLinestyle.png)
+
 
 ### Configure
 
