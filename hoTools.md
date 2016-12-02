@@ -17,7 +17,7 @@ hoTools offers you the following different tools.
 - [Copy CSV of Clipboard to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Do-Features.md)
 
 
-You decide what you see and use. Configuration makes it possible!
+You decide what you see and what you don't see. Configuration makes it possible!
 
 
 
