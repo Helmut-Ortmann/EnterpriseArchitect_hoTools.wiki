@@ -24,7 +24,7 @@ You decide what you see and use. Configuration makes it possible!
 
 ### hoTools Full
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/hoToolsFull.png)
-### hoTools Linestyle
+### hoTools with Linestyle
 - Quick Search
 - Linestyle
 
