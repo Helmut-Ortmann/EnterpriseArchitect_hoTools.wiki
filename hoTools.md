@@ -17,13 +17,13 @@ hoTools offers you the following different tools.
 - [Copy CSV of Clipboard to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Do-Features.md)
 
 
-Each of these tools may be configured to be recognized or not.
+You decide what you see and use. Configuration makes it possible!
 
 
 
 
 ### hoTools
-
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/hoToolsFull.png)
 ![](http://i.imgur.com/83iy3VH.png)
 
 ### Configure
