@@ -15,7 +15,7 @@ hoTools is a graphical EA Addin to make work with EA easier. Many functions are 
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/AddinComplete.png)
 ![](http://i.imgur.com/j6MIsal.png) ![](http://i.imgur.com/FVRCJcE.png)
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/QuickSearchAutocomplete.png)
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/QuickSearchAutocomplete.png) 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/QuickSearchFind.png)
 
 
