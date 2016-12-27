@@ -9,7 +9,7 @@ With 'Quick Search' you have EA Searches and hoTools [SQL](https://github.com/He
 - [Just type Blank](#find-search) to see all Searches. 
 
 The results you see in the EA Model Search Window, as usual.
-### Quick Search
+### Quick Search Field
 - Press Enter to run the default or entered Search
 
 
@@ -50,10 +50,23 @@ Type some characters and then Blank. hoTools find matching searches. See:
 
 ### Inventory of Searches
 
-hoTools searches and display Searches with their Category:
-- EA Standard Searches
-- Users Searches
-- MDGs Searches
+hoTools makes during start up an inventory of available Searches and Scripts. 
+
+
+#### Default EA Searches
+
+The default EA-Searches are shipped with hoTools together with the dll in:
+- users\<userName>AppData\Local\Apps\hoTools\
+-- EaStandardSearches.json
+
+See also:
+- [Installation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Installation.md).
+
+#### Update Inventory
+
+If you have added new Searches or Scripts make:
+
+- File, Update Searches and Scripts
 
 
 ### Configure

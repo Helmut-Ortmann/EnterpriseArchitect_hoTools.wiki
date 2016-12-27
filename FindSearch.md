@@ -26,20 +26,22 @@ Type some characters and then Blank. hoTools find matching searches. See:
 
 ### Inventory of Searches
 
-hoTools searches and display Searches with their Category:
-- EA Standard Searches
-- Users Searches
-- MDGs Searches
+hoTools makes during start up an inventory of available Searches and Scripts. 
 
 
-### Configure
-You can define a default 'Search Name' for a Quick Search. You may overwrite the Search Name or *.sql file at run time. See:
+#### Default EA Searches
+
+The default EA-Searches are shipped with hoTools together with the dll in:
+- users\<userName>AppData\Local\Apps\hoTools\
+-- EaStandardSearches.json
+
+See also:
+- [Installation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Installation.md).
+
+#### Update Inventory
+
+If you have added new Searches or Scripts make:
+
+- File, Update Searches and Scripts
 
 
-- [Autocomplete](#autocomplete) or 
-- [Find Search](#find-search)
- 
-
-[General Settings](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
-
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/QuickSearchExample.png)
