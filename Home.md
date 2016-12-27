@@ -1,13 +1,13 @@
 ## What is hoTools?
 
-hoTools is a graphical EA Addin to make work with EA easier. Many functions are tuned to perform everyday work with as least mouse clicks as possible. The main features are:
+hoTools is a graphical EA Addin to make work with EA easier. Many functions are tuned to perform everyday work with as least mouse clicks as possible. 
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/OverviewHoTools.png)![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/OverviewFind.png)
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/OverviewSQL.png)![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/OverviewScript.png)
 
 The main features are:
-- [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools) Assortment of one Click Tools
+- [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools) Assortment of one Click Tools and quick fuzzy search
 - [Find and Replace](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindAndReplace)  Find and Replace
 - [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL)  SQL Workbench with advanced features 
 - [Scripts](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts)  Run a Script on SQL results

@@ -1,28 +1,15 @@
-## Find Search
+## Find your Search
 
-There are many Searches
-- EA Standard Searches
-- Your EA Searches
-- MDG Searches
-- SQL Searches
+There are a lot of Searches in EA and hoTools. The Search Name field supports:
 
-To easily find use [Quick Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/QuickSearch)  by:
+- [Autocomplete](#autocomplete) Type the Search Name (Autocomplete)
+- [Fuzzy Find Search](#find-search) by typing a part of the Search Name with a following Blank to see all matching Searches
+- [Just type Blank](#find-search) to see all Searches. 
 
-- [Quick Search](#quick-search) with default Search for the standard task
-- [Autocomplete](#autocomplete) if you know the characters the Search Name starts
-- [Find Search](#find-search) if you only know a part or nothing of the Search
-
-### Quick Search
-
-- Press Enter to run the chosen Search
-- Double Mouse Click to past Clipboard content and run Search
-
-
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/QuickSearch.png)
 
 ### Autocomplete
 
-Type the starting characters of your search. Autocomplete will show you the search.
+Type the starting characters of your search. Autocomplete shows you the search.
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/QuickSearchAutocomplete.png)
 
@@ -30,7 +17,7 @@ Type the starting characters of your search. Autocomplete will show you the sear
 
 Type Blank in the Empty "Quick Search" field and get all available Searches.
 
-Type some characters and then Blank. hoTools find matching searches. See:
+Type some characters and then Blank. hoTools find matching Searches. See:
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/QuickSearchFind.png)
 
