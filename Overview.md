@@ -1,6 +1,6 @@
 ## What is hoTools?
 
-hoTools is a graphical EA Addin to make work with EA easier. Many functions are tuned to perform everyday work with as least mouse clicks as possible. The main features are:
+[hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Overview) is a graphical EA Addin to make work with EA easier. Many functions are tuned to perform everyday work with one mouse click. The main features are:
 
 
 | Tool                  | Brief                             | Features                                                          |
@@ -18,42 +18,6 @@ hoTools is a graphical EA Addin to make work with EA easier. Many functions are 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/QuickSearchAutocomplete.png) 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/QuickSearchFind.png)
 
-
-## Installation
-
-see: [Installation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Installation) 
-
-## Thanks a lot
-Thanks a lot to Geert Bellekens. I've got a lot of ideas and code from his great:
-
-
-- Navigator
-- EA-Matic
-- VBScript Library 
-- Shapescript Library
-
-Thanks a lot to Thomas Kilian, his great e-books about EA and his countless contributions to the EA Forum:
-- Inside EA
-- ScriptingEA
-- Shapescript
-- EA-MDG Profiles
-- ..
-
-Thanks a lot for the great packages which make work a lot easier:
-- KBCsc, handle CSV
-- ClosedXML, Excel export without Excel
-- DocumentFormat.OpenXml, makes Excel export working
-- JSON.NET
-- WIX Toolset for installtion
-- DuoVia.FuzzyStrings, FUZZY search
-- and more
-
-Thanks for the great websites from which I got ideas, snippets and more. Here nameless but not forgotten.
-
-Sorry to all I benefited from but wasn't able to mention. 
-
-
-Have a look. It's worth the effort!
 
 
 
