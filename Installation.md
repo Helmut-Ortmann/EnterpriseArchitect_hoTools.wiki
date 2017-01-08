@@ -1,17 +1,9 @@
 ## Installation 
 
-hoTools is shipped with:
-
-| Name               | Description       |
-|--------------------|-------------------|
-| hoTools.msi File   | Install           |
-| sql.zip            | Example SQL files |
-| UserSearches.json  | Example of user search definitions to easier find your searches, not required, make some dialogs easier|
-
 ### Requirements
 - Windows
 - .NET 4.5 or greater
-- EA 9.0 or greater (some functions are not supported with EA 9.0, possible Exception)
+- EA 10.0 or greater (some functions are not supported with EA 9.0, possible Exception)
 - Local administration rights for installation
 
 ### Install
