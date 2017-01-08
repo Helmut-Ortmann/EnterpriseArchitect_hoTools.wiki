@@ -40,11 +40,14 @@ It may slightly differ dependent on the Windows release.
 #### Application / Software
 users\<userName>AppData\Local\Apps\hoTools\
 
-| Name | Description |
-|------|-------------|
-| ActiveX.dll.config| Default configuration |
-| EaStandardSearches.json | Documentation EA Standard Searches for Searching |
-| SQL.zip | Some of my searches you may use to see how it works |
+| Name                    | Description                                               |
+|-------------------------|-----------------------------------------------------------|
+| ActiveX.dll.config      | Default configuration                                     |
+| EaStandardSearches.json | Documentation EA Standard Searches for Searching          |
+| hoModelViewsMDG.xml     | MDG: Model Views (Diagram, Example to structure Searches  |
+| hoToolsBasic.xml        | MDG: Basic Searches for hoTools                           |
+| hoToolsCompilation.xml  | MDG: Compilation of Searches for hoTools                  |
+| SQL.zip                 | Some of my searches you may use to see how it works       |
 
 
 #### Configuration
