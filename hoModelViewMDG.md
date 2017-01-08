@@ -1,10 +1,10 @@
-## hoModelViewMDG
+## MDG hoModelView
 
 An MDG to show:
 
-- Usage of Model Views 
-- Finding Diagrams
-- Structure Searches and ModelViews as MDG
+*  Usage of Model Views 
+*  Finding Diagrams
+*  Structure Searches and ModelViews as MDG
 
 For more information see also the SPARX Community Resource from Dr. Konrad Wieland:
 
