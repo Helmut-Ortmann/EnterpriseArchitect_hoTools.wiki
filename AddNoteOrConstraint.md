@@ -8,8 +8,11 @@ it's easy and fast to add one or more Notes or a Constraints to your diagram. Ju
 
 With 'Show Feature' hoTools links the Feature Note/Description to the newly created Note(s).  
 
-[Add Feature](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowFeatureExample.png)
-[Add Feature](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AddNoteConstraint.png)
+### Example Add Feature
+[Add Feature, Note, Constraint](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowFeatureExample.png)
+
+### hoTools with Add Feature, Note, Constrainit
+[Add Feature](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AddNoteContraint.png)
 
 
 
