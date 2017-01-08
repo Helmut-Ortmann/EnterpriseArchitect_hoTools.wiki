@@ -14,6 +14,14 @@ For more information see also the SPARX Community Resource from Dr. Konrad Wiela
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/hoModelView.png)
 
+### Reference
+
+- [MDG](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MDG) 
+   * [hoMdgBasic](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MdgBasic)
+   * [hoMdgCompilation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MdgCompilation)
+   * [hoModelView](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoModelViewMDG)
+
+
 
 
 
