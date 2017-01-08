@@ -11,7 +11,7 @@ hoTools offers you the following different tools.
 - [Conveyed Items](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ConveyedItems) Get Conveyed Items, Get Connector of Conveyed Items
 - [Favorites (+,-, F=Find / Show)](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Favorite)
 - [Navigate](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Navigate)
-- Create Element or Diagram -Note for 
+- [Create Note/Constraint, Show Feature](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AddNoteOrConstraint)
 - [Port](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Port-features)
 - [Copy SQL results to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Do-Features.md)
 - [Copy CSV of Clipboard to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Do-Features.md)
