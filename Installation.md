@@ -44,9 +44,9 @@ users\<userName>AppData\Local\Apps\hoTools\
 |-------------------------|-----------------------------------------------------------|
 | ActiveX.dll.config      | Default configuration                                     |
 | EaStandardSearches.json | Documentation EA Standard Searches for Searching          |
-| hoModelViewsMDG.xml     | MDG: Model Views (Diagram, Example to structure Searches  |
-| hoToolsBasic.xml        | MDG: Basic Searches for hoTools                           |
-| hoToolsCompilation.xml  | MDG: Compilation of Searches for hoTools                  |
+| [hoModelViewsMDG.xml](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoModelViewMDG)     | MDG: Model Views (Diagram, Example to structure Searches  |
+| [hoToolsBasic.xml](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MdgBasic)        | MDG: Basic Searches for hoTools                           |
+| [hoToolsCompilation.xml](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MdgCompilation)  | MDG: Compilation of Searches for hoTools                  |
 | SQL.zip                 | Some of my searches you may use to see how it works       |
 
 
