@@ -36,7 +36,8 @@
 * [General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/General) 
   * [Tips & Tricks](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/tips&tricks)  
 * References
- * [Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ActivityFromOperation) 
+ * [Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ActivityFromOperation)
+ * [Add Note/Constraint](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AddNoteOrConstraint) 
  * [Generate Activity](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ActivityFromOperation) 
  * [MdgBasic](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MdgBasic)
  * [MdgCompilation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MdgCompilation)
