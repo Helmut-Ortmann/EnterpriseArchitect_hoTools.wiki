@@ -8,6 +8,11 @@ To find and execute your Search you type in the <Search Name> field:
 
 The results you see in the EA Model Search Window, as usual.
 
+Another approach is to organize Searches as MDG. The benefits are:
+
+- EA catagorizes Searches according to MDG name
+- You can easily switch on/off MDGs / technologies
+
 
 ### Autocomplete
 
