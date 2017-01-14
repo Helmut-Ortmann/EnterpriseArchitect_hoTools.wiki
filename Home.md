@@ -1,6 +1,6 @@
 ## What is hoTools?
 
-hoTools is a graphical EA Addin to make work with EA easier. Many functions are tuned to perform everyday work with one Mouse click. 
+hoTools is a graphical EA Addin to make work with EA easier. Many functions are tuned to perform everyday work with one mouse click. 
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/OverviewHoTools.png)![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/OverviewFind.png)
 
