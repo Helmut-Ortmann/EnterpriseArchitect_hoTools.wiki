@@ -1,5 +1,18 @@
 ## Port
 
+Ports are powerful means to define a structure with specified points of interactions (Ports). The Port type is the specification of the interaction point.
+
+hoTools support the following features:
+- Button to show/hide Port (all of diagram, of selected nodes)
+- Button to show/hide Port Label (all of diagram, of selected nodes)
+- Button to show/hide Port Type (all of diagram, of selected nodes)
+- Buttons to move Port or Port Label
+
+### Port show/hide
+
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/PortInAction.png)
+
+
 The Port features were mostly intended for embedded systems. Behind the scene are feature to support AUTOSAR receive/ send Ports. If you need such things, ask me. 
 
 It should work with SysML, but I haven't tested it.

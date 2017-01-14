@@ -34,12 +34,18 @@ A lot of services are to special for general usage. Therefore only the most impo
 | Find usage of selected item    |                                                                   |
 | Get Version Control State      | Get Version Control State of selected Package                     |
 | Handle embedded elements       | Like port (left, right, up, down,..)                              |
+| Hide Port, Parameter, Pins     | Select Diagram or Node. The structural/embedded Element is hidden |
+| Hide Port, Parameter, Pins Label| Select Diagram or Node. The structural/embedded Element Label is hidden |
+| Hide Port Type                 | Select Diagram or Node. The Port Type is hidden                   |
 | Lock selected Item             | Lock the selected Item (Package, Diagram, Element)                |
 | Lock selected Package recursive| Lock selected Package recursive                                   |
 | Scan XML and reconcile (VC)    | If you use private repositories do it from time to time           |
 | Remove item from Favorite      | Remove selected item from Favorite                                |
 | Show Favorites                 | Run EA Search to see all Favorites                                |
 | Show Folder of (*.xml,code,..) | Select package                                                    |
+| Show Port, Parameter, Pins     | Select Diagram or Node. The structural/embedded Element is shown  |
+| Show Port, Parameter, Pins Label| Select Diagram or Node. The structural/embedded Element Label is shown |
+| Show Port Type                 | Select Diagram or Node. The Port Type is shown                    |
 | Unlock all locked Items by user| Unlock all locked items by current user (Package, Diagram, Element|
 | Unlock selected Item           | Unlock the selected Item (Package, Diagram, Element)              |
 | Unlock selected Package        | Unlock selected Package                                           |
