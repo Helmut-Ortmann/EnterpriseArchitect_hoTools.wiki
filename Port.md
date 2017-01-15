@@ -24,12 +24,9 @@ The Port features were mostly intended for embedded systems. Behind the scene ar
 | HP          | **H**ide **P**ort, Parameter, Action Pin   |
 | SPL         | **S**how **P**ort **L**abel, Parameter, Action Pin|
 | HPL         | **H**ide **P**ort **L**abel, Parameter, Action Pin|
+| SPT         | **S**how **P**ort **T**ype                 |
+| HPT         | **H**ide **P**ort **T**ype                 |
 
-
-|HP| **H**ide **P**ort, Parameter, Action Pin|
-
-|SPT| **S**how **P**ort **T**ype|
-|HPT| **H**ide **P**ort **T**ype|
 
 Select:
 - Nothing ==> Run for all Diagram Node 
