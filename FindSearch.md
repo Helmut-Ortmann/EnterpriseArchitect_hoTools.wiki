@@ -18,7 +18,7 @@ Another approach is to organize Searches as MDG. The benefits are:
   - Enter &lt;Search Name>, &lt;Search Term> as you know from EA 
   - hoTools consider Searches:
     - All EA Searches
-    - SQL Search Scripts (*.sql) according to [SQL Path](#SQL-Path) 
+    - SQL Search Scripts (*.sql) according to [SQL Path](#sql-path) 
 
 The results you see in the EA Model Search Window, as usual. You can Export the results to [Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Excel).
 
