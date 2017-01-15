@@ -10,7 +10,7 @@ The main features are:
 
 - [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools) Assortment of one click Tools ([LineStyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LineStyle), [Visualize Port](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Port), etc)
 - [Find and Replace](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindAndReplace)  
-- [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL)  SQL Workbench with advanced features (macros, templates and more)
+- [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL)  SQL Workbench with advanced features ([Macros](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlMacro) like #TreeSelectedGUIDS#, [Templates](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlTemplates and more))
 - [Scripts](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts)  Run a Script on SQL results
 - [Overview](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Overview)  Overview with all features
 

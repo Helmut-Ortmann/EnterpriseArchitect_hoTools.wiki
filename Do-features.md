@@ -1,6 +1,6 @@
 ## Menu Do 
 
-Some more features I found useful and are accessible via Menu Do in hoTools, SQL and Script.
+hoTools supports additional useful features via the hoTools Menu entry "Do". Note that these Menu entries are dependant on your [settings/configuration](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral) and you may not see all.
 
 | Name                                 | Description                                 |
 |--------------------------------------|---------------------------------------------|
