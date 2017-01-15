@@ -18,8 +18,9 @@ Run SQL and output results in EA Model Search Window with Macros and <Search Ter
 - Toolbar
 - Recent files
 - [Comments](#comments)
-- DB specific
+- DB specific as you know from EA
 - [Wild cards](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/WildCards) transformation to current used database ('*','%','_','?','#WC#') 
+- [Exort to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
 - Keys
   - CTRL+L Load from file
   - CTRL+R [Run](#run-sql-query)
@@ -87,7 +88,6 @@ For most tasks, you don't need any Documentation or [WiKi](https://github.com/He
 
 
 ## Settings
-
-![](http://i.imgur.com/1y2oLRW.png)
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsQueryAndScript.png) 
 
 see also: [Settings SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsSqlAndScript) 
