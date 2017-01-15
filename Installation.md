@@ -49,7 +49,7 @@ users\<userName>AppData\Roaming\Apps\ho\hoTools\..
 | Name              | Description                                                                             |
 |-------------------|-----------------------------------------------------------------------------------------|
 | user.config       | Current configuration, delete to get the default settings                               |
-| UserSearches.json | Definition of user searches to easily find them, just an easier access to your searches |
+| UserSearches.json | Definition of user Searches to easily [find](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindSearch) them, just an easier [access](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindSearch) to your Searches |
 
 
 

@@ -16,7 +16,7 @@ For more information see also the SPARX Community Resource from Dr. Konrad Wiela
 
 ### Example Switch on/off MDG or Search categories
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/hoModelView.png)
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/hoModelViewSwitchOnOff.png)
 
 ### Example Categories in EA Model Search
 
@@ -61,6 +61,7 @@ to make universal usable searches. See the following examples.
    * [hoMdgBasic](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MdgBasic)
    * [hoMdgCompilation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MdgCompilation)
    * [hoModelView](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoModelViewMDG)
+- [Installation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Installation)
 
 
 
