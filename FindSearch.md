@@ -35,14 +35,25 @@ Type some characters and then Blank. hoTools find matching searches. See:
 
 ### Inventory of Searches
 
-hoTools makes during start up an inventory of available Searches and Scripts. 
+hoTools makes during start up an inventory of available Searches and Scripts. It searches for:
+- EA User Searches
+- MDGs
+- SQL Path for *.sql files with SQL Scripts 
+
+#### SQL Path
+
+The SQL Path is defined in [Settings SQL and Scripts](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsSqlAndScript). It specifies in a semicolon separated list the directories hoTools searches for SQL Scripts (*.sql files). 
+
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsQueryAndScript.png)
 
 
 #### Default EA Searches
 
 The default EA-Searches are shipped with hoTools together with the dll in:
-- users\<userName>AppData\Local\Apps\hoTools\
--- EaStandardSearches.json
+- users\&lt;userName>\AppData\Local\Apps\hoTools\
+ - EaStandardSearches.json
+ - UserSearches.json Example to specify user Searches, copy into:
+   - users\&lt;userName>\Roaming\ho\hoTools\ 
 
 See also:
 - [Installation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Installation.md).
