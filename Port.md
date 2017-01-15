@@ -18,9 +18,10 @@ hoTools support the following features:
 
 The Port features were mostly intended for embedded systems. Behind the scene are feature to support AUTOSAR receive/ send Ports. If you need such things, ask me. 
 
-| Button Name | Description                        |
-|-------------|------------------------------------|
-| SP          | **S**how Port, Parameter, Action Pin   |
+| Button Name | Description                                |
+|-------------|--------------------------------------------|
+| SP          | **S**how **P**ort, Parameter, Action Pin   |
+| HP          | **H**ide **P**ort, Parameter, Action Pin   |
 
 
 |HP| **H**ide **P**ort, Parameter, Action Pin|
