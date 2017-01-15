@@ -20,7 +20,9 @@ The Port features were mostly intended for embedded systems. Behind the scene ar
 
 | Button Name | Description |
 |--|--|
-|SP| **S**how **P**ort, Parameter, Action Pin|
+|SP| Show Port, Parameter, Action Pin|
+
+
 |HP| **H**ide **P**ort, Parameter, Action Pin|
 |SPL| **S**how **P**ort **L**abel, Parameter, Action Pin|
 |HPL| **H**ide **P**ort **L**abel, Parameter, Action Pin|
