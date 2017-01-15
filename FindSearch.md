@@ -1,4 +1,4 @@
-## Find and execute Search
+## Find an execute Search
 
 To find and execute your Search you type in the <Search Name> field:
 
@@ -11,7 +11,14 @@ Another approach is to organize Searches as MDG. The benefits are:
 - EA catagorizes Searches according to MDG name
 - You can easily switch on/off MDGs / technologies
 
-**Execute the Search with "Enter".**
+### Execute
+
+
+- [Execute the Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ExecuteSearch) with "Enter"
+  - Enter &lt;Search Name>, &lt;Search Term> as you know from EA 
+  - hoTools consider Searches:
+    - All EA Searches
+    - SQL Search Scripts (*.sql) according to [SQL Path](#SQL-Path) 
 
 The results you see in the EA Model Search Window, as usual. You can Export the results to [Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Excel).
 
