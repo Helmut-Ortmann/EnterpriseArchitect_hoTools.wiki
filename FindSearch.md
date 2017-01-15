@@ -6,14 +6,16 @@ To find and execute your Search you type in the <Search Name> field:
 - [Fuzzy Find Search](#find-search) by typing a part of the Search Name with Blank to see all matching Searches
 - [Just type Blank](#find-search) to see all Searches. 
 
-**Execute the Search with "Enter".**
-
-The results you see in the EA Model Search Window, as usual.
-
 Another approach is to organize Searches as MDG. The benefits are:
 
 - EA catagorizes Searches according to MDG name
 - You can easily switch on/off MDGs / technologies
+
+**Execute the Search with "Enter".**
+
+The results you see in the EA Model Search Window, as usual. You can Export the results to [Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Excel).
+
+
 
 
 ### Autocomplete
