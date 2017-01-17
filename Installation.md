@@ -10,6 +10,26 @@
 - Uninstall a previous release
 - Click on hoTools.msi and follow the instructions
 
+#### SPARX EA
+- [SPARX: Import MDG Technology to Model](http://sparxsystems.com/enterprise_architect_user_guide/13.0/modeling_tools/importmdgtechnologies.html)
+- [SPARX: Manage MDG Window](http://www.sparxsystems.com/enterprise_architect_user_guide/13.0/modeling_tools/manage_mdg_technologies.html)
+- [SPARX: Manage Add-Ins](http://www.sparxsystems.com/enterprise_architect_user_guide/13.0/automation/addinmanager.html
+)
+
+#### hoModelViewsMDG.xml
+
+[Features](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoModelViewMDG)
+
+In users\<userName>AppData\Local\Apps\hoTools\ you find the MDG 'hoModelViewsMDG.xml'. To install it see:
+
+- [Import MDG Technology to Model](http://sparxsystems.com/enterprise_architect_user_guide/13.0/modeling_tools/importmdgtechnologies.html)
+
+
+It contains Model Views and Searches for:
+
+- Diagrams
+- Diagram Types
+
 ### Settings
 - EA
   - In EA: Extension, Addin Windows is selected
@@ -59,3 +79,11 @@ The files are also accessable via hoTools, Help menu.
 * %APPDATA%\Sparx Systems\EA\dberror.txt (Last SQL error, deleted before SQL is processed)
 * %APPDATA%\Sparx Systems\EA\hoTools_LastSql.txt (The SQL string send to database)
 * %APPDATA%\Sparx Systems\EA\hoTools_SqlTemplatesAndMacros.txt (hoTools Macros and templates, after first SQL execution)
+
+
+### References
+- [Manage Add-Ins](http://www.sparxsystems.com/enterprise_architect_user_guide/13.0/automation/addinmanager.html)
+
+- MDG
+  - [SPARX: Import MDG Technology to Model](http://sparxsystems.com/enterprise_architect_user_guide/13.0/modeling_tools/importmdgtechnologies.html)
+  - [SPARX: Manage MDG Technologies](http://sparxsystems.com/enterprise_architect_user_guide/13.0/modeling_tools/manage_mdg_technologies.html)
