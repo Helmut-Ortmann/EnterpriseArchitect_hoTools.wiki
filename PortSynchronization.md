@@ -28,11 +28,11 @@ File, Settings General
 
 The following table show the mechanism of synchronization and handling of deleted Ports in the Port type (Class/Block).
 
-| Option | Description      |
-|--------|------------------|
-| Off    | Don't syncronize Ports|
-| Only add Ports    | Ports are only added, manually added Ports are remaining |
-| Mark Ports as Deleted    | Add suffix "_DeleteMe" to Port name |
-| Delete    | Add suffix "_DeleteMe" to Port name |                         
+| Option                   | Description                                              |
+|--------                  |----------------------------------------------------------|
+| Off                      | Don't syncronize Ports                                   |
+| Only add Ports           | Ports are only added, manually added Ports are remaining |
+| Mark Ports as Deleted    | Add suffix "_DeleteMe" to Port name                      |
+| Delete                   | Delete Port                                              |                         
 
 

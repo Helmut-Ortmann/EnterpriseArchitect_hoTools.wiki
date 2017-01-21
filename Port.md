@@ -20,17 +20,24 @@ The Port features were mostly intended for embedded systems. Behind the scene ar
 
 | Button Name | Description                                |
 |-------------|--------------------------------------------|
-| SP          | **S**how **P**ort, Parameter, Action Pin   |
+| SP          | **S**how **P**ort, [Port Synchronization](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/PortSynchronization), Parameter, Action Pin   |
 | HP          | **H**ide **P**ort, Parameter, Action Pin   |
 | SPL         | **S**how **P**ort **L**abel, Parameter, Action Pin|
 | HPL         | **H**ide **P**ort **L**abel, Parameter, Action Pin|
 | SPT         | **S**how **P**ort **T**ype                 |
 | HPT         | **H**ide **P**ort **T**ype                 |
 
-
 Select:
 - Nothing ==> Run for all Diagram Node 
 - Diagram Node ==> Run for selected Diagram Nodes
+
+### Part Port Synchronization
+
+**SP** Show Port, supports the synchronization of Ports between a Block/Class Ports and its Parts. 
+
+See [Port Synchronization](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/PortSynchronization)
+
+
 
 
 ### Advanced Features
