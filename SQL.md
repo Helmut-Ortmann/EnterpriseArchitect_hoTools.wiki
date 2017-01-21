@@ -12,7 +12,7 @@ Run SQL and output results in EA Model Search Window with Macros and <Search Ter
 
 ## Features
 - SQL on file system, you may also use your beloved Editor (*.sql files)
-- [Tab Editor](#tab-editing)
+- [Tab Editor](#tab-editing) / [Edit SQL with External Editor](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SqlExternalEdit)
 - [SQL Macros](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlMacros) (the well known + a lot more)
 - [SQL Templates](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlTemplates) (give it a try)
 - &lt;Search Term> (as you know it from EA)
@@ -81,7 +81,7 @@ see also: [Settings SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_h
 
 ## References
 
-- [Edit SQL with External Editor](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ExecuteSearch)
+- [Edit SQL with External Editor](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SqlExternalEdit)
 - [Execute Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ExecuteSearch)
 - [Export SQL results to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
 - [Export csv from Clipboard to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
