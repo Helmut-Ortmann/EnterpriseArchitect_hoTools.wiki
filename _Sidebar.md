@@ -30,6 +30,7 @@
     * [Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
     * [SQL + Script ](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsSqlAndScript)  
 * [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL)
+  * [External Editor](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SqlExternalEditor) 
   * [Export to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export) 
   * [Macros](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlMacros)
   * [Tab Editing](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL#tab-editing)

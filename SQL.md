@@ -81,6 +81,7 @@ see also: [Settings SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_h
 
 ## References
 
+- [Edit SQL with External Editor](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ExecuteSearch)
 - [Execute Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ExecuteSearch)
 - [Export SQL results to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
 - [Export csv from Clipboard to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
