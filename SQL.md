@@ -97,5 +97,5 @@ see also: [Settings SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_h
 
 ## References
 - [Setting](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsSqlAndScript)
-- [Find Search]((https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindSearch) 
-- [Execute Search]((https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ExecuteSearch) 
+- [Find Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindSearch) 
+- [Execute Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ExecuteSearch) 
