@@ -55,6 +55,7 @@ Enter your &lt;Search Term&gt;, here 'XX', and
 
 ![](http://i.imgur.com/wHKZ961.png)
 
+## Comment
 
 ```    
 // ---------------------------------------------
