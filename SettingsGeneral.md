@@ -42,3 +42,19 @@ You may load the hoTools example MDGs
 
 ### hoTools with all possible features
 ![](http://i.imgur.com/DmadEu3.png)    ![](http://i.imgur.com/lM2XJs4.png)
+
+## References
+
+- [Composite switch](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Composite)
+- [Conveyed items](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ConveyedItems)
+- [Display Behavior](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DisplayBehavior)
+- [Favorites](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Favorite)
+- [Find uasage](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindUsage)
+- [Line Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LineStyle)  
+- [Locate Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LocateOperation)
+- [Locate Type](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LocateType)
+- [Port](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Port)
+  - [Port synchronization](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/PortSynchronization)
+- [Quick Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/QuickSearch)
+- [Reverse direction of diagram link](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Port)
+- [Update Parameter](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/UpdateParameter)         

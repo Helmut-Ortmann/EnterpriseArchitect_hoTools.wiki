@@ -1,6 +1,7 @@
 ## Find Usage
 
 Find usage of the selected 
+
 - Diagram
 - Element
 - Method
@@ -22,3 +23,15 @@ These EA Searches are part of the MDGs:
 
 You may install them:
 ![](http://i.imgur.com/3VyZJhF.png)
+
+## Configure
+
+File, Settings General, Advanced Features
+
+
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsGeneral.png)
+
+
+## References
+
+[Settings General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)

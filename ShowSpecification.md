@@ -11,3 +11,15 @@ Procedure:
 
 Note: hoTools starts the file with the Windows association for the respective file type.
 
+## Configure
+
+File, Settings General, Advanced Features
+
+
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsGeneral.png)
+
+
+## References
+
+[Settings General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
+
