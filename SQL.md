@@ -3,7 +3,9 @@ Environment to develop and run SQL scripts. Part of [installation](https://githu
 To quickly access EA Items you can choose from a wide range of [SQL Macros](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlMacros). hoTools stores all SQL scripts as files.
 
 Run SQL and output results in EA Model Search Window with Macros and <Search Term>:
-- Query, [Copy SQL results to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Do-Features.md)
+
+- Query
+- [Copy SQL results to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Do-Features.md)
 - Insert
 - Update
 - Remove
@@ -53,30 +55,11 @@ Enter your &lt;Search Term&gt;, here 'XX', and
 
 ![](http://i.imgur.com/wHKZ961.png)
 
-## Load Tab from recent files
-![](http://i.imgur.com/Y5v9Cda.png)
 
-## Insert Template
-
-Template give you a small but runnable example how to achieve something. 
-
-![](http://i.imgur.com/YuCgfiI.png)
-
-
-## Insert Macro
-
-Just right click and insert the Macro at the cursor position.
-
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SqlMacros.png)
-
-
-## Comments
-
-Use comments to understand your queries after your great holidays. Just use the familiar:
-```
-//----------------------------------------------
+```    
+// ---------------------------------------------
 // This is my most worthy Query
-//---------------------------------------------
+// ---------------------------------------------
 ```
 
 ## ToolTips guide you
@@ -96,6 +79,11 @@ see also: [Settings SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_h
  
 
 ## References
-- [Setting](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsSqlAndScript)
-- [Find Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindSearch) 
-- [Execute Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ExecuteSearch) 
+
+- [Execute Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ExecuteSearch)
+- [Export SQL results to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
+- [Export csv from Clipboard to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
+- [Find Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindSearch)
+- [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools)
+- [Settings SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsSqlAndScript)
+- [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL)
