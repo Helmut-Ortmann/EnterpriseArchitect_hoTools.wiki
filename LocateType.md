@@ -1,6 +1,8 @@
 ## Locate Type
 
-The Click locates the type of a selected item, attribute or connector. There are many possibilities, give it a try.
+Select the Element / Node you want to jump to the browser location of the Type and Click on "Locate Type".
+
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/LocateType.png)
 
 Select ...
 ### Connector

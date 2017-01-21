@@ -1,6 +1,6 @@
 ## Port
 
-Ports are powerful means to define a structure with specified points of interactions (Ports). The Port type is the specification of the interaction point. It also works for:
+Ports are powerful means to define a structure with specified points of interactions (Ports). The Port type is the specification of the interaction point. hoTools also works for:
 - SysML Part
 - Activity Parameter (no type supported)
 - Action Pin (no type supported)
@@ -42,6 +42,8 @@ See [Port Synchronization](https://github.com/Helmut-Ortmann/EnterpriseArchitect
 
 ### Advanced Features
 
+- [Locate Port Type](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LocateType)
+- [Locate Part Type](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LocateType)
 - Copy Ports 
 - Delete Ports
 - Connect Ports
@@ -76,4 +78,12 @@ See [Port Synchronization](https://github.com/Helmut-Ortmann/EnterpriseArchitect
 
 ### Configure
 
+See: [Settings General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
+
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsPortParameterPin.png)
+
+
+## References
+- [Locate Type](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LocateType)
+- [Port Synchronization](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/PortSynchronization)
+- [Settings General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
