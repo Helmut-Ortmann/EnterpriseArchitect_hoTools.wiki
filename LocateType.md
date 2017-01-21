@@ -7,7 +7,7 @@ Select the Element / Node you want to jump to the browser location of the Type a
 
 ### Overview
 
-You can select in Diagram, Browser or Search Results and then click on Locate Type.
+You can select in Diagram, Browser or Search Results and then click on Locate Type. If the Project Browser isn't visualbe you may have to change to Project Browser.
 
 | Select                                   | Locate in Browser              |
 |---------                                 |--------------------------------|
@@ -19,7 +19,7 @@ You can select in Diagram, Browser or Search Results and then click on Locate Ty
 |Package Attribute of <<model document>>   | Package to document            | 
 |Part                                      | Part type                      |
 |Port                                      | Port type                      |
-|Model View                                | The Element, package, Diagram in Project Browser (you may have to change the View to Project Browser|
+|Model View                                | The Element, Package, Diagram, etc. in Project Browser |
 |Trigger                                   | Signal                         |
 
 
