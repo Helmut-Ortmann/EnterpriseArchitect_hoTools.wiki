@@ -9,16 +9,18 @@ Select the Element / Node you want to jump to the browser location of the Type a
 
 You can select in Diagram, Browser or Search Results and then click on Locate Type.
 
-| Selects | Locate in Browser              |
-|---------|--------------------------------|
-|Accept Action| Trigger                    |
-|Attribute| Attribute type                 |
-|Interface| Interface                      |
-|Object   | Type of object                 |
-|Operation| Return type of operation       |
-|Part     | Part type                      |
-|Port     | Port type                      |
-|Trigger  | Signal                         |
+| Select                                   | Locate in Browser              |
+|---------                                 |--------------------------------|
+|Accept Action                             | Trigger                        |
+|Attribute                                 | Attribute type                 |
+|Interface                                 | Interface                      |
+|Object                                    | Type of object                 |
+|Operation                                 | Return type of operation       |
+|Package Attribute of <<model document>>   | Package to document            | 
+|Part                                      | Part type                      |
+|Port                                      | Port type                      |
+|Model View                                | The Element, package, Diagram in Project Browser (you may have to change the View to Project Browser|
+|Trigger                                   | Signal                         |
 
 
 There is more to explore.
