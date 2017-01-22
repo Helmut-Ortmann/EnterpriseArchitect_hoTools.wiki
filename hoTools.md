@@ -12,7 +12,7 @@ hoTools offers you the following different tools.
 - [Favorites (+,-, F=Find / Show)](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Favorite)
 - [Navigate](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Navigate)
 - [Create Note/Constraint, Show Feature](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AddNoteOrConstraint)
-- [Port](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Port-features)
+- [Port](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Port)
 - [Copy SQL results to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
 - [Copy CSV of Clipboard to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
 
