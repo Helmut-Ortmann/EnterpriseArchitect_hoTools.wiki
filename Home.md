@@ -8,7 +8,7 @@ hoTools is a graphical EA Addin to make work with EA easier. Many functions are 
 
 The main features are:
 
-- [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools) Assortment of one click Tools ([LineStyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LineStyle), [Visualize Port](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Port), etc)
+- [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools) Assortment of one click Tools ([set LineStyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LineStyle), [show Port](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Port), [Quick Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/QuickSearch), etc)
 - [Find and Replace](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindAndReplace)  
 - [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL)  SQL Workbench with advanced features ([Macros](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlMacro) like #TreeSelectedGUIDS#, [Templates](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlTemplates and more))
 - [Scripts](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts)  Run a Script on SQL results
@@ -36,7 +36,10 @@ Thanks a lot to Thomas Kilian, his great e-books about EA and his countless cont
 - EA-MDG Profiles
 - ..
 
+Thanks a lot to Adrian Lincoln with his [EA Installation Inspector](http://community.sparxsystems.com/community-resources/772-ea-installation-inspecto). EA Installation Inspector helped me finding Add-Ins registration errors.
+
 Thanks a lot for the great packages which make work a lot easier:
+
 - KBCsc, handle CSV
 - ClosedXML, Excel export without Excel
 - DocumentFormat.OpenXml, makes Excel export working
