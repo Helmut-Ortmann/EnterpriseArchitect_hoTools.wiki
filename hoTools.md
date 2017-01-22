@@ -46,6 +46,21 @@ You decide what you see and what you don't see. Configuration makes it possible!
 - [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar)
   - [5 Buttons Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSearches) 
   - 5 Buttons [Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) or [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts)]
+- [Quick Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/QuickSearch)
+- [Set Linestyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LineStyle)
+- [Port](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Port)
+- [Reverse Edge Direction](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ReverseEdgeDirection)
+- [Favorites](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Favorite)
+- [Display Behaviour](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DisplayBehavior)
+- [Show Specifications](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowSpecification)
+- [Update Parameter](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/UpdateParameter)
+- [Locate Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LocateOperation)
+- [Find Usage](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindUsage)
+- [Locate Type](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LocateType)
+- [Composite](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Composite)
+- [Add Note with Feature 'Note'](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AddNoteOrConstraint) 
+- [Add Note](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AddNoteOrConstraint)
+- [Add Constraint](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AddNoteOrConstraint)  
 
 #### SQL
 
@@ -58,36 +73,6 @@ You decide what you see and what you don't see. Configuration makes it possible!
 
 
 
-* References
- * [Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ActivityFromOperation)
- * [Add Note/Constraint](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AddNoteOrConstraint)
- * [Execute Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ExecuteSearch)
- * [Export to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
- * [Find Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindSearch) 
- * [Generate Activity](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ActivityFromOperation)
- * [MDG](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MDG) 
-    * [hoMdgBasic](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MdgBasic)
-    * [hoMdgCompilation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MdgCompilation)
-    * [hoModelView](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoModelViewMDG)
- * [Port show/hide/etc.](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Port)
-   * [Port Synchronization](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/PortSynchronization)  
- * [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts)
-    * [hoDemo2Par.vb](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoDemo2Par)
-    * [hoDemo3Par.vb](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoDemo3Par)
-    * [hoDemoRunSql.vb](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoDemoRunSql)
- * [Searches](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSearches) 
- * [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
- * [Show Folder](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowFile)
- * [Show Specifications](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowSpecification)
- * [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL)
-    * [External Editor](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SqlExternalEditor)
-    * [Export to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)    
-    * [SQL Macros](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlMacros)
-    * [SQL Templates](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlTemplates)
-    * [SQL Error](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlError)
-    * [Wild cards](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/WildCards)
-    * [Find Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindSearch)
-* [Installation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Installation) 
-* [Implementation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Implementation) 
+
 
 
