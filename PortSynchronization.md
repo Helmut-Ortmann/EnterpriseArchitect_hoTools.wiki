@@ -1,9 +1,10 @@
 ## Port Synchronization
+
 ### Principle
 
-Port synchronization works for parts that are typed by a classifier (Class, Block). In this situation, EA ensures consistency between ports of the part and its type (Class, Block). It is possible to add ports to a part manually. Manually adding ports is dangerous regarding consistency.
+Port synchronization works for parts/properties that are typed by a classifier (Class, Block). In this situation, EA ensures consistency between ports of the part/property and its type (Class, Block). It is possible to add ports to a part/property manually. Manually adding ports is dangerous regarding consistency.
 
-You can create a part without EA generating its ports.
+You can create a part/property without EA generating its ports. After you visualize it EA generates the port.
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/PartPortSynchronization.png)
 
@@ -19,6 +20,27 @@ synchronizes Part with its Class/Block and links them to the defining port of th
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/PortInAction.png)
  
+
+### EA Background
+
+EA synchronizes Ports of Class/Blocks and their dependent Part/Properties. In EA13 You create a Part/Property by:
+
+- Create a class or a block, let say 'Class1'
+- Create some ports, let say 'Port1' and 'Port2' 
+- Drag 'Class1' onto a Composite Structure or IBD Diagram
+- Choose 'Create Property', let say 'Property1'
+- EA creates a property 'Property1' with the type 'Class1'
+  - Note: EA internal type is 'Part' and the visualized is 'Property', a little confusing
+- The first time you visualize the Ports of 'Property1' EA creates the Ports from 'Class1'
+  - Usually, you do it by:
+    - Creation
+    - Dialog "Structural Elements" 
+- After creating the ports of 'Property1', they are connected to the ports of 'Class1'
+  - Changing port name of a 'Class1' port results in changing the port name in 'Property1'
+  - Deleting port of a 'Class1' port results in changing the port name in 'Property1'   
+  - Adding a port to 'Class1' results in adding a port to 'Property1'
+- EA implements this behavior with PDATA3 of 'Property' Port holding the GUID of the corresponding 'Class1' Port
+
 
 ### Configuration
 
