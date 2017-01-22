@@ -44,8 +44,8 @@ You decide what you see and what you don't see. Configuration makes it possible!
 #### hoTools
 
 - [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar)
-  - [5 Buttons Searche](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSearches) 
-  - [5 Buttons [Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Service) or [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Script)]
+  - [5 Buttons Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSearches) 
+  - 5 Buttons [Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Service) or [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Script)]
 
 #### SQL
 
