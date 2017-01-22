@@ -2,7 +2,7 @@
 
 hoTools supports additional useful features via the hoTools Menu entry "Do". 
 
-Note that these Menu entries may be dependant on your [General Settings](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral) and you may not see all.
+Note that these Menu entries may be dependent on your [General Settings](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral) and you may not see all.
 
 | Name                                 | Description                                 |
 |--------------------------------------|---------------------------------------------|
