@@ -11,3 +11,12 @@ With [General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wik
 - Explorer
 - Total Commander
 - etc. 
+
+
+## Configuration
+
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsGeneral.png)
+
+##References
+
+- [General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)

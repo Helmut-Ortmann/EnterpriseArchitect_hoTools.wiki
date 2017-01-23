@@ -17,6 +17,8 @@ You want your hoTools SQL query in Excel with Clipboard and so:
 
 Note that these Menu entries may be dependent on your [General Settings](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral) and you may not see all.
 
+## Menu Do
+
 | Name                                 | Description                                 |
 |--------------------------------------|---------------------------------------------|
 | Export SQL results to Excel          | Exports the SQL results of the current &lt;Search Name&gt; to Excel. No Excel is required. |
