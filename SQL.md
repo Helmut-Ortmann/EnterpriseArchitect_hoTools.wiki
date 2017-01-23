@@ -12,7 +12,7 @@ It's integrated in [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchite
 Part of [installation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Installation) is a sql.zip file with a lot of example scripts. You can start with these or with elaborate [SQL Templates](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlTemplates).
 To quickly access EA Items you can choose from a wide range of [SQL Macros](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlMacros). hoTools stores all SQL scripts as files.
 
-Run SQL and output results in EA Model Search Window with Macros and <Search Term>:
+Run SQL and output results in EA Model Search Window with Macros and &lt;Search Term>:
 
 - Query
 - Insert
