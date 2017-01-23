@@ -48,7 +48,7 @@ Thanks a lot for the great packages which make work a lot easier:
 - DuoVia.FuzzyStrings, FUZZY search
 - and more
 
-Thanks for the great websites from which I got ideas, snippets and more. Here nameless but not forgotten.
+Thanks for the great websites from which I got ideas, snippets and more. Nameless but not forgotten.
 
 Sorry to all I benefited from but wasn't able to mention. 
 

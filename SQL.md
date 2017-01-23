@@ -1,14 +1,24 @@
-## SQL 
-Environment to develop and run SQL scripts. Part of [installation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Installation) is a sql.zip file with a lot of example scripts. You can start with these or with elaborate [SQL templates](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlTemplates).
+## SQL
+
+hoTools SQL has the features I have missed in daily project work. There are  Macros I missed in EA, Templates to start from, tabbed editing to quickly switch between SQLs and of course all the benefits of using files and using my beloved SQL Editor.
+
+It's integrated in [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools) so you can:
+
+- Execute SQL from freely definable [Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
+- Execute SQL from [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar)
+- Execute SQL by [Quick Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/QuickSearch)
+- Find SQL by [Auto Complete](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindSearch#autocomplete), [Fuzzy Find](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindSearch#find_search) or just typing the SQL name 
+
+Part of [installation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Installation) is a sql.zip file with a lot of example scripts. You can start with these or with elaborate [SQL Templates](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlTemplates).
 To quickly access EA Items you can choose from a wide range of [SQL Macros](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlMacros). hoTools stores all SQL scripts as files.
 
 Run SQL and output results in EA Model Search Window with Macros and <Search Term>:
 
 - Query
-- [Copy SQL results to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Do-Features.md)
 - Insert
 - Update
-- Remove
+- Delete
+- [Export SQL results to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Do-Features.md)
 
 ## Features
 - SQL on file system, you may also use your beloved Editor (*.sql files)
