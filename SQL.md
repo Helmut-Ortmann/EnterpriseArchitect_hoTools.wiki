@@ -18,7 +18,8 @@ Run SQL and output results in EA Model Search Window with Macros and &lt;Search 
 - Insert
 - Update
 - Delete
-- [Export SQL results to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Do-Features.md)
+- [Export SQL results to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
+- [Export Clipboard csv to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
 
 ## Features
 - SQL on file system, you may also use your beloved Editor (*.sql files)
