@@ -1,6 +1,19 @@
 ## Export Excel & co
 
-hoTools supports additional useful features via the hoTools Menu entry "Do". 
+You have run a query with EA or hoTools:
+
+- EA: Copy result to Clipboard (CTRL+A, CTRL+C)
+- hoTools: Do, Export csv of Clipboard to Excel (you don't need Excel)
+
+
+You want your hoTools SQL query in Excel with Clipboard and so:
+
+- hoTools: Choose your hoTools SQL Search (e.g. in [Quick Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/QuickSearch)
+- hoTools: Do, Export SQL to Excel (you don't need Excel)
+
+
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/DoExport.png)
+
 
 Note that these Menu entries may be dependent on your [General Settings](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral) and you may not see all.
 
@@ -19,4 +32,21 @@ Note that these Menu entries may be dependent on your [General Settings](https:/
 
 ### Menu Do in SQL and Script
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/MenuSqlDo.png)
+
+##Configuration
+
+see: [Setting SQL + Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsSqlAndScript)
+
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsSqlAndScript)
+
+
+##References
+
+- [Execute Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ExecuteSearch)
+- [Find Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindSearch)
+- [Quick Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/QuickSearch)
+- [Settings General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
+- [Setting SQL + Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsSqlAndScript)
+- [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Sql)
+
 
