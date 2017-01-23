@@ -2,17 +2,18 @@
 
 Just click .. and immediately see your results!
 
-hoTools offers you the following different tools. 
-- [Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/GlobalKeys) Lock Package, Checkin,.. EA Searches & [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Sql) 
-- [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar) EA Searches & [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Sql) 
-- [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar) hoTools Services
-- [Quick Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/QuickSearch) (here 'Simple')
+hoTools offers you the following different features:
+ 
+- [Global Keys:](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/GlobalKeys) 
+- [Toolbar:](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar) EA Searches & [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Sql) 
+- [Toolbar:](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar) [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) & [Scripts](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts)
+- [Quick Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/QuickSearch) &lt;Search Name>, &lt;Search Term> 
 - [Set Linestyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LineStyle)
 - [Conveyed Items](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ConveyedItems) Get Conveyed Items, Get Connector of Conveyed Items
 - [Favorites (+,-, F=Find / Show)](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Favorite)
 - [Navigate](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Navigate)
 - [Create Note/Constraint, Show Feature](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AddNoteOrConstraint)
-- [Port](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Port)
+- [Port](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Port) + [Property Port Synchronization](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/PortSynchronization)
 - [Copy SQL results to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
 - [Copy CSV of Clipboard to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
 
@@ -25,8 +26,8 @@ You decide what you see and what you don't see. Configuration makes it possible!
 ### hoTools Full
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/hoToolsFull.png)
 ### hoTools with Linestyle
-- Quick Search
-- Linestyle
+- [Quick Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/QuickSearch) &lt;Search Name>, &lt;Search Term> 
+- [Set Linestyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LineStyle)
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/hoToolsWithLineStyle.png)
 
@@ -39,13 +40,15 @@ You decide what you see and what you don't see. Configuration makes it possible!
  * [Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys) for EA Searches and hoTools Services 
  * [SQL + Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsSqlAndScript) Power of SQL and Script on SQL results
 
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsGeneral.png)
+
 ### References
 
 #### hoTools
 
 - [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar)
-  - [5 Buttons Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSearches) 
-  - 5 Buttons [Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) or [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts)]
+  - 5 Buttons [Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSearches) 
+  - 5 Buttons [Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) or [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts)
 - [Quick Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/QuickSearch)
 - [Set Linestyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LineStyle)
 - [Port](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Port)
@@ -62,11 +65,6 @@ You decide what you see and what you don't see. Configuration makes it possible!
 - [Add Note](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AddNoteOrConstraint)
 - [Add Constraint](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AddNoteOrConstraint)  
 
-#### SQL
-
-#### Script
-
-#### Find & Replace
 
 #### Installation
 
