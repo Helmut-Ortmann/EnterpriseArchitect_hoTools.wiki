@@ -1,9 +1,13 @@
 ## Toolbar 
 
+
+
 Quick access with Toolbar buttons to 
 
 - 5 [Searches](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSearches)
 - 5 [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) or [Scripts](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts)
+
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ToolbarWithService.png)
 
 Configure an Action for your Toolbar button:
 
@@ -37,31 +41,6 @@ Enter your Key Combination like 'CTRL+F1' and run the stored [Service](https://g
 | [Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) | LockPackage | Run the Service |
 | [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts)| hoDemo.run | Run the Script|
 
-### Example EA Searches
-
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ExampleEASearches.png)
-
-
-You can configure:
-- Caption of Button
-- EA Search Name
-- <Search Term> which is passed to the Search
-- Tooltip
-
-
-### Example Service
-
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ToolbarWithService.png)
-
-
-You can configure:
-- Caption of Button
-- [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
-
-The [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) contains:
-- Service Name
-- Description=Tooltip
-- Service Name
 
 ### Example
 
