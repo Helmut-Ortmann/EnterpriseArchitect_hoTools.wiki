@@ -33,7 +33,7 @@ Enter your Key Combination like'CTRL+F1' and run the stored Search.
 
 ### Service / Script 
 
-Enter your Key Combination like 'CTRL+F1' and run the stored [Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) or [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts).
+Press your Button and run the stored [Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) or [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts).
 
 
 | Type      | Name |   Description                             | 
@@ -45,7 +45,7 @@ Enter your Key Combination like 'CTRL+F1' and run the stored [Service](https://g
 ### Example
 
 - Button 'M1' may run the Search to display my modules
-- Button 'TDia' may run the SQL Query TopDiagrams.sql
+- Button 'TDia' may run the [SQL Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL) TopDiagrams.sql
 - Button 'L' may lock the selected Package (see [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services))
 - Button 'UL' may unlock the selected Package (see [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services))
 - Button 'ULA' may unlock all items locked by current user (see [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services))
