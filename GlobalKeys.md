@@ -56,7 +56,7 @@ To define the SQL search path for your SQL Scripts define it by a semicolon sepe
 
 File, Setting General 
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsGenerals.png)
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsGeneral.png)
 
 ### References
 
