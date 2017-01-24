@@ -37,15 +37,16 @@ Enter your Key Combination like 'CTRL+F1' and run the stored [Service](https://g
 
 - 'F1+Shift+Ctrl' may run the Search to display my modules
 - 'F2+Shift+Ctrl' may run the SQL Query TopDiagrams.sql
-- 'F1+Ctrl' may lock the selected Package (see [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services))
-- 'F2+Ctrl' may unlock the selected Package (see [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services))
-- 'F3+Ctrl' may unlock all items locked by current user (see [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
-- 'F4+Ctrl' may run your Script 'UpdateMyModule.Run' (see [Scripts](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts)
+- 'F3+Ctrl' may lock the selected Package (see [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services))
+- 'F4+Ctrl' may unlock the selected Package (see [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services))
+- 'F5+Ctrl' may unlock all items locked by current user (see [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services))
+- 'F6+Ctrl' may run your Script 'UpdateMyModule.Run' (see [Scripts](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts))
 
 ### Settings
+
 #### Settings Global Keys
 
-Configuration Keys and the  keys are available in EA.
+File, Settings Global Keys.
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsGlobalKeys.png)
 
@@ -53,7 +54,9 @@ Configuration Keys and the  keys are available in EA.
 
 To define the SQL search path for your SQL Scripts define it by a semicolon seperated list:
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsGGenerals.png)
+File, Setting General 
+
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsGenerals.png)
 
 ### References
 
