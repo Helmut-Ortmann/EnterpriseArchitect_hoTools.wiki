@@ -12,13 +12,19 @@ Then later just press the Key combination like 'CTRL+F1' and hoTools performs th
 
 ### Search
 
+Enter your Key Combination like'CTRL+F1' and run the stored Search.
+
 | Type      | &lt;Search Name> | &lt;Seach Term> |  Description                             | 
 |-----------|------------------|-----------------|------------------------------------------|
 | [EA Search](http://sparxsystems.com/enterprise_architect_user_guide/13.0/model_navigation/search_view.html) | Simple           | my              |  Search with EA Search 'Simple' for 'my' |
 | [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts)| myScript.sql | mySearchTerm* | Run the hoTools SQL script file|
 
 
+
 ### Sercice / Script 
+
+Enter your Key Combination like'CTRL+F1' and run the stored [Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) or [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts).
+
 
 | Type      | Name |   Description                             | 
 |-----------|------|------------------------------------------|
@@ -46,15 +52,21 @@ with a global key combination.
 - 'F2+Shift+Ctrl' may run the SQL Query TopDiagrams.sql
 - 'F1+Ctrl' may lock the selected Package (see [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services))
 - 'F2+Ctrl' may unlock the selected Package (see [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services))
-- 'F3+Ctrl' may unlock all items locked by current user (see [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services))
-
-
+- 'F3+Ctrl' may unlock all items locked by current user (see [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
+- 'F4+Ctrl' may run your Script 'UpdateMyModule.Run' (see [Scripts](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts)
 
 ### Settings
+#### Settings Global Keys
 
 Configuration Keys and the  keys are available in EA.
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsGlobalKeys.png)
+
+#### Setting General
+
+To define the SQL search path for your SQL Scripts define it by a semicolon seperated list:
+
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsGGenerals.png)
 
 ### References
 
