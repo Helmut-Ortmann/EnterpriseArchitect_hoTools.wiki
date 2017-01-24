@@ -1,5 +1,34 @@
 ## Global Keys
 
+Configure an Action:
+
+- [Searches](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSearches) 
+- [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services), a predefined action
+- [Scripts](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts), your beloved script in your script language 
+
+you want to perform on a free key combination like'CTRL+F1'.
+
+Then later just press the Key combination like 'CTRL+F1' and hoTools performs the stored Action. The stored Action may use selected EA items like Packages, Diagrams, Model-Elements, Attributes, Search Results, etc. 
+
+### Search
+
+| Type      | &lt;Search Name> | &lt;Seach Term> |  Description                             | 
+|-----------|------------------|-----------------|------------------------------------------|
+| EA Search | Simple           | my              |  Search with EA Search 'Simple' for 'my' |
+| [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts)| myScript.sql | mySearchTerm* | Run the hoTools SQL script file|
+
+
+### Sercice / Script 
+
+| Type      | Name |   Description                             | 
+|-----------|------|------------------------------------------|
+| [Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts) | LockPackage | Run the Service |
+| [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts)| hoDemo.run | Run the Script|
+
+
+
+- EA Search
+- Name or path of file with a [hoTools SQL]
 Run your [Searches](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSearches) or a predefined hoTools [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) with just a key combination (e.g.: 'CTRL+F1') from everywhere in EA at any time.  
 
 With [Configuration Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys) you can define Global Keys to run
@@ -23,9 +52,15 @@ with a global key combination.
 
 ### Settings
 
-Settings and which keys are available in EA.
+Configuration Keys and the  keys are available in EA.
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsGlobalKeys.png)
+
+### References
+
+- [Searches](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSearches)
+- [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
+- [Scripts](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
 
 
 

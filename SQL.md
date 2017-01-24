@@ -1,6 +1,8 @@
 ## SQL
 
-hoTools SQL has the features I have missed in daily project work. There are  [Macros](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlMacros) I missed in EA, [Templates](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlTemplates) to start from, [tabbed editing](#tab-editing) to quickly switch between SQLs and of course all the benefits of using files and using my beloved [SQL Editor](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SqlExternalEdit).
+Run an SQL script file like 'myScript.sql' or 'c:\mySearches\myScript.sql'.
+
+hoTools SQL has the Search features I have missed in daily project work. There are  [Macros](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlMacros) I missed in EA, [Templates](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlTemplates) to start from, [tabbed editing](#tab-editing) to quickly switch between SQLs and of course all the benefits of using files and using my beloved [SQL Editor](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SqlExternalEdit).
 
 It's integrated in [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools) so you can:
 
