@@ -1,12 +1,14 @@
 ## Export Excel & co
 
-You have run a query with EA or hoTools:
+**You have run a query with EA or hoTools:**
 
 - EA: Copy result to Clipboard (CTRL+A, CTRL+C)
 - hoTools: Do, Export csv of Clipboard to Excel (you don't need Excel)
 
+Note: csv has some limitations. Notes, special characters may cause issues.
 
-You want your hoTools SQL query in Excel with Clipboard and so:
+
+**You want your hoTools SQL query in Excel with Clipboard and so:**
 
 - hoTools: Choose your hoTools SQL Search (e.g. in [Quick Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/QuickSearch)
 - hoTools: Do, Export SQL to Excel (you don't need Excel)
@@ -18,6 +20,8 @@ You want your hoTools SQL query in Excel with Clipboard and so:
 Note that these Menu entries may be dependent on your [General Settings](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral) and you may not see all.
 
 ## Menu Do
+
+Besides Export from *.csv or hoTools [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Sql) the Menu Do contains some further useful features:
 
 | Name                                 | Description                                 |
 |--------------------------------------|---------------------------------------------|

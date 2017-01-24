@@ -2,6 +2,12 @@
 
 Select the Element / Node you want to jump to the browser location of the Type and Click on "Locate Type".
 
+hoTools shows in Project Browser:
+
+- Type of a classifier
+- Behavior Diagram of Activity/Operation and vice versa
+- A typical model element I would want to know while clicking on something
+
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/LocateType.png)
 
 
@@ -16,7 +22,7 @@ You can select in Diagram, Browser or Search Results and then click on Locate Ty
 |Interface                                 | Interface                      |
 |Object                                    | Type of object                 |
 |Operation                                 | Return type of operation       |
-|Package Attribute of <<model document>>   | Package to document            | 
+|Package Attribute of &lt;&lt;model document>>   | Package to document            | 
 |Part                                      | Part type                      |
 |Port                                      | Port type                      |
 |Model View                                | The Element, Package, Diagram, etc. in Project Browser |
@@ -30,7 +36,7 @@ If Package and it is a ModelDocument: Select the Package
 
 ## Configure
 
-File, Settings General, Advanced Features
+[File, Settings General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral), Advanced Features
 
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsGeneral.png)
@@ -38,7 +44,7 @@ File, Settings General, Advanced Features
 
 ## References
 
-[Settings General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
+- [Settings General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
 
 
 

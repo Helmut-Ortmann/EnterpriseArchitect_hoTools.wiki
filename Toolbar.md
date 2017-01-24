@@ -22,7 +22,7 @@ Then later just press the named Button and hoTools performs the stored Action. T
 
 ### Search
 
-Enter your Key Combination like'CTRL+F1' and run the stored Search.
+Enter your Button and run the stored Search.
 
 | Type      | &lt;Search Name> | &lt;Seach Term> |  Description                             | 
 |-----------|------------------|-----------------|------------------------------------------|
@@ -72,6 +72,8 @@ To define the SQL search path for your SQL Scripts define it by a semicolon sepe
 - [Searches](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSearches)
 - [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
 - [Scripts](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
+- [Export csv of Clipboard to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
+- [Export result of hoTools SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
 - Settings
   - [File, Settings Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
   - [File, Setting General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
