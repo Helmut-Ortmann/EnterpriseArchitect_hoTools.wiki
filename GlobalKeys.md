@@ -46,7 +46,7 @@ Enter your Key Combination like 'CTRL+F1' and run the stored [Service](https://g
 
 #### Settings Global Keys
 
-[File, Settings Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGlobalKeys)
+[File, Settings Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsGlobalKeys.png)
 
@@ -64,7 +64,7 @@ To define the SQL search path for your SQL Scripts define it by a semicolon sepe
 - [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
 - [Scripts](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
 - Settings
-  - [File, Settings Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGlobalKeys)
+  - [File, Settings Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
   - [File, Setting General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
 
 
