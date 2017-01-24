@@ -2,9 +2,9 @@
 
 Configure an Action:
 
-- [Searches](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSearches) 
-- [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services), a predefined action
-- [Scripts](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts), your beloved script in your script language 
+- [Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSearches) 
+- [Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services), a predefined action
+- [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts), your beloved script in your script language 
 
 you want to perform on a free key combination like'CTRL+F1'.
 
@@ -14,7 +14,7 @@ Then later just press the Key combination like 'CTRL+F1' and hoTools performs th
 
 | Type      | &lt;Search Name> | &lt;Seach Term> |  Description                             | 
 |-----------|------------------|-----------------|------------------------------------------|
-| EA Search | Simple           | my              |  Search with EA Search 'Simple' for 'my' |
+| [EA Search](http://sparxsystems.com/enterprise_architect_user_guide/13.0/model_navigation/search_view.html) | Simple           | my              |  Search with EA Search 'Simple' for 'my' |
 | [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts)| myScript.sql | mySearchTerm* | Run the hoTools SQL script file|
 
 
@@ -22,7 +22,7 @@ Then later just press the Key combination like 'CTRL+F1' and hoTools performs th
 
 | Type      | Name |   Description                             | 
 |-----------|------|------------------------------------------|
-| [Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts) | LockPackage | Run the Service |
+| [Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) | LockPackage | Run the Service |
 | [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts)| hoDemo.run | Run the Script|
 
 
