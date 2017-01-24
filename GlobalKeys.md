@@ -21,9 +21,9 @@ Enter your Key Combination like'CTRL+F1' and run the stored Search.
 
 
 
-### Sercice / Script 
+### Service / Script 
 
-Enter your Key Combination like'CTRL+F1' and run the stored [Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) or [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts).
+Enter your Key Combination like 'CTRL+F1' and run the stored [Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) or [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts).
 
 
 | Type      | Name |   Description                             | 
@@ -33,19 +33,6 @@ Enter your Key Combination like'CTRL+F1' and run the stored [Service](https://gi
 
 
 
-- EA Search
-- Name or path of file with a [hoTools SQL]
-Run your [Searches](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSearches) or a predefined hoTools [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) with just a key combination (e.g.: 'CTRL+F1') from everywhere in EA at any time.  
-
-With [Configuration Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys) you can define Global Keys to run
-
-- Searches
-  - EA [Searches](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSearches)
-  - [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL) Searches 
-    (in fact an SQL file (*.sql) in the paths defined in [SQL + Script settings](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsSqlAndScript) settings)
-- hoTools [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
-
-with a global key combination.
 ### Example
 
 - 'F1+Shift+Ctrl' may run the Search to display my modules
