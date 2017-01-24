@@ -1,8 +1,8 @@
 ## Searches
 ### Define Searches
 You can define Searches by:
-- EA
-- [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL) hoTools SQL development environment
+- [EA Search](http://sparxsystems.com/enterprise_architect_user_guide/13.0/model_navigation/search_view.html) 
+- [SQL Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL) hoTools SQL development environment
 
 All SQL Searches and the &lt;Search Term> allow to use [wild card](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/WildCards). hoTools automatically transforms the wild card into the one supported by your DB (database).
 
