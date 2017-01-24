@@ -1,11 +1,11 @@
 ## Why hoTools?
 
-I likes when things run smoothly and easyly, without searching or thinking a lot. An [EA SQL error message](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SqlError) with means almost nothing to me was the start. Thinking, searching - ah remember, there was something, a file were I can get this message - just....
+I like when things run smoothly and easyly, without searching or thinking a lot. An [EA SQL error message](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SqlError) with means almost nothing to me was the start. Thinking, searching - ah remember, there was something, a file were I can get this message - just....
 
 **That bothers me.**
 
 Another story:
-Good modeling is like feeling as an author who explains the topic at hand to his audience, the reader of the model. Therefore making easy to read diagrams with a lot of annotations and just good looking is a challenge. That was the birth of [LineStyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LineStyle) and the annotation features [Add Note/Constraint/NoteFeature](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AddNoteOrConstraint) 
+Good modeling is like feeling as an author who explains the topic at hand to his audience, the reader of the model. Therefore making easy to read diagrams with a lot of annotations and just good looking is a challenge. That was the birth of [LineStyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LineStyle) and the annotation features [Add Note/Constraint/NoteFeature](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AddNoteOrConstraint). 
 
 
 It's easy, being frustrated and finding a solution which will enjoy me often. That was the first step to hoTools, a remedy against bothering, searching, pressing a lot of keys and more.
