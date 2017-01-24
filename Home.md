@@ -1,3 +1,18 @@
+## Why hoTools?
+
+I likes when things run smoothly and easyly, without searching or thinking a lot. An [EA SQL error message](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SqlError) with means almost nothing to me was the start. Thinking, searching - ah remember, there was something, a file were I can get this message - just....
+
+**That bothers me.**
+
+Another story:
+Good modeling is like feeling as an author who explains the topic at hand to his audience, the reader of the model. Therefore making easy to read diagrams with a lot of annotations and just good looking is a challenge. That was the birth of [LineStyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LineStyle) and the annotation features [Add Note/Constraint/NoteFeature](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AddNoteOrConstraint) 
+
+
+It's easy, being frustrated and finding a solution which will enjoy me often. That was the first step to hoTools, a remedy against bothering, searching, pressing a lot of keys and more.
+
+**Besides, I enjoy to automate and make things run easily.**
+
+
 ## What is hoTools?
 
 hoTools is a graphical EA Addin to make work with EA easier. Many functions are tuned to perform everyday work with one mouse click. 
@@ -54,6 +69,23 @@ Sorry to all I benefited from but wasn't able to mention.
 
 
 Have a look. It's worth the effort!
+
+## References
+
+- [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools)
+  - [Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/GlobalKeys) 
+  - [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar)
+- [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL)
+- [Scripts](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts)
+- [Installation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Installation)
+- Settings
+  * [General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
+  * [LineStyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings_Default_Linestyle)
+  * [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
+  * [Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
+  * [SQL + Script ](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsSqlAndScript)  - 
+
+
 
 
 

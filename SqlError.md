@@ -1,9 +1,16 @@
 ## SQL Errors
 
-hoTools shows you what you needs to analyze what happens by:
+hoTools shows you what you needs to analyze what has happened.
+
+**After getting the error by:**
+
 - Show the last error
 - Show the last SQL hoTools send to your database
-- When the error occurs or
-- Via Menu 
+- When the error occurs 
 
-![](http://i.imgur.com/nOQpZn1.png)
+**Via Menu by:**
+
+- Help,
+- Show last SQL Error
+
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/LastSqlStringSentToEa.png)

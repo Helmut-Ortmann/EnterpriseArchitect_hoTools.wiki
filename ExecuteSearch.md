@@ -13,6 +13,19 @@ The results you see in the EA Model Search Window, as usual. You can Export the 
 - [Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
 - [From csv in Clipboard to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
 
+### See the SQL Error
+
+I often ask: What have I done wrong with my SQL?
+
+Just
+
+- Help,
+- Last SQL Error
+
+und you often see a more eloborate Error message.
+
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/LastSqlStringSentToEa.png)
+
 
 ### Find Search
 
