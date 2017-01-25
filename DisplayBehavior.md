@@ -17,6 +17,6 @@ File, Settings General, Advanced Features
 
 ## References
 
-[Settings General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
+- [Settings General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
 
 
