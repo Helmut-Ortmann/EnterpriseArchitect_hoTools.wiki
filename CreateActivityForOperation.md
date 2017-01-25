@@ -2,16 +2,16 @@
 
 Create an Activity from Operations in Class. Later you can simply click on [Update Parameter]](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/UpdateParameter) to update changes you have done to operations.
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/CreateActivityFromOperationCommand.png)
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/CreateActivityForOperationCommand.png)
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/CreateActivityFromOperation.png)
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/CreateActivityForOperation.png)
 
 Select:
 
 - Package or
 - Classes or
 - Operation
-- 
+
 Do, Create Activity from Operation.
 
 This will create for you:
@@ -49,6 +49,6 @@ File, Settings General, Advanced Features
 - [Display Behavior](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DisplayBehavior)
 - [Find Usage](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindUsage)
 - [Settings General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
-- [Update Parameter](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Update Parameter)
+- [Update Activity Parameter](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/UpdateParameter)
 
 
