@@ -75,4 +75,4 @@
     * [Find Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindSearch)
 * [Installation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Installation) 
 * [Implementation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Implementation) 
-* [Update Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/UpdateActivityFromOperation)
+* [Update Activity Parameter](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/UpdateActivity)
