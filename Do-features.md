@@ -6,7 +6,7 @@ hoTools supports additional useful features via the hoTools Menu entry "Do". Not
 |--------------------------------------|---------------------------------------------|
 | Export SQL results to Excel          | [Exports SQL to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export) the SQL results of the current &lt;Search Name&gt; to Excel. No Excel is required. |
 | Export CSV of Clipboard to Excel     | [Export csv of Clipboard to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export). No Excel is required.|
-| Create Activity for Operation        | [Create Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityFromOperation)    |
+| Create Activity for Operation        | [Create Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityForOperation)    |
 | Show Folder (Package if VC, Code) |  [Show Folder](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowFolder)                                           |
 | Change Author                        | Change the author of selected Package or Element                                           |
 | Change Author (recursive)            | Change the author of selected Package or Element (recursive)                                |
@@ -22,7 +22,7 @@ hoTools supports additional useful features via the hoTools Menu entry "Do". Not
 
 - [Export SQL to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
 - [Export csv of Clipboard to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
-- [Create Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityFromOperation)
+- [Create Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityForOperation)
 - [Show Folder](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowFolder)
 - [Update Activity Parameter](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/UpdateActivityFromOperation)
 
