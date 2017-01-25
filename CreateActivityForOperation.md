@@ -1,6 +1,6 @@
 ## Create Activity for Operation
 
-Create an Activity from Operations in Class. Later you can simply click on [Update Parameter]](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/UpdateParameter) to update changes you have done to operations.
+Create an Activity from Operations in Class. Later you can simply click on [Update Activity Parameter](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/UpdateParameter) to update changes you have done to operations.
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/CreateActivityForOperationCommand.png)
 
