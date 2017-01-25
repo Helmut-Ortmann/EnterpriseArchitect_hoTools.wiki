@@ -29,7 +29,7 @@ This will create for you:
 |------|-------------|
 |[Display Behavior](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DisplayBehavior)| From Operation, Call Behavior Action to Activity Diafgram |
 |[Find Usage](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindUsage)| From Operation, Call Behavior Action to Activity Diagram] |
-| [Update Parameter](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Update Parameter) | Update Activity Parameters from Operation |
+| [Update Activity Parameter](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/UpdateParameter) | Update Activity Parameters from Operation |
 
 
 
