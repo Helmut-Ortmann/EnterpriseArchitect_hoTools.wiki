@@ -48,7 +48,7 @@ File, Settings General, Advanced Features
 
 - [Display Behavior](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DisplayBehavior)
 - [Find Usage](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindUsage)
+- [Locate Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LocateOperation)
+- [Locate Type](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LocateType)
 - [Settings General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
 - [Update Activity Parameter](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/UpdateParameter)
-
-
