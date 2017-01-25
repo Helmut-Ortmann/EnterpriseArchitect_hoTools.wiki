@@ -55,6 +55,9 @@
     * [hoMdgBasic](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MdgBasic)
     * [hoMdgCompilation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MdgCompilation)
     * [hoModelView](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoModelViewMDG)
+ * Menua
+    * [Menu Do](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Do-features) 
+    * [Menu VC](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/VcAndSvn)
  * [Port show/hide/etc.](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Port)
    * [Port Synchronization](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/PortSynchronization)  
  * [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts)

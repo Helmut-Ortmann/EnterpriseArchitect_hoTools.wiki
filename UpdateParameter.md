@@ -1,6 +1,8 @@
 ## Update Activity Parameter
 
-hoTools can generate Activity with parameters and more from an Operation (see [Generate Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityForOperation))
+hoTools can generate [Activity with Parameters](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityForOperation) from Operations. After that you may want to update the parameters with:
+
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/hoToolsUpdateParameter.png)
 
 Update Parameter updates for the selected Operation the Activity:
 
