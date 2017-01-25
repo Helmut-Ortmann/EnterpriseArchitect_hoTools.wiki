@@ -46,6 +46,7 @@
 * References
  * [Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityForOperation)
  * [Add Note/Constraint](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AddNoteOrConstraint)
+ * [Change Author](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ChangeAuthor)
  * [Execute Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ExecuteSearch)
  * [Export to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
  * [Create Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityFromOperation)
