@@ -2,6 +2,7 @@
 
 Sometimes the Composite Diagram of an Element is hard to find. 
 
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/Composite.png)
 ![](http://i.imgur.com/g7XHgPm.png)
 
 ### From Element to Composite Diagram
@@ -29,7 +30,15 @@ File, Settings General, Advanced Features
 
 ## References
 
-[Settings General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
+- [Create Actitity for Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityForOperation)
+- [Composite Diagram](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Composite)
+- [Find Usage](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindUsage)
+- [Display Behavior](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DisplayBehavior)
+- [Locate Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LocateOperation)
+- [Locate Type](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LocateOperation)
+- [Settings General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
+- [Show Specificartion](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowSpecification)
+- [Update Activity Parameter from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/UpdateParameter)
 
 
 

@@ -10,7 +10,7 @@ Procedure:
 
 - Select Element with file Properties
 - Click on Button Specification
-- hoTools run the specified files (like double click on file, start file with Windows association)
+- hoTools runs the specified files (like double click on file, start file with Windows file type association)
 
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ItemSpecification.png)
