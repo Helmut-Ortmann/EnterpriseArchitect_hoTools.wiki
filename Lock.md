@@ -9,9 +9,10 @@ You can perform Lock / Unlock for
 - Lock/Unlock Package (recursive)
 - Unlock all Locks for current user
 
+You can define the Button Label and the Service by:
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsToolbarExampleLock.png)
 
-These functions are implemented as hoTools [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Service) and can used by
+These functions are implemented as hoTools [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) and can used by
 - [Settings Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
 - [SettingsToolbar Buttons](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
 
