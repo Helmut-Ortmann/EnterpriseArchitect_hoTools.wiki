@@ -1,5 +1,7 @@
 ## Show Specifications
 
+You want to see specification documents for an Element with one click and without changing the tool!
+
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ShowSpecificationExample.png)
 
 It opens the specifications of the selected Element with the Windows default for this file type. The documents are specified in the property Files of the EA Element.
