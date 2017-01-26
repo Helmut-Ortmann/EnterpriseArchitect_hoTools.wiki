@@ -11,7 +11,7 @@ Locates the Operation / Method for the selected:
 
 and vice versa.
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/LocateOperationExample.png)
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/LocateOperationFromBehavior.png)
 
 
 ## Configure
