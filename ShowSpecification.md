@@ -1,15 +1,16 @@
 ## Show Specifications
 
-It shows the specifications of the selected Element. These are all files specified in properties.
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ShowSpecificationExample.png)
+
+It opens the specifications of the selected Element with the Windows default for this file type. The documents are specified in the property Files of the EA Element.
 
 Procedure:
 
-- Select element with file properties
+- Select Element with file Properties
 - Click on Button Specification
 - hoTools run the files (like double click on file, start file with Windows association)
 
-
-Note: hoTools starts the file with the Windows association for the respective file type.
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ItemSpecification.png)
 
 ## Configure
 
@@ -21,5 +22,12 @@ File, Settings General, Advanced Features
 
 ## References
 
-[Settings General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
+- [Create Actitity for Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityForOperation)
+- [Find Usage](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindUsage)
+- [Display Behavior](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DisplayBehavior)
+- [Locate Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LocateOperation)
+- [Locate Type](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LocateOperation)
+- [Settings General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
+- [Show Specificartion](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowSpecification)
+- [Update Activity Parameter from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/UpdateParameter)
 

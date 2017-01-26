@@ -1,0 +1,30 @@
+## Menu File 
+
+hoTools supports additional useful features via the hoTools Menu entry "Do". Note that these Menu entries are dependent on your [settings/configuration](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral) and you may not see all.
+
+| Name                                 | Description                                 |
+|--------------------------------------|---------------------------------------------|
+| Settings General          |  One Click Actions like Linestyle, Ports, Quick Search, Keys, Toolbar, Navigation |
+| Settings default Linestyle     | Default Linestale Settings for Diagrams |
+| Settings Global Keys        | Global Keys (Search, Service, Script)   |
+| Settings Toolbar |  Toolbar (Search, Service, Script) |
+| Settings SQL and Script  | SQL Path and more |
+| Update Searches and Scripts            | Reload EA Searches and scripts after you have changed them |
+
+### Menu File in hoTools
+
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/MenuHoToolsFile)
+
+### Menu File in SQL and Script
+
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/MenuSqlFile)
+
+### References
+
+- [Settings General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
+- [SettingsDefaultLineStylel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings_Default_Linestyle)
+- [Settings Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
+- [Settings Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
+- [Settings SQL and Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsSqlAndScript)
+- [Update Searches and Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/UpdateSearchesScripts)
+
