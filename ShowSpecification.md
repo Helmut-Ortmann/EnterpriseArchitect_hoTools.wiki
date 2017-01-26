@@ -28,6 +28,7 @@ File, Settings General, Advanced Features
 ## References
 
 - [Create Actitity for Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityForOperation)
+- [Composite Diagram](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Composite)
 - [Find Usage](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindUsage)
 - [Display Behavior](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DisplayBehavior)
 - [Locate Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LocateOperation)

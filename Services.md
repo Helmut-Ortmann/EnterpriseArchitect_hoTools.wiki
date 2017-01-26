@@ -1,25 +1,36 @@
 ## Services
 
-- Lock Package
-- Favorites
-- etc.
-with e.g. 'CTRL+F1'
+hoTools defines Services you can use as:
+
+- [Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/GlobalKeys)
+- [Toolbar Buttons](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar)
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ToolbarWithService.png)
 
+Examples are:
+
+- Lock Package
+- Unlock Package
+- Favorites
+- etc.
+
+
 Services are features you may use by:
-* 5 possible [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar) buttons
+
+* [5 possible Toolbar buttons](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar)
 * [Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/GlobalKeys)
 
 ### Specify Service
 A service contains:
+
 * Name
 * Description which is used as Tooltip
 
-### Assign service to Toolbar
+### Assign service 
 You can assign Services to:
-* Toolbar buttons (5 currently available)
-* Global Keys
+
+* [Toolbar buttons](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices) (5 buttons currently available)
+* [Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
 
 ### List of services
 A lot of services are to special for general usage. Therefore only the most important Services are listed below. Feel free to explore them or make proposals for useful new services.
@@ -57,7 +68,19 @@ A lot of services are to special for general usage. Therefore only the most impo
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ExampleHoToolsServices.png)
 
+- [Settings Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
+- [Settings Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
+
+
 ### Need Services
 
 If you need Services just contact me.
+
+## References
+- [Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/GlobalKeys)
+- [Settings Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
+- [Settings Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
+- [Toolbar Buttons](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar)
+
+- 
 
