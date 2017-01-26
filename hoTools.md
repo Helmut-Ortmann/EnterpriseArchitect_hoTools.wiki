@@ -16,6 +16,7 @@ hoTools offers you the following different features:
 - [Port](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Port) + [Property Port Synchronization](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/PortSynchronization)
 - [Copy SQL results to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
 - [Copy CSV of Clipboard to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
+- [Lock/Unlock](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Lock)
 
 
 You decide what you see and what you don't see. Configuration makes it possible!

@@ -1,6 +1,6 @@
 ## Lock / Unlock
 
-[Lock/Unlock per Button](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LockToolbar.png)
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LockToolbar.png)
 
 You can perform Lock / Unlock for
 
@@ -9,7 +9,7 @@ You can perform Lock / Unlock for
 - Lock/Unlock Package (recursive)
 - Unlock all Locks for current user
 
-[Settings Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsToolbarExampleLock.png)
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsToolbarExampleLock.png)
 
 These functions are implemented as hoTools [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Service) and can used by
 - [Global Keys][Settings Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
