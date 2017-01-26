@@ -18,6 +18,7 @@
     * [Composite](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Composite) 
  * [Favorite](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Favorite) 
  * [Linestyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindUsage)
+ * [Lock/Unlock](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Lock)
  * [Reverse](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ReverseEdgeDirection)
  * [Conveyed Items](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ConveyedItems)
  * [Update Parameter](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/UpdateParameter)
@@ -55,11 +56,12 @@
  * [Find Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindSearch) 
  * [Find Usage](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindUsage)
  * [Generate Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityForOperation)
+ * [Lock/Unlock](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Lock)
  * [MDG](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MDG) 
     * [hoMdgBasic](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MdgBasic)
     * [hoMdgCompilation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MdgCompilation)
     * [hoModelView](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoModelViewMDG)
- * Menua
+ * Menu
     * [Menu Do](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Do-features) 
     * [Menu VC](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/VcAndSvn)
     * [Menu File](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/File-features)

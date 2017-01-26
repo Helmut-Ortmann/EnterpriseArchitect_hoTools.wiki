@@ -37,30 +37,30 @@ A lot of services are to special for general usage. Therefore only the most impo
  
 | Name                           | Description                                                       |
 |--------------------------------|-------------------------------------------------------------------|
-| Add selected item to Favorite  | Add the selected item to Favorites  (Diagram, Package, Element)   |                                                                  
+| [Add selected item to Favorite](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Favorite)  | Add the selected item to Favorites  (Diagram, Package, Element)   |                                                                  
 | Check in                       | Checkin package with Version Control                              |
 | Check out                      | Checkin package with Version Control                              |
 | Check in with get latest       | It updates VC macros, usage in documentation for Version, user,.. |
-| Create Activity for operation  | Activity Diagram, Activity with parameters,..                     |
+| [Create Activity for Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityForOperation)  | Activity Diagram, Activity with parameters,..                     |
 | Find usage of selected item    |                                                                   |
 | Get Version Control State      | Get Version Control State of selected Package                     |
 | Handle embedded elements       | Like port (left, right, up, down,..)                              |
-| Hide Port, Parameter, Pins     | Select Diagram or Node. The structural/embedded Element is hidden |
-| Hide Port, Parameter, Pins Label| Select Diagram or Node. The structural/embedded Element Label is hidden |
-| Hide Port Type                 | Select Diagram or Node. The Port Type is hidden                   |
-| Lock selected Item             | Lock the selected Item (Package, Diagram, Element)                |
-| Lock selected Package recursive| Lock selected Package recursive                                   |
+| Hide [Port](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Port), Parameter, Pins     | Select Diagram or Node. The structural/embedded Element is hidden |
+| Hide [Port](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Port), Parameter, Pins Label| Select Diagram or Node. The structural/embedded Element Label is hidden |
+| [Hide Port](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Port) Type                 | Select Diagram or Node. The Port Type is hidden                   |
+| [Lock selected Item](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Lock)             | Lock the selected Item (Package, Diagram, Element)                |
+| [Lock selected Package recursive](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Lock)| Lock selected Package recursive                                   |
 | Scan XML and reconcile (VC)    | If you use private repositories do it from time to time           |
-| Remove item from Favorite      | Remove selected item from Favorite                                |
-| Show Favorites                 | Run EA Search to see all Favorites                                |
+| [Remove item from Favorite](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Favorite)      | Remove selected item from Favorite                                |
+| Show [Favorites](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Favorite)                 | Run EA Search to see all Favorites                                |
 | Show Folder of (*.xml,code,..) | Select package                                                    |
-| Show Port, Parameter, Pins     | Select Diagram or Node. The structural/embedded Element is shown  |
-| Show Port, Parameter, Pins Label| Select Diagram or Node. The structural/embedded Element Label is shown |
-| Show Port Type                 | Select Diagram or Node. The Port Type is shown                    |
+| Show [Port](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Port), Parameter, Pins     | Select Diagram or Node. The structural/embedded Element is shown  |
+| Show [Port](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Port), Parameter, Pins Label| Select Diagram or Node. The structural/embedded Element Label is shown |
+| Show [Port](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Port) Type                 | Select Diagram or Node. The Port Type is shown                    |
 | Unlock all locked Items by user| Unlock all locked items by current user (Package, Diagram, Element|
-| Unlock selected Item           | Unlock the selected Item (Package, Diagram, Element)              |
-| Unlock selected Package        | Unlock selected Package                                           |
-| Unlock selected Package recursive| Unlock selected Package recursive                               |
+| [Unlock selected Item](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Lock)           | Unlock the selected Item (Package, Diagram, Element)              |
+| [Unlock selected Package](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Lock)        | Unlock selected Package                                           |
+| [Unlock selected Package recursive](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Lock)| Unlock selected Package recursive                               |
 | Update Version Control State   | Update Version Control state of selected package (recursive)      |  
 | ...                            | and a lot more                                                    |
 
@@ -77,7 +77,12 @@ A lot of services are to special for general usage. Therefore only the most impo
 If you need Services just contact me.
 
 ## References
+
+- [Create Activity for Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityForOperation)
+- [Favorites](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Favorite)
 - [Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/GlobalKeys)
+- [Lock/Unlock](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Lock)
+- [Port](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Port)
 - [Settings Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
 - [Settings Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
 - [Toolbar Buttons](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar)
