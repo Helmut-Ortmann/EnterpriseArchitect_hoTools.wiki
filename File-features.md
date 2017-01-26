@@ -4,20 +4,20 @@ hoTools supports additional useful features via the hoTools Menu entry "Do". Not
 
 | Name                                 | Description                                 |
 |--------------------------------------|---------------------------------------------|
-| Settings General          |  One Click Actions like Linestyle, Ports, Quick Search, Keys, Toolbar, Navigation |
-| Settings default Linestyle     | Default Linestale Settings for Diagrams |
-| Settings Global Keys        | Global Keys (Search, Service, Script)   |
-| Settings Toolbar |  Toolbar (Search, Service, Script) |
-| Settings SQL and Script  | SQL Path and more |
-| Update Searches and Scripts            | Reload EA Searches and scripts after you have changed them |
+| [Settings General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)          |  One Click Actions like Linestyle, Ports, Quick Search, Keys, Toolbar, Navigation |
+| [Settings default Linestyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings_Default_Linestyle)     | Default Linestale Settings for Diagrams |
+| [Settings Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)        | Global Keys (Search, Service, Script)   |
+| [Settings Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices) |  Toolbar (Search, Service, Script) |
+| [Settings SQL and Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsSqlAndScript)  | SQL Path and more |
+| [Update Searches and Scripts](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/UpdateSearchesScripts)            | Reload EA Searches and scripts after you have changed them |
 
 ### Menu File in hoTools
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/MenuHoToolsFile)
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/MenuHoToolsFile.png)
 
 ### Menu File in SQL and Script
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/MenuSqlFile)
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/MenuSqlFile.png)
 
 ### References
 
