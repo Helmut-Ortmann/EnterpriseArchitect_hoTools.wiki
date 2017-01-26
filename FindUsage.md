@@ -1,14 +1,28 @@
 ## Find Usage
 
+   ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/FindUsageCommand.png)
 Find usage of the selected 
 
 - Diagram
-- Element / Node
+- Element / Node / Aritifact,...
 - Method
 - Attribute
 - Connector / link
 
+in Browser or Diagram
+
 with one click. hoTools shows the result in the EA Model Search Window.
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/FindUsageExample.png)
+
+If you want to [Export](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export) the results to Excel just:
+
+
+- CTRL+A Select all found lines
+- CTRL+C Copy selected to Clipboard
+- [Do](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Do-features), Export csv of Clipboard to Excel 
+
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ExportResultsToExcel.png)
+
 
 If you want you can:
 - Export them to Excel by

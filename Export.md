@@ -3,15 +3,17 @@
 **You have run a query with EA or hoTools:**
 
 - EA: Copy result to Clipboard (CTRL+A, CTRL+C)
-- hoTools: Do, Export csv of Clipboard to Excel (you don't need Excel)
+- hoTools: [Do](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Do-features), Export csv of Clipboard to Excel (you don't need Excel)
 
 Note: csv has some limitations. Notes, special characters may cause issues.
+
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ExportResultsToExcel.png)
 
 
 **You want your hoTools SQL query in Excel with Clipboard and so:**
 
 - hoTools: Choose your hoTools SQL Search (e.g. in [Quick Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/QuickSearch)
-- hoTools: Do, Export SQL to Excel (you don't need Excel)
+- hoTools: [Do](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Do-features), Export SQL to Excel (you don't need Excel)
 
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/DoExport.png)
