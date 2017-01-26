@@ -11,16 +11,16 @@ This is useful for:
 - [Run Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Script)
 - [Run Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/RunSearch)
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ItemSpecification.png)
 
 ## Configuration
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsSqlAndScript.png)
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsQueryAndScript.png)
 
 ##References
 
 - [Quick Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/QuickSearch)
 - [Find Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindSearch)
+- [Menu File](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/File-features)
 - [Run Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Script)
 - [Run Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/RunSearch)
 - [Settings SQL and Scripts](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsSqlAndScript)
