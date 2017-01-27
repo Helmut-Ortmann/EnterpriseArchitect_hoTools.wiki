@@ -23,9 +23,10 @@ hoTools changes all the selected items recursively.
 
 
 
-### Menu Do in SQL and Script
+### Menu Do in hoTools
 
-- ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/MenuSqlDo.png)
+
+- [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools) [Menu:](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Do-features) File, Do
 
 ## Configuration Toolbar, Keys
 
