@@ -6,10 +6,10 @@ hoTools supports additional useful features via the hoTools Menu entry "Do". Not
 |--------------------------------------|---------------------------------------------|
 | [Export SQL results to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)          | Exports the SQL results of the current &lt;Search Name&gt; to Excel. No Excel is required. |
 | [Export CSV of Clipboard to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)     | Export csv of Clipboard to Excel. No Excel is required.|
-| [Create Activity for Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityForOperation)        | [Create Activity from Operation]    |
-| [Show Folder (Package if VC, Code)](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowFolder) |  [Show Folder] of Version Control or Code)                                           |
+| [Create Activity for Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityForOperation)        | Create Activity from Operation    |
+| [Show Folder (Package if VC, Code)](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowFolder) |  Show Folder for Version Control or Code)                                           |
 | [Change Author](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ChangeAuthor)                         | Change the author of selected Package, Element or Diagram                                          |
-| [Change Author (recursive)](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ChangeAuthor)             | Change the author of selected Packag, Element or Diagram (recursive)                                |
+| [Change Author (recursive)](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ChangeAuthor)             | Change the author of selected Package, Element or Diagram (recursive)                                |
 
 ### Menu Do in hoTools
 
@@ -20,7 +20,7 @@ hoTools supports additional useful features via the hoTools Menu entry "Do". Not
 
 ### Configuration
 
-You can configure [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) in:
+You can configure [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) for:
 
 - [Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar)
 - [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/GlobalKeys)
