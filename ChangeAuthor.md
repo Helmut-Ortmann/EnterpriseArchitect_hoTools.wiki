@@ -24,11 +24,13 @@ hoTools changes all the selected items recursively.
 
 
 ### Menu Do in SQL and Script
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/MenuSqlDo.png)
 
-##Configuration
+- ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/MenuSqlDo.png)
 
-You may configure Toolbar or Keys with the Change User or Change User (recursive) [Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services):
+## Configuration Toolbar, Keys
+
+![Toolbar Settings for Change Author](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ToolbarChangeAuthor.png)
+You may configure [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/GlobalKeys) or [Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar) with the Change User or Change User (recursive) [Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services):
 
 - [Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar)
 - [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/GlobalKeys)
@@ -36,17 +38,10 @@ You may configure Toolbar or Keys with the Change User or Change User (recursive
 
 ##References
 
+- [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools)
 - [Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar)
+- [Menu Do](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Do-features)
 - [Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
 - [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/GlobalKeys)
-
-- [Menu Do](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Do-features)
-- [Execute Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ExecuteSearch)
-- [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools)
-- [Find Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindSearch)
-- [Quick Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/QuickSearch)
-- [Settings General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
-- [Setting SQL + Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsSqlAndScript)
-- [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Sql)
 
 
