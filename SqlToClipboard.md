@@ -10,7 +10,7 @@ Select something and run 'SQL selected to Clipboard'.
 hoTools gives you information like:
 
 - [Attribute](#Attribute)
-- Diagram
+- [Diagram](#Diagram)
 - [Diagram Object](#Diagram-Object)
 - [Connector](#Connector)
 - [Operation](#Operation)
