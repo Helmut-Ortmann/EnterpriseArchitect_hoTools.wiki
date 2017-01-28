@@ -10,7 +10,7 @@ It's integrated in [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchite
 - Execute SQL from [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar)
 - Execute SQL by [Quick Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/QuickSearch)
 - Find SQL by [Auto Complete](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindSearch#autocomplete), [Fuzzy Find](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindSearch#find-search) or just typing the SQL name 
-- [Get SQL error](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlError)
+- [Get SQL error](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SqlError)
 
 Part of [installation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Installation) is a sql.zip file with a lot of example scripts. You can start with these or with elaborate [SQL Templates](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlTemplates).
 To quickly access EA Items you can choose from a wide range of [SQL Macros](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlMacros). hoTools stores all SQL scripts as files.
