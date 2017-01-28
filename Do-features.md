@@ -8,7 +8,7 @@ hoTools supports additional useful features via the hoTools Menu entry "Do". Not
 | [Export CSV of Clipboard to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)     | Export csv of Clipboard to Excel. No Excel is required.|
 | [Create Activity for Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityForOperation)        | Create Activity from Operation    |
 | [Show Folder (Package if VC, Code)](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowFolder) |  Show Folder for Version Control or Code)                                           |
-| [SQL to Clipboard](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowFolder) |  Show Folder for Version Control or Code)                                           |
+| [SQL to Clipboard](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowFolder) |  Copy SQL for selected item to Clipboard                                           |
 | [Change Author Package (standard)](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SqlToClipboard)                         | Select something on the Diagram. hoTools copies SQL and more to Cliboard                                          |
 | [Change Author (recursive)](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ChangeAuthor)             | Change the Author of selected Package (content), Element(recursive) or Diagram                              |
 | [Change Author selected](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ChangeAuthor)             | Change the Author of selected Package, Element or Diagram                               |
