@@ -72,7 +72,9 @@ You decide what you see and what you don't see. Configuration makes it possible!
 - [Add Constraint](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AddNoteOrConstraint)
 - [Create Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityForOperation)  
 - [Update Parameter for Activity](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/UpdateParameter)
-- [Menu Do](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Do-features) 
+- [Menu Do](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Do-features)
+- [Menu File](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/File-features) 
+- [Menu Help](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MenuHoToolsHelp)
 - [Menu VC](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/VcAndSvn)  
 
 

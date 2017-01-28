@@ -4,6 +4,7 @@
  * [Menu Do](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Do-features) 
  * [Menu VC](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/VcAndSvn)
  * [Menu File](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/File-features)
+ * [Menu Help](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MenuHoToolsHelp)
  * [Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/GlobalKeys) 
  * [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar)
  * [Find a Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindSearch)
@@ -64,6 +65,7 @@
     * [hoModelView](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoModelViewMDG)
  * Menu
     * [Menu Do](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Do-features) 
+    * [Menu Help](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MenuHoToolsHelp)
     * [Menu VC](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/VcAndSvn)
     * [Menu File](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/File-features)
  * [Port Show/Hide/etc.](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Port)
