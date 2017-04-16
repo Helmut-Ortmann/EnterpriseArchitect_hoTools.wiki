@@ -25,7 +25,7 @@ With 'Show Feature' hoTools create a Note and links the note to selected:
 
 ### hoTools with Add Feature, Note, Constraint
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/AddNoteConstraint.png)
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/AddNoteContraint.png)
 
 ### Settings
 
