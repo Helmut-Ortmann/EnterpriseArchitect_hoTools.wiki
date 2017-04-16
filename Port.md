@@ -13,7 +13,17 @@ hoTools support the following features:
 
 ### Port show/hide
 
+It works for
+- Ports
+- Required Interfaces
+- Provided Interfaces
+
+If Ports contain Ports, Interfaces than make the port resizable (Right Click, Advanced, Port Size Customable).
+
+Give it a try!
+
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/PortInAction.png)
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/RequiredProvidedInterface.png)
 
 
 The Port features were mostly intended for embedded systems. Behind the scene are feature to support AUTOSAR receive/ send Ports. If you need such things, ask me. 
