@@ -10,14 +10,17 @@ Good modeling is like feeling as an author who explains the topic at hand to his
 
 It's easy, being frustrated and finding a solution which will enjoy me often. That was the first step to hoTools, a remedy against bothering, searching, pressing a lot of keys and more.
 
-**Besides, I enjoy to automate and make things run easily.**
+**Besides, I enjoy to automate and make things run smoothly.**
 
 
 ## What is hoTools?
 
 hoTools is a graphical EA Addin to make work with EA easier. Many functions are tuned to perform everyday work with one mouse click. 
 
+**Too complicated to start? Probably, configure the appearance according to your needs. [See Settings.](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)**
+
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/OverviewHoTools.png)![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/OverviewFind.png)
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/hoToolsFull.png)
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/OverviewSQL.png)![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/OverviewScript.png)
 
