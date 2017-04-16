@@ -1,5 +1,9 @@
 ## Settings General
 
+Define what you see of:
+
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/hoToolsFull.png)
+
 Here you define (see also Tooltips):
 - Show Addins
   - [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools) (Line style and mor)
