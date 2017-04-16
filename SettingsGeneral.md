@@ -41,7 +41,9 @@ You may load the hoTools example MDGs
 
 
 ### hoTools with all possible features
-![](http://i.imgur.com/DmadEu3.png)    ![](http://i.imgur.com/lM2XJs4.png)
+Remember, you can define what you see!
+
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/hoToolsFull.png)    ![](http://i.imgur.com/lM2XJs4.png)
 
 ## References
 
