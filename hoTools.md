@@ -18,6 +18,7 @@ hoTools offers you the following different features:
 - [Copy CSV of Clipboard to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
 - [Lock/Unlock](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Lock)
 - [Sort Features](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SortFeature)
+- [Hybrid Scripting](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/HybridScripting)
 
 
 You decide what you see and what you don't see. Configuration makes it possible!
@@ -48,6 +49,8 @@ You decide what you see and what you don't see. Configuration makes it possible!
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsGeneral.png)
 
 ### References
+
+- [Hybrid Scripting](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/HybridScripting)
 
 #### hoTools
 

@@ -7,6 +7,7 @@ I like when things run smoothly and easyly, without searching or thinking a lot.
 Another story:
 Good modeling is like feeling as an author who explains the topic at hand to his audience, the reader of the model. Therefore making easy to read diagrams with a lot of annotations and just good looking is a challenge. That was the birth of [LineStyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LineStyle) and the annotation features [Add Note/Constraint/NoteFeature](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AddNoteOrConstraint). 
 
+After learning and get experienced with C# I was frustrated with the Scripting Languages VB & co. Writing, testing, changing,.. With C# I experienced a lot of tools and most of the errors the compiler found and not I or my customers during using it. After EA released Version 13 with Hybrid Scripting I developed a little [Wrapper](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/HybridScripting) to call C#, Java,.. from VB Script.
 
 It's easy, being frustrated and finding a solution which will enjoy me often. That was the first step to hoTools, a remedy against bothering, searching, pressing a lot of keys and more.
 
@@ -30,6 +31,7 @@ The main features are:
 - [Find and Replace](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindAndReplace)  
 - [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL)  SQL Workbench with advanced features ([Macros](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlMacro) like #TreeSelectedGUIDS#, [Templates](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlTemplates and more))
 - [Scripts](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts)  Run a Script on SQL results
+- [Hybrid Scripting](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/HybridScripting)
 - [Overview](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Overview)  Overview with all features
 
 
@@ -81,6 +83,7 @@ Have a look. It's worth the effort!
 - [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL)
 - [Scripts](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts)
 - [Installation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Installation)
+- [Hybrid Scripting](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/HybridScripting)
 - Settings
   * [General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
   * [LineStyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings_Default_Linestyle)

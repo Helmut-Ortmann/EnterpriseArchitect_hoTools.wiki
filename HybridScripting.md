@@ -1,6 +1,6 @@
 ## Hybrid Scripting
 
-EA Version 13 supports developing in C# and Java with full EA API support. They name it Hybrid Scripting. hoTools provides the VB Script 'RunCommand' to easily run your C# or Java Console Program.
+EA Version 13 supports developing in C# and Java with full EA API support. They name it Hybrid Scripting. hoTools provides the VB Script 'RunCommand' to easily run your C# or Java Console Program from the powerful EA Script Environment.
 
 SPARX delivers two DLLs:
 
