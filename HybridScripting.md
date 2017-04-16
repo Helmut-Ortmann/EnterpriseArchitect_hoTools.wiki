@@ -28,8 +28,8 @@ Have a look on the two SPARX Resources:
 
 | Name               | Description |
 | ------------------ | ----------- |
-| RunCommand.vbs     | VB Script Wrapper to call your *.exe written in an EA supported language (e.g. C#, Java)|
-| RunCommandtest.vbs | VB Script Test to show how it works |
+| [RunCommand.vbs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/HybridScripting/vb/RunCommand.vbs)     | VB Script Wrapper to call your *.exe written in an EA supported language (e.g. C#, Java)|
+| [RunCommandTest.vbs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/HybridScripting/vb/RunCommandTest.vbs) | VB Script Test to show how it works |
 
 ### Configure
 
