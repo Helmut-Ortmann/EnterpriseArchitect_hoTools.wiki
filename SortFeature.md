@@ -3,6 +3,7 @@
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SortFeatures.png)
 
 hoTools allows you to sort your Features:
+
 - Attributes
 - Methods/Operations
 
