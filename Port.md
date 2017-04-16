@@ -1,13 +1,15 @@
 ## Port
 
 Ports are powerful means to define a structure with specified points of interactions (Ports). The Port type is the specification of the interaction point. hoTools also works for:
+
 - SysML Part
 - Activity Parameter (no type supported)
 - Action Pin (no type supported)
 
 hoTools support the following features:
+
 - Button to show/hide Port, Parameter, Action Pin (all on the diagram, of selected nodes)
-- Button to show/hide Port, Parameter, Action Pin Label (all on the diagram, of selected nodes)
+- Button to show/hide Port, Parameter, Action Pin Label Name (all on the diagram, of selected nodes)
 - Button to show/hide Port Type (all on the diagram, of selected nodes)
 - Buttons to move Port or Port Label
 
@@ -32,12 +34,13 @@ The Port features were mostly intended for embedded systems. Behind the scene ar
 |-------------|--------------------------------------------|
 | SP          | **S**how **P**ort + [Port Synchronization](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/PortSynchronization), Parameter, Action Pin   |
 | HP          | **H**ide **P**ort, Parameter, Action Pin   |
-| SPL         | **S**how **P**ort **L**abel, Parameter, Action Pin|
-| HPL         | **H**ide **P**ort **L**abel, Parameter, Action Pin|
+| SPL         | **S**how **P**ort **L**abel / Name , Parameter, Action Pin|
+| HPL         | **H**ide **P**ort **L**abel / Name, Parameter, Action Pin|
 | SPT         | **S**how **P**ort **T**ype                 |
 | HPT         | **H**ide **P**ort **T**ype                 |
 
 Select:
+
 - Nothing ==> Run for all Diagram Node 
 - Diagram Node ==> Run for selected Diagram Nodes
 
