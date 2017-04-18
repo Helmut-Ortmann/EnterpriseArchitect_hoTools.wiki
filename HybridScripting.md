@@ -2,22 +2,53 @@
 
 EA Version 13 supports developing in C# and Java with full EA API support. They name it Hybrid Scripting. hoTools provides the VB Script 'RunCommand' to easily run your C# or Java Console Program from the powerful EA Script Environment.
 
-SPARX delivers two DLLs:
+SPARX delivers two files:
+
+**C#:**
 
 - Interop.EA.dll
 - SparxSystems.Repository.dll
 
- to use the EA API efficiently. With these DLLs, you can use the EA Hybrid development environment as well as any other IDE you like most. In other words: You can use the power of state of the art languages to perform your scripting. Integrating Scripting in EA is as easy as you know it from the well known Scripting Languages
+**Java:**
+
+- eaapi.jar
+- SSJavaCOM.dll
+
+ to use the EA API efficiently. With these files, you can use the EA Hybrid development environment as well as any other IDE you like most. In other words: You can use the power of state of the art languages to perform your scripting. Integrating Scripting in EA is as easy as you know it from the well known Scripting Languages
 
 - VB Script
 - JavaScript
 - JScript.
  
-This without installing anything or needing Admin rights. 
+This **without** installing anything or needing Admin rights. 
 
 ### How to use it
 
-[RunCommand.vbs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/HybridScripting/vb/RunCommand.vbs) is a little wrapper to call your script written in a language supported by SPARX (C#, Java,..). Just one or two lines of code in VB Script. 
+[RunCommand.vbs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/HybridScripting/vb/RunCommand.vbs) contains two wrapper
+
+- RunCommand() for Java
+- RunCommandJava() for C#
+ 
+to call your script written in a language supported by SPARX (C#, Java,..). Just one or two lines of code in VB Script. 
+
+**C#**
+
+    ' Run ping.exe, pass the parameters ProcessID, par1, par2 and return Standard Output
+    result = RunCommand("ping", "par1 ", "par2")
+
+
+**Java**
+
+    ' Run in folder SparxSystems the class RepositoryInterface and pass the parameters
+    ' ProcessID, par1, par2 and 
+    ' return Standard Output
+    result = RunCommandJava("c:\temp\java", "SparxSystems.RepositoryInterface", "par1", "par2")
+    
+Remarks:
+- SparxSystems is the folder in which the *.java file is located
+- RepositoryInterface is the class to use, the main function is called
+
+
 
 ### Under the hood
 
@@ -33,14 +64,15 @@ Have a look on the two SPARX Resources:
 
 ### Configure
 
-Use the Windows Environment variable %PATH% to find the *.exe files you want to use for Hybrid Scripting.
+**C#**
 
-Possibilities:
+- Use the Windows Environment variable %PATH% to find the *.exe files you want to use for Hybrid Scripting.
 
-- Windows Environment Variable %PATH%
-- Other Environment Variable
-- EA Local Path ID
-- your ideas
+**Java**
+
+- Make sure the 'java' is find. E.g. use the Windows Environment variable %PATH% to find java.
+- Make sure that EA finds javac (compiler) during the build.
+
 
 
 
