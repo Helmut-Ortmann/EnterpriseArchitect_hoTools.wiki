@@ -18,7 +18,7 @@
     * [Quick Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/QuickSearch)
     * [Composite](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Composite) 
  * [Favorite](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Favorite) 
- * [Linestyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindUsage)
+ * [Linestyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Linestyle)
  * [Lock/Unlock](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Lock)
  * [Reverse](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ReverseEdgeDirection)
  * [Conveyed Items](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ConveyedItems)
