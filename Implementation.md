@@ -18,8 +18,8 @@ Start VS2017 as Administrator to ensure installation of COM *.dlls!
 |DuoVia.FuzzyStrings| Fuzzy Search algorithm from Duovia Inc.||
 |EaServices| Reusable services ||
 |FindAndReplace| Find and Replace| 'Find'|
-|[HyperScriptDll](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/HybridScripting) | Example how to develop an C# .dll to call from EA Script (VB,JavaScript, JScript)| no |
-|[HyperScriptExe](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/HybridScripting) | Example how to develop an C# .exe to call from EA Script (VB,JavaScript, JScript)| no |
+|[HybridScriptDll](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/HybridScripting) | Example how to develop an C# .dll to call from EA Script (VB,JavaScript, JScript)| no |
+|[HybridScriptExe](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/HybridScripting) | Example how to develop an C# .exe to call from EA Script (VB,JavaScript, JScript)| no |
 |QueryGui| SQL + Script | 'SQL' and 'Script'|
 |Setup| WIX project to create a Windows installer *.msi||
 |Util| Utilities||   
