@@ -41,7 +41,9 @@ A lot of services are to special for general usage. Therefore only the most impo
 | Check in                       | Checkin package with Version Control                              |
 | Check out                      | Checkin package with Version Control                              |
 | Check in with get latest       | It updates VC macros, usage in documentation for Version, user,.. |
+| Copy selected item name to clipboard | Select Element, Package,... Click and copy the name on Clipboard |
 | [Create Activity for Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityForOperation)  | Activity Diagram, Activity with parameters,..                     |
+| Find name of selected Item, copy to clipboard | Select Element, Package,... Click,run Search "Quick Find" with item name |
 | Find usage of selected item    |                                                                   |
 | Get Version Control State      | Get Version Control State of selected Package                     |
 | Handle embedded elements       | Like port (left, right, up, down,..)                              |

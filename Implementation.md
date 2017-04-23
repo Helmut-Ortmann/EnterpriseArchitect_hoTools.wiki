@@ -2,9 +2,9 @@
 
 Here you find information related to understanding and enhance the implementation.
 
-### IDE: Vissual Studio 2015 Community
+### IDE: Vissual Studio 2017 Community
 
-Start VS2015 as Administrator to ensure installation of COM *.dlls!
+Start VS2017 as Administrator to ensure installation of COM *.dlls!
 
 ### Structure
 
@@ -18,6 +18,8 @@ Start VS2015 as Administrator to ensure installation of COM *.dlls!
 |DuoVia.FuzzyStrings| Fuzzy Search algorithm from Duovia Inc.||
 |EaServices| Reusable services ||
 |FindAndReplace| Find and Replace| 'Find'|
+|HyperScriptDll | Example how to develop an C# .dll to call from vb Script ||
+|HyperScriptExe | Example how to develop an C# .exe to call from vb Script ||
 |QueryGui| SQL + Script | 'SQL' and 'Script'|
 |Setup| WIX project to create a Windows installer *.msi||
 |Util| Utilities||   

@@ -38,7 +38,11 @@ The main features are:
 
 ## Installation
 
-see: [Installation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Installation) 
+- [Installation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Installation) 
+
+## Implementation
+
+- [Implementation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Implementation) 
 
 ## Thanks a lot
 Thanks a lot to Geert Bellekens. I've got a lot of ideas and code from his great:
