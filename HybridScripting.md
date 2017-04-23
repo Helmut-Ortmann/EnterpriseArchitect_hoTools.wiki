@@ -74,11 +74,20 @@ Have a look on the two SPARX Resources:
 - Make sure that EA finds javac (compiler) during the build.
 
 
+### Examples
 
+| Short      | Technology | Description                                   | pro                                     | cons                     |
+| C# Sparx   | *.exe      | SPARX Environment, no admin rights required   | easy, out of the box, no rights         | only basic types         |
+| Java Sparx | *.jar      | SPARX Environment, no admin rights required   | easy, out of the box, no rights         | only basic types         |
+| C# VS2017  | *.dll      | VS2017, admin rights required to register dll | IDE, full Script integration, all types | registration, admin right|
+| C# VS2017  | *.exe      | VS2017, no admin rights required              | IDE, no rights                          | only basic types         |
+
+Of course, there are other possible good solutions!
 
 
 ## References
 
+- [SPARX Community: Hybrid Scripting with C# for VB Script](http://community.sparxsystems.com/community-resources/1065-use-c-java-for-your-vb-script)
 - [SPARX Webinar Hybrid Scripting](http://www.sparxsystems.com/resources/webinar/release/ea13/videos/hybrid-scripting.html)
 - [SPARX Tutorial Hybrid Scripting](http://www.sparxsystems.com/resources/user-guides/automation/hybrid-scripting.pdf)
 - [RunCommand.vbs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/HybridScripting/vb/RunCommand.vbs)
