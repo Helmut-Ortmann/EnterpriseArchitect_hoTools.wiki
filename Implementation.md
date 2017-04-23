@@ -18,8 +18,8 @@ Start VS2017 as Administrator to ensure installation of COM *.dlls!
 |DuoVia.FuzzyStrings| Fuzzy Search algorithm from Duovia Inc.||
 |EaServices| Reusable services ||
 |FindAndReplace| Find and Replace| 'Find'|
-|HyperScriptDll | Example how to develop an C# .dll to call from vb Script ||
-|HyperScriptExe | Example how to develop an C# .exe to call from vb Script ||
+|[HyperScriptDll] | Example how to develop an C# .dll to call from EA Script (VB,JavaScript, JScript)| no |
+|[HyperScriptExe] | Example how to develop an C# .exe to call from EA Script (VB,JavaScript, JScript)| no |
 |QueryGui| SQL + Script | 'SQL' and 'Script'|
 |Setup| WIX project to create a Windows installer *.msi||
 |Util| Utilities||   
@@ -67,3 +67,7 @@ The files are also accessible via hoTools, Help menu.
 * %APPDATA%\Sparx Systems\EA\dberror.txt (Last SQL error, deleted before SQL is processed)
 * %APPDATA%\Sparx Systems\EA\hoTools_LastSql.txt (The SQL string send to database)
 * %APPDATA%\Sparx Systems\EA\hoTools_SqlTemplatesAndMacros.txt (hoTools Macros and templates, after first SQL execution)
+
+## References
+
+- [Hybrid Scripting] (https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/HybridScripting)
