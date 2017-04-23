@@ -30,4 +30,11 @@ See the beneath examples from the EA Example Model.
 
 ![](http://i.imgur.com/P56fBex.png)
 
+## References
+
+* [Home](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/home)
+* [Overview](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Overview)
+* [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools)
+* [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/sql)
+
 
