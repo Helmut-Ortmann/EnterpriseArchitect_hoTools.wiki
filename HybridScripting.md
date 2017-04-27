@@ -64,9 +64,12 @@ Have a look on the two SPARX Resources:
 
 ### Configure
 
+Critical for success is to easyly find the files to execute. Some possible solutions are:
+
 **C#**
 
 - Use the Windows Environment variable %PATH% to find the *.exe files you want to use for Hybrid Scripting.
+- EA Local path ID
 
 **Java**
 
@@ -81,6 +84,8 @@ Have a look on the two SPARX Resources:
 | Java Sparx | *.jar      | SPARX Environment, no admin rights required   | easy, out of the box, no rights         | only basic types         |
 | C# VS2017  | *.dll      | VS2017, admin rights required to register dll | IDE, full Script integration, all types | registration, admin right|
 | C# VS2017  | *.exe      | VS2017, no admin rights required              | IDE, no rights                          | only basic types         |
+
+Best integration offers implementing C# Scripting as a EA Addin.
 
 Of course, there are other possible good solutions!
 

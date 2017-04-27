@@ -12,6 +12,7 @@ hoTools supports additional useful features via the hoTools Menu entry "Do". Not
 | [Change Author Package (standard)](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SqlToClipboard)                         | Select something on the Diagram. hoTools copies SQL and more to Cliboard                                          |
 | [Change Author (recursive)](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ChangeAuthor)             | Change the Author of selected Package (content), Element(recursive) or Diagram                              |
 | [Change Author selected](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ChangeAuthor)             | Change the Author of selected Package, Element or Diagram                               |
+| [Set Diagram Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles)  | Set Diagram Styles for Package recursive, Package, Diagrams. Configurable via Settings.json. |
 
 ### Menu Do in hoTools
 
