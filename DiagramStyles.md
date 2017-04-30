@@ -30,9 +30,13 @@ You may assign the two services
 - Bulk change Diagram to 'Style 1'
 - Bulk change Diagram to 'Style 2'
 
+by 
+
+- [File, Settings Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
+
 to a button to quickly apply the changes.
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/DiagramStylesButton.png)
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/DiagramStyleButton.png)
 
 ### Diagram Style/Theme via Key
 
@@ -41,9 +45,13 @@ You may assign the two services
 - Bulk change Diagram to 'Style 1'
 - Bulk change Diagram to 'Style 2'
 
+by
+
+- [File, Settings Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
+
 to a Key to quickly apply the changes.
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/DiagramStylesKey.png)
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/DiagramStyleKey.png)
 
 
 
