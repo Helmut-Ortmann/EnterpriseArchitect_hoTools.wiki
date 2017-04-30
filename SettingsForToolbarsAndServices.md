@@ -33,7 +33,7 @@ Configure the beneath Toolbar for:
    - and a lot more
    - Specify:
      - Enter Button Text to show on Toolbar
-     - Choose [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) from the available [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Servicess).
+     - Choose [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) from the available [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services).
 
 
 
