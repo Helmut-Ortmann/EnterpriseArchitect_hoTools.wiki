@@ -7,10 +7,10 @@ In preparation!
 If you want to use different Diagram Styles in different circumstances you can **bulk change Diagram Style** by hoTools. The features are:
 
 - Select Package, Element, Diagram
--- Menu, Do, DiagramStyle, Recursive
--- Menu, Do, DiagramStyle
--- 2 General Diagramstyles to use with Toolbar(Buttons)
--- 2 General Diagramstyles to use with Keys 
+  -- Menu, Do, DiagramStyle, Recursive
+  -- Menu, Do, DiagramStyle
+  -- 2 General Diagramstyles to use with Toolbar(Buttons)
+  -- 2 General Diagramstyles to use with Keys 
 - Define arbitrary amount of Diagram Styles
 - Define Diagram Styles in Settings.json  
 
