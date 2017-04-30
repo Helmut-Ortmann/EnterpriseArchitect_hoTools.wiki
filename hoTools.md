@@ -15,7 +15,7 @@ hoTools offers you the following different features:
 - [Add Note/Constraint, Add Note Feature](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AddNoteOrConstraint)
 - [Port](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Port) + [Property Port Synchronization](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/PortSynchronization)
 - [Copy SQL results to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
-- [Set Diagram Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles)
+- [Set Diagram Style (bulk change)](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles)
 - [Copy CSV of Clipboard to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
 - [Lock/Unlock](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Lock)
 - [Sort Features](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SortFeature)

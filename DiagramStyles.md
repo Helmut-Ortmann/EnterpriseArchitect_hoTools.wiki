@@ -1,28 +1,25 @@
-## Diagram Style
+## Diagram Style (bulk change)
 
 In preparation!
 
-**Just select, chose Style, run **
+**Just select, chose Bulk change Diagram Style and Diagram Theme .., run **
 
-You can set your default Diagram Styles in EA via Settings, Project Template Package Diagrams. 
+If you want to use different Diagram Styles in different circumstances you can **bulk change Diagram Style** by hoTools. The features are:
 
-If you want to use different Diagram Styles in different circumstances you can define Diagram Styles by hoTools. The features are:
-
+- Select Package, Element, Diagram
+-- Menu, Do, DiagramStyle, Recursive
+-- Menu, Do, DiagramStyle
+-- 2 General Diagramstyles to use with Toolbar(Buttons)
+-- 2 General Diagramstyles to use with Keys 
 - Define arbitrary amount of Diagram Styles
-- Define Diagram Styles in Settings.json
-- Set the Diagramstyle by:
-  - Dialog (Do, Diagram Style recursive; Do, Diagram Style)
-  - 2 General Diagramstyles to use with Toolbar(Buttons) or Keys 
-  - Select Diagrams by: Package recursive, Package, Element, Diagrams, Digram Types     
+- Define Diagram Styles in Settings.json  
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/DigramStyles.png)
 
-hoTools allows you to sort your Features:
+Note:
 
-- Attributes
-- Methods/Operations
-
-by click on the arrow up or down. If you don't see the arrows goto [Settings General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral).
+- Changing Diagram Style works only after the first thing is on the diagram
+- You can set your default Diagram Styles in EA via Settings, Project Template Package Diagrams. 
 
 
 ## Configure
@@ -31,21 +28,41 @@ by click on the arrow up or down. If you don't see the arrows goto [Settings Gen
 - [2 Diagram Styles on Key](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
 
 ### Example
-
-    { 
-      "Name": "Default 1",
-      "Description": "All Diagram Types:\r\nAttributes/Operations with return type and Parameter=Name,Type, No Notes, Scale to fit 1 page",
+ { 
+      "Name": "Default 1 (simple, with Notes)",
+      "Description": "Simple:\r\n-Notes\r\n- no Attributes\r\n- no Operations",
       "Type": "",
-      "PDATA": "HideAtts=0, HideOps=0, OpParams=2, ShowOpRetType=1, PPgs.cx=1, PPgs.cy=1, ScalePI=1",
+      "PDATA": "HideAtts=1, HideOps=1, PPgs.cx=1, PPgs.cy=1, ScalePI=1",
+      "StyleEX": "ShowNotes=1"
+    },
+    { 
+      "Name": "Default 2 (elaborate, without Notes)",
+      "Description": "No Attributes, Notes",
+      "Type": "",
+      "PDATA": "HideAtts=1, HideOps=1, OpParams=2, ShowOpRetType=1, PPgs.cx=1, PPgs.cy=1, ScalePI=1",
       "StyleEX": "ShowNotes=0"
     },
     { 
-      "Name": "Default 2",
-      "Description": "Requirements, Hide Attributes/Operations, Show Notes, Scale to fit 1 page",
-      "Type": "Custom=Requirements, Logical (Class Block Definition):\r\nNo Attributes, Operations",
-      "PDATA": "HideAtts=0, HideOps=0, PPgs.cx=1, PPgs.cy=1, ScalePI=1",
+      "Name": "My Requirements",
+      "Description": "No Attributes, Notes",
+      "Type": "Cust=Requirements",
+      "PDATA": "HideAtts=0, HideOps=0, OpParams=2, ShowOpRetType=1, PPgs.cx=1, PPgs.cy=1, ScalePI=1",
       "StyleEX": "ShowNotes=1"
     },
+    {
+      "Name": "My Test Domain",
+      "Description": "No Attributes, Notes",
+      "Type": "Cust=Test",
+      "Pdata": "HideAtts=1, HideOps=1, PPgs.cx=1, PPgs.cy=1, ScalePI=1, Theme=Parchment:113",
+      "StyleEX": "ShowNotes=0"
+    },
+    {
+      "Name": "My special Diagrams (User, Documents)",
+      "Description": "My special Diagrams:\r\n-User\r\n-Documents",
+      "Type": "Cust=User, Cust=Document",
+      "Pdata": "HideAtts=1, HideOps=1, PPgs.cx=1, PPgs.cy=1, ScalePI=1",
+      "StyleEX": "ShowNotes=1"
+    }
 
 ### Location
 
@@ -73,15 +90,39 @@ Use '\r\n' if you want LineFeeds.
 
 ### Diagram Type
 
-Use the first word of the Diagram Type. 
+A list of comma separated strings to match the EA/MDG diagram type. Customer Diagrams have the prefix: 'Cust='.
 
-Usually you only need to use a significant Part of the Diagram Name. E.q. Req instead of Requirements. Case doesn't matter.
+Nothing means all diagrams. You only need to use a matching part of the whole Diagram name. E.g.:
+- 'Cust=Requirement' instead of 'Cust=MDGDgm=Extended::Requirements'.  
 
-- 'xxxxxx'  First word of EA Diagram Type for EA Standard Diagrams ('Logical', 'Sequence', 'Activity',..)
-- 'Custom=xxxx' xxxx Name of the Custom Diagram like 'Requirements'
+You can find the full Customer Diagram Type in the column 'StyleEx' of table 't_diagram'.
+
+Some EA Diagram Types:
+- Standard
+  - Activity 
+  - Logical
+  - Sequence
+- Custom
+  - Cust=MDGDgm=SysML1.4::BlockDefinition
+  - Cust=MDGDgm=SysML1.4::InternalBlock
+  - CustMDGDgm=Extended::Business Modeling
+  - Cust=MDGDgm=Extended::Test Domain
+  - Cust=MDGDgm=Extended::Dashboard
+  - Cust=MDGDgm=Extended::Data Modeling
+  - Cust=MDGDgm=Extended::Maintenance
+  - Cust=MDGDgm=Extended::ModelDocument
+  - Cust=MDGDgm=Extended::Requirements
+  - Cust=MDGDgm=Extended::User Interface
+
+
+
+
+
 
 
 ### PDATA
+
+Have a look in the table t_diagram column 'PDATA' for possible values.
 
 Currently you can put the styles in PDATA or StyleEx. This maybe change later.
 
@@ -89,7 +130,7 @@ Currently you can put the styles in PDATA or StyleEx. This maybe change later.
   - "HideOps=1"    Hide Operation
   - "HideProps=1"  Hide Properties
   - "HideParents=1" 
-  - "HideRel
+  - "HideRel=1"
   - "HideStereo=1  Hide Stereotypes
   - "HideEStereo=1 Hide Extended Stereotypes
   - "OpParams=2"   0=no Type, no Name, 1=Name, 2=Type and Name
@@ -107,6 +148,8 @@ Currently you can put the styles in PDATA or StyleEx. This maybe change later.
 
 ### StyleEx
 
+Have a look in the table t_diagram column 'StyleEx' for possible values.
+
 Currently you can put the styles in PDATA or StyleEx. This maybe change later.
 
   - "AdvancedElementProps=1"
@@ -122,7 +165,7 @@ Currently you can put the styles in PDATA or StyleEx. This maybe change later.
   - "ShowTests=0";
   - "SuppressedCompartments=
   - "SuppConnectorLabels=0"
-  - "Theme=:119" (not yet supported)
+  - "Theme=:119"   Thema and the list of applied features (119)
   - "VisibleAttributeDetail=0"  Type+Name"
   - "VisibleAttributeDetail=1"  Name"
 
@@ -131,6 +174,8 @@ Currently you can put the styles in PDATA or StyleEx. This maybe change later.
 
 - [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools)
 - [2 Diagram Styles as Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
+- [2 Diagram Styles on Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
+- [2 Diagram Styles on Key](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
 
 
 
