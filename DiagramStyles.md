@@ -14,7 +14,7 @@ If you want to use different Diagram Styles in different circumstances you can *
 - Define arbitrary amount of Diagram Styles
 - Define Diagram Styles in Settings.json  
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/DigramStyles.png)
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/DiagramStyles.png)
 
 Note:
 
