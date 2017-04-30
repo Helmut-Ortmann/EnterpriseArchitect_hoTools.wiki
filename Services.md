@@ -37,7 +37,9 @@ A lot of services are to special for general usage. Therefore only the most impo
  
 | Name                           | Description                                                       |
 |--------------------------------|-------------------------------------------------------------------|
-| [Add selected item to Favorite](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Favorite)  | Add the selected item to Favorites  (Diagram, Package, Element)   |                                                                  
+| [Add selected item to Favorite](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Favorite)  | Add the selected item to Favorites  (Diagram, Package, Element)   |  
+| [Bulk change Diagram 'Style 1'](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles) | Apply the Diagram Style/Theme 1 to the selected (Diagram, Package, Element) | 
+| [Bulk change Diagram 'Style 2'](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles) | Apply the Diagram Style/Theme 2 to the selected (Diagram, Package, Element) |                                                                
 | Check in                       | Checkin package with Version Control                              |
 | Check out                      | Checkin package with Version Control                              |
 | Check in with get latest       | It updates VC macros, usage in documentation for Version, user,.. |
