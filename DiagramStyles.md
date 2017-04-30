@@ -2,7 +2,7 @@
 
 In preparation!
 
-**Just select, chose Bulk change Diagram Style and Diagram Theme .., run **
+**Just select, chose Bulk change Diagram Style and Diagram Theme .., run**
 
 If you want to use different Diagram Styles in different circumstances you can **bulk change Diagram Style** by hoTools. The features are:
 
