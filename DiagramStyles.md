@@ -28,7 +28,7 @@ Note:
 - [2 Diagram Styles on Key](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
 
 ### Example
- { 
+    { 
       "Name": "Default 1 (simple, with Notes)",
       "Description": "Simple:\r\n-Notes\r\n- no Attributes\r\n- no Operations",
       "Type": "",
