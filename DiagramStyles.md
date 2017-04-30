@@ -1,6 +1,5 @@
 ## Diagram Style (bulk change)
 
-In preparation!
 
 **Just select, chose Bulk change Diagram Style and Diagram Theme .., run. Your Diagrams according to selection show the information according to your chosen Style/Theme**
 
