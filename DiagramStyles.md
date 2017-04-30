@@ -14,12 +14,39 @@ If you want to use different Diagram Styles in different circumstances you can *
 - Define arbitrary amount of Diagram Styles
 - Define Diagram Styles in Settings.json  
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/DiagramStyles.png)
-
 Note:
 
 - Changing Diagram Style works only after the first thing is on the diagram
 - You can set your default Diagram Styles in EA via Settings, Project Template Package Diagrams. 
+
+### Diagram Style/Theme via Menu
+
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/DiagramStyles.png)
+
+### Diagram Style/Theme via Button
+
+You may assign the two services
+
+- Bulk change Diagram to 'Style 1'
+- Bulk change Diagram to 'Style 2'
+
+to a button to quickly apply the changes.
+
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/DiagramStylesButton.png)
+
+### Diagram Style/Theme via Key
+
+You may assign the two services
+
+- Bulk change Diagram to 'Style 1'
+- Bulk change Diagram to 'Style 2'
+
+to a Key to quickly apply the changes.
+
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/DiagramStylesKey.png)
+
+
+
 
 
 ## Configure
