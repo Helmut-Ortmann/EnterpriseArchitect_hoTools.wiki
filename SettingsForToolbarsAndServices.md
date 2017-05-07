@@ -5,15 +5,23 @@ Run [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL
 You may also use the [Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys) to quickly run [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL), [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Script), [Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services).
 
 ### Features
+
 Configure the beneath Toolbar for:
 - 5 Searches
- - EA Searches
- - [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL) from file
+  - EA Searches
+  - [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL) from file
 - 5 Service and Scripts
- - [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
- - [Scripts](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts)
+  - [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services), like Lock, Change Diagram Style,..
+  - [Scripts](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts), to do your job at hand
  
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ExampleEASearches.png)
+
+Give the Button a meaningful:
+
+- Name
+- Helptext
+
+to make it easy to remember after 6 weeks of holiday at your beloved beach.
 
 
 ### EA Search (all EA Searches, standard, MDG,..)
