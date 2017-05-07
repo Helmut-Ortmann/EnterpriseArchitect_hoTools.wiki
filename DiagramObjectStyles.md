@@ -1,0 +1,177 @@
+## Diagram Object Style (bulk change)
+
+You can change:
+
+- [Diagram Style/Theme](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles)
+- [Diagram Object Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramObjectStyles)
+
+by
+
+- Do Menu, Bulk Change..
+- Button on Toolbar (configurable)
+- Key (configurable)
+
+
+It's like [EA Features and Compartment Visibility](http://sparxsystems.com/enterprise_architect_user_guide/13.0/modeling_tools/setfeaturevisibility.html) of one or more Diagram Objects or the EA Short Cut 'CTRL+SHFT+Y'.
+
+
+The features are:
+
+- Diagram or Diagram Object(s)
+  - Menu, Do, Bulk change Diagram Objects 
+  - 5 General Diagram Object Styles to use with Toolbar(Buttons)
+  - 5 General Diagram Object Styles to use with Keys 
+- Define arbitrary amount of Diagram Object Styles
+- Define Diagram Object Styles in Settings.json (Chapter 'DiagramObjectStyle':)
+
+
+## Principles
+
+First define the [Diagram Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles). Then define Diagram Object Styles to modify the general Style by defining what:
+
+- to additional visualize (e.g.: 'Tag=1;Notes=1000;PType=1;')
+- not to visualie (e.g. 'AttPri=0;AttPro=0;AttPub=0;OpPri=0;OpPro=0;OpPub=0;')
+ 
+
+### Diagram Style/Theme via Menu
+
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/DiagramStyles.png)
+
+### Diagram Object Style via Button
+
+You may assign the services
+
+- Bulk change Diagram to 'Style 1', e.g. Show Notes, Tagged Values
+- Bulk change Diagram to 'Style 2'. e.g. don't show Notes Tagged Values
+
+by 
+
+- [File, Settings Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
+
+to a button to quickly apply the changes.
+
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/DiagramStyleButton.png)
+
+### Diagram Style/Theme via Key
+
+You may assign the two services
+
+- Bulk change Diagram to 'Style 1'
+- Bulk change Diagram to 'Style 2'
+
+by
+
+- [File, Settings Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
+
+to a Key to quickly apply the changes.
+
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/DiagramStyleKey.png)
+
+
+
+
+
+## Configure
+
+- [2 Diagram Styles on Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
+- [2 Diagram Styles on Key](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
+
+### Example
+
+    {
+      "Name": "Default1, no Notes",
+      "Description": "No Notes\r\nNo Attributres\r\nShow Constraints",
+      "Type": "",
+      "Style": "HideIcon=0;AttPri=0;AttPkg=0;AttPro=0;AttPub=0;AttCustom=0;OpCustom=0;PType=0;RzO=1;Constraint=1;"
+    },
+    {
+      "Name": "Default2, Notes",
+      "Description": "Notes\r\nNo Attributres\r\nShow Constraints",
+      "Type": "",
+      "Style": "HideIcon=0;AttPri=0;AttPkg=0;AttPro=0;AttPub=0;AttCustom=0;OpCustom=0;PType=0;RzO=1;Constraint=1;Notes=1000;"
+    },
+    {
+      "Name": "Notes, Public Operations",
+      "Description": "Notes\r\nNo Protected,Private Operations\r\nTags",
+      "Type": "",
+      "Style": "Notes=1000;OpPro=0;OpPri=0;OpPkg=0"
+    },
+    {
+      "Name": "Tags",
+      "Description": "No Notes\r\nNo Operations\r\nNo Attributes\r\nTags",
+      "Type": "", 
+      "Style": "HideIcon=0;AttPri=0;AttPkg=0;AttPro=0;AttPub=0;AttCustom=0;OpCustom=0;OpPro=0;OpPri=0;OpPkg=0;PType=0;RzO=1;"
+    },
+    {
+      "Name": "Wrap Features",
+      "Description": "Wrap Features",
+      "Type": "", 
+      "Style": "HideIcon=0;RzO=2;"
+    },
+    {
+    
+      "Name": "Resize Features",
+      "Description": "Resize Features",
+      "Type": "", 
+      "Style": "HideIcon=0;RzO=1;"
+    }
+
+### Location
+
+  - c:\users\<user>\AppData\Local\Apps\hoTools\Settings.json   Delivery settings
+  - c:\users\<user>\AppData\Roaming\ho\hoTools\Settings.json   Current settings
+
+### General
+
+You can use semicolon separated lists for:
+
+- Type (not supported yet)
+- Style
+
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/EaFeatureAndCompartmentVisibility.png
+
+
+### Name
+
+hoTools shows the Name in dialogs to set the Diagram Object Style
+
+### Description 
+
+hoTools shows the Description as Tooltip. It's also a good idea to have a bit of documentation.
+
+Use '\r\n' if you want LineFeeds.
+
+
+### Style
+
+Have a look in the table t_diagramobjects column 'objectStyle' for possible values.
+
+SQL: select name, objectStyle from t_diagramobjects d inner join t_object o on d.object_id = o.object_id
+
+
+#### Hide
+
+AttPro=0;AttPri=0;AttPub=0;AttPkg=0;OpPro=0;OpPri=0;OpPub=0;OpPkg=0;
+
+#### Show
+
+Tag=1;Constraint=1;PType=1;Notes=1000;Formatted=1;RzO=1;Runstate=1;Responsibility;FQTag=1;OpInh=1;AttInh=1;RzO=n;
+
+
+## References
+
+- [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools)
+- [Diagram Style/Theme](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles)
+- [Diagram Object Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramObjectStyles)
+- [2 Diagram Styles as Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
+- [2 Diagram Styles on Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
+- [2 Diagram Styles on Key](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
+
+
+
+
+
+
+
+
+
