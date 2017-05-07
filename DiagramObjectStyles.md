@@ -146,7 +146,7 @@ Use '\r\n' if you want LineFeeds.
 
 ### Style
 
-Have a look in the table t_diagramobjects column 'objectStyle' for possible values.
+Have a look in the table t_diagramobjects column 'objectStyle' for possible values. Also look into the above picture to see the EA dialog which maintains the Object Styles.
 
 SQL: select name, objectStyle from t_diagramobjects d inner join t_object o on d.object_id = o.object_id
 
@@ -158,6 +158,22 @@ AttPro=0;AttPri=0;AttPub=0;AttPkg=0;OpPro=0;OpPri=0;OpPub=0;OpPkg=0;
 #### Show
 
 Tag=1;Constraint=1;PType=1;Notes=1000;Formatted=1;RzO=1;Runstate=1;Responsibility;FQTag=1;OpInh=1;AttInh=1;RzO=n;
+
+#### Abbreviations
+
+    Pro=0:            Hide Protected (Attribute/Operation)
+    Pri=0:            Hide Private (Attribute/Operation)
+    Pub=0:            Hide Public (Attribute/Operation)
+    Pkg=0:            Hide Package (Attribute/Operation)
+    PType=1:          Show Property Type 
+    FQTag=1;          Show Full Qualified Tag
+    TagInh=1;         Show Inherited Tagged Values
+    SC=1;             Structured Compartment
+    Responsibility=1; Internal Requirement of a Requirement
+    Inh=1,            Inherited Operation, Attribute, Constraint
+    RzO=n;            Resize Object: 1= Resize to longest Feature;2=Wrap Features;3=Truncate Features;
+
+
 
 
 ## References
