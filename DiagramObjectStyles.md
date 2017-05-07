@@ -148,7 +148,7 @@ Use '\r\n' if you want LineFeeds.
 
 Have a look in the table t_diagramobjects column 'objectStyle' for possible values. Also look into the above picture to see the EA dialog which maintains the Object Styles.
 
-SQL: select name, objectStyle from t_diagramobjects d inner join t_object o on d.object_id = o.object_id
+SQL: 'select name, objectStyle from t_diagramobjects d inner join t_object o on d.object_id = o.object_id'
 
 
 #### Hide
