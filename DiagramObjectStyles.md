@@ -128,7 +128,9 @@ You can use semicolon separated lists for:
 - Type (not supported yet)
 - Style
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/EaFeatureAndCompartmentVisibility.png
+The EA Dialog to understand the Object Styles:
+
+![EA Object Styles](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/EaFeatureAndCompartmentVisibility.png)
 
 
 ### Name
