@@ -2,11 +2,15 @@
 
 You can change:
 
-- [Diagram Style/Theme]
-- [Diagram Object Style]
+- [Diagram Style/Theme](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles)
+- [Diagram Object Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramObjectStyles)
 
+by
 
-**Just select, chose Bulk change Diagram Style and Diagram Theme .., run. Your Diagrams according to selection show the information according to your chosen Style/Theme**
+- Do Menu, Bulk Change..
+- Button on Toolbar (configurable)
+- Key (configurable)
+
 
 If you want to use different Diagram Styles in different circumstances you can **bulk change Diagram Style** by hoTools. The features are:
 
