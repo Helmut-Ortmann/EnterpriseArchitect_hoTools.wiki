@@ -12,15 +12,15 @@ Start VS2017 as Administrator to ensure installation of COM *.dlls!
 
 | Projects | Description | Addin Tab |
 |--------|-------------|-----------|
-|ActiveX | MainWindow |'hoTools'|
-|AddinClass| Basic class to register Addin by EA| | 
+|hoToolsGui | MainWindow |'hoTools'|
+|hoToolsRoot| Basic class to register hoTools Addin by EA| | 
 |AddinFramework| Geert Bellekens Framework, modified||
 |DuoVia.FuzzyStrings| Fuzzy Search algorithm from Duovia Inc.||
 |EaServices| Reusable services ||
-|FindAndReplace| Find and Replace| 'Find'|
+|hoFindAndReplace| Find and Replace| 'Find'|
 |[HybridScriptDll](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/HybridScripting) | Example how to develop an C# .dll to call from EA Script (VB,JavaScript, JScript)| no |
 |[HybridScriptExe](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/HybridScripting) | Example how to develop an C# .exe to call from EA Script (VB,JavaScript, JScript)| no |
-|QueryGui| SQL + Script | 'SQL' and 'Script'|
+|hoSqlGui| SQL + Script | 'SQL' and 'Script'|
 |Setup| WIX project to create a Windows installer *.msi||
 |Util| Utilities||   
 
@@ -43,23 +43,29 @@ I use NuGet packages. To build the *.msi with WIX Setup Project I use paths to t
 It may slightly differ dependent on the Windows release.
 
 #### Application / Software
+
+The deployed application with defauklt settings.
+
 users\<userName>AppData\Local\Apps\hoTools\
 
 | Name | Description |
 |------|-------------|
-| ActiveX.dll.config| Default configuration |
+| hoToolsGui.dll.config| Default configuration |
 | EaStandardSearches.json | Documentation EA Standard Searches for Searching |
+| Settings.json | Diagram and Diagram Object Styles |
 | SQL.zip | Some of my searches you may use to see how it works |
 
 #### Configuration
 
 Delete to get default configuration.
+
 users\<userName>AppData\Roaming\Apps\ho\hoTools\user.config
 
 | Name             | Description                      |
 |------------------|----------------------------------|
 |user.config       | User configuration and settings  |
 |userSearches.json | Documentation of user Searches (see EaStandardSearches.json)|
+|Settings.json     | Diagram and Diagram Object Styles |
 
 #### SQL error
 The files are also accessible via hoTools, Help menu.
