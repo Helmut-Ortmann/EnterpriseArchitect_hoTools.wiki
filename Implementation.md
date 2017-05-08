@@ -33,13 +33,14 @@ I use NuGet packages. To build the *.msi with WIX Setup Project I use paths to t
 | ClosedXML                 | ClosedXML.0.81            | XML access for Excel                 | ClosedXML.dll     |
 | DocumentFormat.OpenXml    | DocumentFormat.OpenXml.2.5| XML library                          | DocumentFormat.OpenXml.dll|
 | Interop.EA.dll            | no                        | EA DLL to connect .NET to COM (SPARX). Use from your EA Installation (not delivered!)|Interop.EA.dll  |         
-| Json.NET                  | Newtonsoft.Json.9         | JSON framework for .NET              |Newtonsoft.Json.dll|
+| Json.NET                  | Newtonsoft.Json.10        | JSON framework for .NET              |Newtonsoft.Json.dll|
 | KBCsv                     | KBCsv.5.0.0               | CSV import                           |KBCsv.dll       |
 | KBCsv.Extension.Data      | KBCsv.Extension.Data.5.0.0| CSV import Extensions                |KBCsv.Extensions.Data.dll       |
 | WIX TOOLSET               | no                        | To create Windows installer package  |no       |
 
 
 ### Folders involved
+
 It may slightly differ dependent on the Windows release.
 
 #### Application / Software
@@ -78,3 +79,13 @@ The files are also accessible via hoTools, Help menu.
 
 - [Hybrid Scripting](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/HybridScripting)
 - [Hybrid Scripting in SPARX Community](http://community.sparxsystems.com/community-resources/1065-use-c-java-for-your-vb-script)
+- [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools)
+- [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL)
+- [Find&Replace](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindAndReplace)
+- Settings
+  * [General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
+  * [LineStyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings_Default_Linestyle)
+  * [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
+  * [Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
+  * [SQL + Script ](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsSqlAndScript) 
+- [Set Diagram Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles) 
