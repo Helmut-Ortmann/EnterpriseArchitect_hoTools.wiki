@@ -32,6 +32,11 @@ First define the [Diagram Style](https://github.com/Helmut-Ortmann/EnterpriseArc
 - to additional visualize (e.g.: 'Tag=1;Notes=1000;PType=1;')
 - not to visualie (e.g. 'AttPri=0;AttPro=0;AttPub=0;OpPri=0;OpPro=0;OpPub=0;')
  
+A good idea is to:
+
+- Change the wanted type be EA Dialog
+- Run SQL to see the values for 'objectStyle'
+- [see Style](#Style)
 
 ### Diagram Style/Theme via Menu
 

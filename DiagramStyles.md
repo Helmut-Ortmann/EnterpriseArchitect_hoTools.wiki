@@ -157,15 +157,25 @@ Some EA Diagram Types:
   - Cust=MDGDgm=Extended::Requirements
   - Cust=MDGDgm=Extended::User Interface
 
+### Advanced
 
+The advanced styles are linked to EA API functions. You can put them into PDATA or StyleEx. They may also work via PDATA or StyleEX coding. For details see the EA API Description of 'Diagram Class'. 
 
-
-
+  - cx=nnn; (default=800)
+  - cy=nnn; (default=1100)
+  - HighLightImports=bool; (true or false)
+  - Orientation=x;  (L=Landscape, P=Portrait)
+  - Scale=nnn; (default=100=100%, looks that it needs a reload of the project)
+  - ShowDetails=n; (1=Show, 0=Hide)
+  - ShowPackageContents=bool; (true, false)
+  - ShowPrivate=bool; (true, false)
+  - ShowProtected=bool; (true, false)
+  - ShowPublic=bool; (true, false)
 
 
 ### PDATA
 
-Have a look in the table t_diagram column 'PDATA' for possible values.
+Have a look in the table t_diagram column 'PDATA' for possible values. If there is also an '[Advanced](#Advanced)' Style prefer this one.
 
 Currently you can put the styles in PDATA or StyleEx. This maybe change later.
 
@@ -191,7 +201,7 @@ Currently you can put the styles in PDATA or StyleEx. This maybe change later.
 
 ### StyleEx
 
-Have a look in the table t_diagram column 'StyleEx' for possible values.
+Have a look in the table t_diagram column 'StyleEx' for possible values.If there is also an '[Advanced](#Advanced)' Style prefer this one.
 
 Currently you can put the styles in PDATA or StyleEx. This maybe change later.
 
