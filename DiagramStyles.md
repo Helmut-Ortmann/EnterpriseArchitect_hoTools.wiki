@@ -157,9 +157,9 @@ Some EA Diagram Types:
   - Cust=MDGDgm=Extended::Requirements
   - Cust=MDGDgm=Extended::User Interface
 
-### Advanced
+### Properties
 
-The advanced styles are linked to EA API functions. You can put them into PDATA or StyleEx. They may also work via PDATA or StyleEX coding. For details see the EA API Description of 'Diagram Class'. 
+The Property styles are linked to EA API functions or SQL. For details see the EA API Description of 'Diagram Class'. 
 
   - cx=nnn; (default=800)
   - cy=nnn; (default=1100)
@@ -167,6 +167,7 @@ The advanced styles are linked to EA API functions. You can put them into PDATA 
   - Orientation=x;  (L=Landscape, P=Portrait)
   - Scale=nnn; (default=100=100%, looks that it needs a reload of the project)
   - ShowDetails=n; (1=Show, 0=Hide)
+  - ShowForeign=n; (Namespace: 0= don't show if foreign, 1= show if foreign 
   - ShowPackageContents=bool; (true, false)
   - ShowPrivate=bool; (true, false)
   - ShowProtected=bool; (true, false)
