@@ -166,6 +166,7 @@ The Property styles are linked to EA API functions or SQL. For details see the E
   - HighLightImports=bool; (true or false)
   - Orientation=x;  (L=Landscape, P=Portrait)
   - Scale=nnn; (default=100=100%, looks that it needs a reload of the project)
+  - ShowBorder=bool; (true, false)
   - ShowDetails=n; (1=Show, 0=Hide)
   - ShowForeign=n; (Namespace: 0= don't show if foreign, 1= show if foreign 
   - ShowPackageContents=bool; (true, false)
@@ -213,6 +214,7 @@ Currently you can put the styles in PDATA or StyleEx. This maybe change later.
   - "DocAll=0"
   - "ExcludeRTF=0"
   - "HideQuals=1"  Hide Qualifier
+  - "ShowAsList=1"
   - "ShowMaint=0"
   - "ShowNotes=1"   Show Notes
   - "ShowOpRetType=1"

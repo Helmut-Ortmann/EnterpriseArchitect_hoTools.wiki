@@ -166,6 +166,7 @@ Tag=1;Constraint=1;PType=1;Notes=1000;Formatted=1;RzO=1;Runstate=1;Responsibilit
 
 #### Abbreviations
 
+    Notes=nnnn;       Count of characters to show in notes
     Pro=0:            Hide Protected (Attribute/Operation)
     Pri=0:            Hide Private (Attribute/Operation)
     Pub=0:            Hide Public (Attribute/Operation)
