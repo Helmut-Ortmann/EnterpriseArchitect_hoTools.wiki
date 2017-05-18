@@ -11,6 +11,8 @@ by
 - Button on Toolbar (configurable)
 - Key (configurable)
 
+It's like changing the EA Diagram Properties (F5, Double Click) in Diagram.
+
 
 If you want to use different Diagram Styles in different circumstances you can **bulk change Diagram Style** by hoTools. The features are:
 
@@ -71,54 +73,86 @@ to a Key to quickly apply the changes.
 - [2 Diagram Styles on Key](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
 
 ### Example
-    { 
+    {
       "Name": "Default 1 (simple, with Notes)",
-      "Description": "Simple:\r\n-Notes\r\n- no Attributes\r\n- no Operations",
+      "Description": "Simple:\r\n-Notes\r\n-No Attributes\r\n-No Operations\r\n-Don't show Namespace\r\n- Alias",
       "Type": "",
-      "PDATA": "HideAtts=1, HideOps=1, PPgs.cx=1, PPgs.cy=1, ScalePI=1",
-      "StyleEX": "ShowNotes=1"
+      "PDATA": "ShowNotes=1,PPgs.cx=1, PPgs.cy=1, ScalePI=1,PSize=1, HideAttr=1, HideOps=1, UseAlias=1",
+      "StyleEX": "",
+      "Property": "ShowForeign=False;Orientation=P;ShowBorder=True;ShowDetails=1;"
     },
-    { 
+    {
       "Name": "Default 2 (elaborate, without Notes)",
-      "Description": "No Attributes, Notes",
+      "Description": "No Attributes, Notes\r\n- Show Namespace\r\n- No Alias",
       "Type": "",
-      "PDATA": "HideAtts=1, HideOps=1, OpParams=2, ShowOpRetType=1, PPgs.cx=1, PPgs.cy=1, ScalePI=1",
-      "StyleEX": "ShowNotes=0"
+      "PDATA": "ShowNotes=0, HideAttr=1, HideOps=0, UseAlias=0",
+      "StyleEX": "",
+      "Property": "Orientation=P;ShowForeign=True;ShowBorder=False,cx=160,cy=220;ShowDetails=0;"
     },
-    { 
+    {
       "Name": "My Requirements",
       "Description": "No Attributes, Notes",
       "Type": "Cust=Requirements",
       "PDATA": "HideAtts=0, HideOps=0, OpParams=2, ShowOpRetType=1, PPgs.cx=1, PPgs.cy=1, ScalePI=1",
-      "StyleEX": "ShowNotes=1"
+      "StyleEX": "ShowNotes=1",
+      "Property": ""
     },
     {
       "Name": "My Test Domain",
-      "Description": "No Attributes, Notes",
+      "Description": "Theme=Parchment: Font, Color, Background Image, Element Shadows\r\nNo Notes",
       "Type": "Cust=Test",
       "Pdata": "HideAtts=1, HideOps=1, PPgs.cx=1, PPgs.cy=1, ScalePI=1, Theme=Parchment:113",
-      "StyleEX": "ShowNotes=0"
+      "StyleEX": "ShowNotes=0",
+      "Property": ""
     },
     {
       "Name": "My special Diagrams (User, Documents)",
       "Description": "My special Diagrams:\r\n-User\r\n-Documents",
       "Type": "Cust=User, Cust=Document",
       "Pdata": "HideAtts=1, HideOps=1, PPgs.cx=1, PPgs.cy=1, ScalePI=1",
-      "StyleEX": "ShowNotes=1"
+      "StyleEX": "ShowNotes=1",
+      "Property": ""
+    },
+    {
+      "Name": "My special Diagrams (User, Documents)",
+      "Description": "My special Diagrams:\r\n-User\r\n-Documents",
+      "Type": "Cust=User, Cust=Document",
+      "Pdata": "HideAtts=1, HideOps=1, PPgs.cx=1, PPgs.cy=1, ScalePI=1",
+      "StyleEX": "",
+      "Property": ""
     }
 
 ### Location
+
+You find the configuration:
 
   - c:\users\<user>\AppData\Local\Apps\hoTools\Settings.json   Delivery settings
   - c:\users\<user>\AppData\Roaming\ho\hoTools\Settings.json   Current settings
 
 ### General
 
-You can use comma separated lists for:
+You can use comma/semicolon separated lists for:
 
-- Type
-- PDATA
-- StyleEx
+- [Type](#style)     Diagram Type
+- [PDATA](#pdata)    Column PDATA in t_diagram
+- [StyleEx](#styleex)  Column StyleEx in t_diagram
+- [Properties](#properties) EA Property (somehow redundant to PDATA/StyleEx)
+
+Sometimes you can achieve the same effect with [PDATA](#pdata)/[StyleEx](#styleex) or [Properties](#properties).
+
+hoTools apply diagram styles in the following sequence:
+
+1. [PDATA](#pdata)/[StyleEx](#styleex)
+2. [Properties](#properties) Proprties may change StyleEx or PDATA
+
+My preffered way to find the right solution (if no obvious):
+
+-  Make a new project
+-  Change style with EA Diagram properties
+-  SQL: select pdata, styleEx from t_diagram
+  -  Compare  
+  -  Before Change in EA
+  -  After Change in EA  
 
 ### Name
 
@@ -133,7 +167,7 @@ Use '\r\n' if you want LineFeeds.
 
 ### Diagram Type
 
-A list of comma separated strings to match the EA/MDG diagram type. Customer Diagrams have the prefix: 'Cust='.
+A list of comma(semicolon separated strings to match the EA/MDG diagram type. Customer Diagrams have the prefix: 'Cust='.
 
 Nothing means all diagrams. You only need to use a matching part of the whole Diagram name. E.g.:
 - 'Cust=Requirement' instead of 'Cust=MDGDgm=Extended::Requirements'.  
@@ -161,8 +195,8 @@ Some EA Diagram Types:
 
 The Property styles are linked to EA API functions or SQL. For details see the EA API Description of 'Diagram Class'. 
 
-  - cx=nnn; (default=800)
-  - cy=nnn; (default=1100)
+  - cx=nnn; X deminsion of the diagram (default=800)
+  - cy=nnn; Y deminsion of the diagram (default=1100)
   - HighLightImports=bool; (true or false)
   - Orientation=x;  (L=Landscape, P=Portrait)
   - Scale=nnn; (default=100=100%, looks that it needs a reload of the project)
@@ -178,6 +212,8 @@ The Property styles are linked to EA API functions or SQL. For details see the E
 ### PDATA
 
 Have a look in the table t_diagram column 'PDATA' for possible values. If there is also an '[Advanced](#Advanced)' Style prefer this one.
+
+Note: hoTools update the existing content in columns PDATA/StyleEx. It don't add not existing styles to the columns PDATA/StyleEx.
 
 Currently you can put the styles in PDATA or StyleEx. This maybe change later.
 
@@ -204,6 +240,8 @@ Currently you can put the styles in PDATA or StyleEx. This maybe change later.
 ### StyleEx
 
 Have a look in the table t_diagram column 'StyleEx' for possible values.If there is also an '[Advanced](#Advanced)' Style prefer this one.
+
+Note: hoTools update the existing content in columns PDATA/StyleEx. It don't add not existing styles to the columns PDATA/StyleEx.
 
 Currently you can put the styles in PDATA or StyleEx. This maybe change later.
 

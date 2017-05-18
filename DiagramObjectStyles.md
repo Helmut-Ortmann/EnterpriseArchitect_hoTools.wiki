@@ -73,9 +73,6 @@ to a Key to quickly apply the changes.
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/DiagramStyleKey.png)
 
 
-
-
-
 ## Configure
 
 - [2 Diagram Styles on Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
@@ -84,41 +81,47 @@ to a Key to quickly apply the changes.
 ### Example
 
     {
-      "Name": "Default1, no Notes",
-      "Description": "No Notes\r\nNo Attributres\r\nShow Constraints",
-      "Type": "",
-      "Style": "HideIcon=0;AttPri=0;AttPkg=0;AttPro=0;AttPub=0;AttCustom=0;OpCustom=0;PType=0;RzO=1;Constraint=1;"
+      "Name":        "Default1, no Notes",
+      "Description": "No Notes\r\nNo Attributres",
+      "Type":        "",
+      "Style":       "none",
+      "Property":    "ShowNotes=False, ShowPackageAttributes=False, ShowPrivateAttributes=false, ShowProtectedAttributes=false, ShowPublicAttributes=false" 
     },
     {
-      "Name": "Default2, Notes",
-      "Description": "Notes\r\nNo Attributres\r\nShow Constraints",
-      "Type": "",
-      "Style": "HideIcon=0;AttPri=0;AttPkg=0;AttPro=0;AttPub=0;AttCustom=0;OpCustom=0;PType=0;RzO=1;Constraint=1;Notes=1000;"
+      "Name":        "Default2, Notes",
+      "Description": "Notes\r\nNo Attributes",
+      "Type":        "",
+      "Style":       "Notes=1000",
+      "Property":    "ShowPackageAttributes=True; ShowPrivateAttributes=false, ShowProtectedAttributes=false, ShowPublicAttributes=false" 
     },
     {
-      "Name": "Notes, Public Operations",
+      "Name":        "Notes, Public Operations",
       "Description": "Notes\r\nNo Protected,Private Operations\r\nTags",
-      "Type": "",
-      "Style": "Notes=1000;OpPro=0;OpPri=0;OpPkg=0"
+      "Type":        "",
+      "Style":       "Notes=1000;OpPro=0;OpPri=0;OpPkg=0;",
+      "Property":     ""
     },
     {
-      "Name": "Tags",
+      "Name":        "Tags",
       "Description": "No Notes\r\nNo Operations\r\nNo Attributes\r\nTags",
-      "Type": "", 
-      "Style": "HideIcon=0;AttPri=0;AttPkg=0;AttPro=0;AttPub=0;AttCustom=0;OpCustom=0;OpPro=0;OpPri=0;OpPkg=0;PType=0;RzO=1;"
+      "Type":        "", 
+      "Style":       "HideIcon=0;AttPri=0;AttPkg=0;AttPro=0;AttPub=0;AttCustom=0;OpCustom=0;OpPro=0;OpPri=0;OpPkg=0;PType=0;RzO=1;",
+      "Property":    ""
     },
     {
       "Name": "Wrap Features",
       "Description": "Wrap Features",
       "Type": "", 
-      "Style": "HideIcon=0;RzO=2;"
+      "Style": "HideIcon=0;RzO=2;",
+      "Property": ""
     },
     {
-    
+
       "Name": "Resize Features",
       "Description": "Resize Features",
       "Type": "", 
-      "Style": "HideIcon=0;RzO=1;"
+      "Style": "HideIcon=0;RzO=1;",
+      "Property": ""
     }
 
 ### Location
@@ -130,10 +133,28 @@ to a Key to quickly apply the changes.
 
 You can use semicolon separated lists for:
 
-- Type (not supported yet)
-- Style
 
-The EA Dialog to understand the Object Styles:
+- [Type](#type)     Currently not used
+- [Style](#style)    Column objectStyle in table t_diagramObjects
+- [Properties](#properties) EA Diagram Object Properties, somehow redundant to Style
+
+Sometimes you can achieve the same effect with [Style](#style) or [Properties](#properties).
+
+hoTools apply Diagram Object styles in the following sequence:
+
+1. Style
+2. Properties (they may change Style)
+
+My preffered way to find the right solution (if no obvious):
+
+-  Make a new project
+-  Change style with EA Diagram properties
+-  SQL: select objectStyle from t_diagramObjects
+  -  Compare  
+  -  Before Change in EA
+  -  After Change in EA  
+
+The EA Dialog to understand the Diagram Object Styles:
 
 ![EA Object Styles](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/EaFeatureAndCompartmentVisibility.png)
 
@@ -148,6 +169,9 @@ hoTools shows the Description as Tooltip. It's also a good idea to have a bit of
 
 Use '\r\n' if you want LineFeeds.
 
+### Type
+
+Type of the Diagramobject (currently not supported)
 
 ### Style
 
@@ -179,6 +203,49 @@ Tag=1;Constraint=1;PType=1;Notes=1000;Formatted=1;RzO=1;Runstate=1;Responsibilit
     Inh=1,            Inherited Operation, Attribute, Constraint
     RzO=n;            Resize Object: 1= Resize to longest Feature;2=Wrap Features;3=Truncate Features;
 
+### Properties
+
+See the EA Diagram Object Referenz.
+
+Propertis change the DiagramObject Properties:
+
+- BackgroundColor=long
+- BorderColor=long
+- BorderLineWidth=long
+- Bottom=long
+- ElementDisplayMode=long  (1=Resize to longest feature, 2=Wrap feature, 3=Truncate feature)
+- FeatureStereotypesToHide=string
+- FontBold=true
+- FontItalic=true
+- FontName=string
+- FontSize=string
+- FontUnderline=true
+- IsSelectable=true
+- Left=long
+- Right=long
+- Sequence=long
+- ShowConstraints=true
+- ShowFormattedNotes=true
+- ShowFullyQualifiedTags=true
+- ShowInheritedAttributes=true
+- ShowInheritedConstraints=true 
+- ShowInheritedOperations=true
+- ShowInheritedResponsibilities=true
+- ShowInheritedTags=true
+- ShowPortType=true
+- ShowPrivateAttributes=true
+- ShowProtectedAttributes=true
+- ShowPublicAttributes=true
+- ShowPackageAttributes=true
+- ShowPrivateOperations=true
+- ShowProtectedOperations=true
+- ShowPublicOperations=true
+- ShowPackageOperations=true
+- ShowResponsibilities=true
+- ShowStructuredCompartments=true
+- ShowTags=true
+- TextAlign=long (1=left aligned, 2=center aligned, 3=Right aligned)
+- Top=long
 
 
 
