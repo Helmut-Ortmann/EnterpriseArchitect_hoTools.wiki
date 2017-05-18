@@ -133,7 +133,7 @@ You find the configuration:
 
 You can use comma/semicolon separated lists for:
 
-- [Type](#style)     Diagram Type
+- [Type](#type)     Diagram Type
 - [PDATA](#pdata)    Column PDATA in t_diagram
 - [StyleEx](#styleex)  Column StyleEx in t_diagram
 - [Properties](#properties) EA Property (somehow redundant to PDATA/StyleEx)
@@ -165,9 +165,11 @@ hoTools shows the Description as Tooltip. It's also a good idea to have a bit of
 Use '\r\n' if you want LineFeeds.
 
 
-### Diagram Type
+### Type
 
-A list of comma(semicolon separated strings to match the EA/MDG diagram type. Customer Diagrams have the prefix: 'Cust='.
+Diagram type:
+
+A list of comma(semicolon separated strings to match the EA/MDG Diagram Type. Customer Diagrams have the prefix: 'Cust='.
 
 Nothing means all diagrams. You only need to use a matching part of the whole Diagram name. E.g.:
 - 'Cust=Requirement' instead of 'Cust=MDGDgm=Extended::Requirements'.  
