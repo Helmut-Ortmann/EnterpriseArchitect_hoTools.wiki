@@ -1,5 +1,7 @@
 ## Diagram Style (bulk change)
 
+Change with one Click Diagram Styles - recursive package also supported.
+
 You can change:
 
 - [Diagram Style/Theme](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles)
@@ -10,6 +12,12 @@ by
 - Do Menu, Bulk Change..
 - Button on Toolbar (configurable)
 - Key (configurable)
+
+for
+
+- Diagram, Package, Element (Diagrams beneath Element)
+- Recursive
+- Selected only
 
 It's like changing the EA Diagram Properties (F5, Double Click) in Diagram.
 
