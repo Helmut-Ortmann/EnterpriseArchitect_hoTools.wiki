@@ -5,7 +5,7 @@ I like when things run smoothly and easyly, without searching or thinking a lot.
 **That bothers me.**
 
 Another story:
-Good modeling is like feeling as an author who explains the topic at hand to his audience, the reader of the model. Therefore making easy to read diagrams with a lot of annotations and just good looking is a challenge. That was the birth of [LineStyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LineStyle) and the annotation features [Add Note/Constraint/NoteFeature](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AddNoteOrConstraint). 
+Good modeling is like feeling as an author who explains the topic at hand to his audience, the reader of the model. Therefore making easy to read diagrams with a lot of annotations and just good looking is a challenge. That was the birth of [LineStyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LineStyle) and the annotation features [Add Note/Constraint/NoteFeature](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AddNoteOrConstraint).
 
 After learning and get experienced with C# I was frustrated with the Scripting Languages VB & co. Writing, testing, changing,.. With C# I experienced a lot of tools and most of the errors the compiler found and not I or my customers during using it. After EA released Version 13 with [Hybrid Scripting](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/HybridScripting) I developed a little [Wrapper](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/HybridScripting) to call C#, Java,.. from VB Script.
 
@@ -16,7 +16,7 @@ It's easy, being frustrated and finding a solution which will enjoy me often. Th
 
 ## What is hoTools?
 
-hoTools is a graphical EA Addin to make work with EA easier. Many functions are tuned to perform everyday work with one mouse click. 
+hoTools is a graphical EA Addin to make work with EA easier. Many functions are tuned to perform everyday work with one mouse click.
 
 **Too complicated to start? Probably, configure the appearance according to your needs. [See Settings.](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)**
 
@@ -38,11 +38,11 @@ The main features are:
 
 ## Installation
 
-- [Installation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Installation) 
+- [Installation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Installation)
 
 ## Implementation
 
-- [Implementation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Implementation) 
+- [Implementation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Implementation)
 
 ## Thanks a lot
 Thanks a lot to Geert Bellekens. I've got a lot of ideas and code from his great:
@@ -50,7 +50,7 @@ Thanks a lot to Geert Bellekens. I've got a lot of ideas and code from his great
 
 - Navigator
 - EA-Matic
-- VBScript Library 
+- VBScript Library
 - Shapescript Library
 
 Thanks a lot to Thomas Kilian, his great e-books about EA and his countless contributions to the EA Forum:
@@ -74,7 +74,7 @@ Thanks a lot for the great packages which make work a lot easier:
 
 Thanks for the great websites from which I got ideas, snippets and more. Nameless but not forgotten.
 
-Sorry to all I benefited from but wasn't able to mention. 
+Sorry to all I benefited from but wasn't able to mention.
 
 
 Have a look. It's worth the effort!
@@ -82,11 +82,11 @@ Have a look. It's worth the effort!
 ## References
 
 - [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools)
-  - [Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/GlobalKeys) 
+  - [Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/GlobalKeys)
   - [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar)
   - [Linestyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Linestyle)
   - [Find and execute Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindSearch)
-  - [Set Diagram Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles)
+  - [Set Diagram Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramGeneralStyles)
 - [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL)
 - [Scripts](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts)
 - [Implementation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Implementation)
@@ -97,10 +97,4 @@ Have a look. It's worth the effort!
   * [LineStyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings_Default_Linestyle)
   * [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
   * [Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
-  * [SQL + Script ](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsSqlAndScript)  - 
-
-
-
-
-
- 
+  * [SQL + Script ](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsSqlAndScript)  -

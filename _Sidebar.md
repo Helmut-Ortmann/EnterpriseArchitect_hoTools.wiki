@@ -28,7 +28,7 @@
  * [Show Specifications](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowSpecification)   
  * [Port](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Port) + [Part Port Synchronization](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/PortSynchronization)  
  * [Sort Features](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SortFeature)
- * [Set Diagram Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles)
+ * [Set Diagram Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramGeneralStyles)
  * Settings
     * [General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
     * [LineStyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings_Default_Linestyle)

@@ -1,4 +1,4 @@
-## Menu Do 
+## Menu Do
 
 hoTools supports additional useful features via the hoTools Menu entry "Do". Note that these Menu entries are dependent on your [settings/configuration](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral) and you may not see all.
 
@@ -12,7 +12,7 @@ hoTools supports additional useful features via the hoTools Menu entry "Do". Not
 | [Change Author Package (standard)](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SqlToClipboard)                         | Select something on the Diagram. hoTools copies SQL and more to Cliboard                                          |
 | [Change Author (recursive)](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ChangeAuthor)             | Change the Author of selected Package (content), Element(recursive) or Diagram                              |
 | [Change Author selected](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ChangeAuthor)             | Change the Author of selected Package, Element or Diagram                               |
-| [Set Diagram Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles)  | Set Diagram Styles for Package recursive, Package, Diagrams. Configurable via Settings.json. |
+| [Set Diagram Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramGeneralStyles)  | Set Diagram Styles for Package recursive, Package, Diagrams. Configurable via Settings.json. |
 
 ### Menu Do in hoTools
 
@@ -37,4 +37,3 @@ You can configure [Services](https://github.com/Helmut-Ortmann/EnterpriseArchite
 - [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
 - [Show Folder](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowFolder)
 - [Update Activity Parameter](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/UpdateParameter)
-
