@@ -1,0 +1,190 @@
+## Diagram Style Link/Connector
+
+Change Style/Appearance of one or more [Links/Connector Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramLinkStyles) with one Click from your library of Styles.
+
+You can change:
+
+- [Diagram Style/Theme](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles)
+- [Diagram Nodes/Objects Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramObjectStyles)
+- [Diagram Link/Connector Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramLinkStyles)
+
+by
+
+- Do Menu, Bulk Change..
+- Button on Toolbar (configurable)
+- Key (configurable)
+
+for
+
+- Diagram, Package, Element, Node, Link
+- Recursive
+- Selected only (direct or indirect)
+- [Type](#Type) to specify what to change (Type, Stereotypes)
+
+### Select
+
+- Diagram and change all Links/Notes that apply to your Style
+
+
+
+### Diagram Style/Theme via Menu
+
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/DiagramStyles.png)
+
+### Diagram Style/Theme via Button
+
+You may assign the two services
+
+- Bulk change Diagram to 'Style 1'
+- Bulk change Diagram to 'Style 2'
+
+by 
+
+- [File, Settings Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
+
+to a button to quickly apply the changes.
+
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/DiagramStyleButton.png)
+
+### Diagram Style/Theme via Key
+
+You may assign the two services
+
+- Bulk change Diagram to 'Style 1'
+- Bulk change Diagram to 'Style 2'
+
+by
+
+- [File, Settings Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
+
+to a Key to quickly apply the changes.
+
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/DiagramStyleKey.png)
+
+
+
+
+
+## Configure
+
+- [2 Diagram Styles on Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
+- [2 Diagram Styles on Key](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
+
+### Example
+    {
+      "Name": "Default 1 (simple, with Notes)",
+      "Description": "Simple:\r\n-Notes\r\n-No Attributes\r\n-No Operations\r\n-Don't show Namespace\r\n- Alias",
+      "Type": "",
+      "PDATA": "ShowNotes=1,PPgs.cx=1, PPgs.cy=1, ScalePI=1,PSize=1, HideAttr=1, HideOps=1, UseAlias=1",
+      "StyleEX": "",
+      "Property": "ShowForeign=False;Orientation=P;ShowBorder=True;ShowDetails=1;"
+    },
+    {
+      "Name": "Default 2 (elaborate, without Notes)",
+      "Description": "No Attributes, Notes\r\n- Show Namespace\r\n- No Alias",
+      "Type": "",
+      "PDATA": "ShowNotes=0, HideAttr=1, HideOps=0, UseAlias=0",
+      "StyleEX": "",
+      "Property": "Orientation=P;ShowForeign=True;ShowBorder=False,cx=160,cy=220;ShowDetails=0;"
+    },
+    {
+      "Name": "My Requirements",
+      "Description": "No Attributes, Notes",
+      "Type": "Cust=Requirements",
+      "PDATA": "HideAtts=0, HideOps=0, OpParams=2, ShowOpRetType=1, PPgs.cx=1, PPgs.cy=1, ScalePI=1",
+      "StyleEX": "ShowNotes=1",
+      "Property": ""
+    },
+    {
+      "Name": "My Test Domain",
+      "Description": "Theme=Parchment: Font, Color, Background Image, Element Shadows\r\nNo Notes",
+      "Type": "Cust=Test",
+      "Pdata": "HideAtts=1, HideOps=1, PPgs.cx=1, PPgs.cy=1, ScalePI=1, Theme=Parchment:113",
+      "StyleEX": "ShowNotes=0",
+      "Property": ""
+    },
+    {
+      "Name": "My special Diagrams (User, Documents)",
+      "Description": "My special Diagrams:\r\n-User\r\n-Documents",
+      "Type": "Cust=User, Cust=Document",
+      "Pdata": "HideAtts=1, HideOps=1, PPgs.cx=1, PPgs.cy=1, ScalePI=1",
+      "StyleEX": "ShowNotes=1",
+      "Property": ""
+    },
+    {
+      "Name": "My special Diagrams (User, Documents)",
+      "Description": "My special Diagrams:\r\n-User\r\n-Documents",
+      "Type": "Cust=User, Cust=Document",
+      "Pdata": "HideAtts=1, HideOps=1, PPgs.cx=1, PPgs.cy=1, ScalePI=1",
+      "StyleEX": "",
+      "Property": ""
+    }
+
+### Location
+
+You find the configuration:
+
+  - c:\users\<user>\AppData\Local\Apps\hoTools\Settings.json   Delivery settings
+  - c:\users\<user>\AppData\Roaming\ho\hoTools\Settings.json   Current settings
+
+### General
+
+You can use comma/semicolon separated lists in Settings.Json to define Styles:
+
+- Name Name of the Style
+- Description Description/ Tooltip of the
+- [Type](#type)     Type of Diagram, Node, Link
+- Style Styles to be applied
+- [Properties](#properties) EA Property (somehow redundant to PDATA/StyleEx)
+
+Only Diagrams:
+- StyleEx Style according to EA StyleEx Style
+- PDATA Sstyle according to EA Extended Diagram Style
+
+
+Sometimes you can achieve the same effect with [PDATA](#pdata)/[StyleEx](#styleex) or [Properties](#properties).
+
+hoTools apply diagram styles in the following sequence:
+
+1. [PDATA](#pdata)/[StyleEx](#styleex)
+2. [Properties](#properties) Proprties may change StyleEx or PDATA
+
+My preffered way to find the right solution (if no obvious):
+
+-  Make a new project
+-  Change style with EA Diagram properties
+-  SQL: select pdata, styleEx from t_diagram
+  -  Compare  
+  -  Before Change in EA
+  -  After Change in EA  
+
+### Name
+
+hoTools shows the Name in dialogs to set the Diagram Style
+
+### Description 
+
+hoTools shows the Description as Tooltip. It's also a good idea to have a bit of documentation.
+
+Use '\r\n' if you want LineFeeds.
+
+
+
+## References
+
+- [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools)
+- [Diagram Style/Theme](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles)
+- [Diagram Note/Object Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramObjectStyles)
+- [Diagram Link/Connector Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramLinkStyles)
+- [2 Diagram Styles as Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
+- [2 Diagram Styles on Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
+- [2 Diagram Styles on Key](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
+
+
+
+
+
+
+
+
+

@@ -15,9 +15,10 @@ by
 
 for
 
-- Diagram, Package, Element (Diagrams beneath Element)
+- Diagram, Package, Element, Node, Link
 - Recursive
-- Selected only
+- Selected only (direct or indirect)
+- [Type](#Type) to specify what to change (Type, Stereotypes)
 
 It's like changing the EA Diagram Properties (F5, Double Click) in Diagram.
 
