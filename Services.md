@@ -45,6 +45,10 @@ A lot of services are to special for general usage. Therefore only the most impo
 | Check in with get latest       | It updates VC macros, usage in documentation for Version, user,.. |
 | Copy selected item name to clipboard | Select Element, Package,... Click and copy the name on Clipboard |
 | [Create Activity for Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityForOperation)  | Activity Diagram, Activity with parameters,..                     |
+| [Change Diagram Object 'Style 1'](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramObjectStyles) | Apply the Diagram Object Style 1 to the selected Diagram Objects/Nodes | 
+| [Change Diagram Object 'Style 2'](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramObjectStyles) | Apply the Diagram Object Style 2 to the selected Diagram Objects/Nodes | 
+| [Change Diagram Link 'Style 1'](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramLinkStyles) | Apply the Diagram Link/Connector Style 1 to the selected Diagram Links/Connectors (select also nothing or Nodes)| 
+| [Change Diagram Link 'Style 2'](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramLinkStyles) | Apply the Diagram Link/Connector Style 2 to the selected Diagram Links/Connectors (select also nothing or Nodes) |                                                                
 | Find name of selected Item, copy to clipboard | Select Element, Package,... Click,run Search "Quick Find" with item name |
 | Find usage of selected item    |                                                                   |
 | Get Version Control State      | Get Version Control State of selected Package                     |
@@ -83,6 +87,9 @@ If you need Services just contact me.
 ## References
 
 - [Create Activity for Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityForOperation)
+- [Diagram Style/Theme](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles)
+- [Diagram Nodes/Objects Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramObjectStyles)
+- [Diagram Link/Connector Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramLinkStyles)
 - [Favorites](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Favorite)
 - [Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/GlobalKeys)
 - [Lock/Unlock](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Lock)

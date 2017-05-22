@@ -23,8 +23,9 @@ for
 
 ### Select
 
-- Diagram and change all Links/Notes that apply to your Style
-
+- Diagram and change all Links/Notes of Diagram that apply to your choosen [Link Type](#Type)
+- Diagram Link/Connector and change selected Link/Connector if it applies to your choosen [Link Type](#Type)  
+- Diagram Object/Node and change all incoming and outcoming Links/Connectors if they apply to your choosen [Link Type](#Type)
 
 
 ### Diagram Style/Theme via Menu
@@ -33,7 +34,7 @@ for
 
 ### Diagram Style/Theme via Button
 
-You may assign the two services
+You may assign available services to chahnge the Style with a Button
 
 - Bulk change Diagram to 'Style 1'
 - Bulk change Diagram to 'Style 2'

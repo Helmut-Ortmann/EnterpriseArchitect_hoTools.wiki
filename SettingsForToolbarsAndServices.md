@@ -47,6 +47,7 @@ to make it easy to remember after 6 weeks of holiday at your beloved beach.
 
 
 ### Example EA Searches
+
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ExampleEASearches.png)
 
 ### Example Service + Script
@@ -59,6 +60,12 @@ to make it easy to remember after 6 weeks of holiday at your beloved beach.
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsToolbar.png)
 
 The Scripts you find at the end of the Combo Box.
+
+### References
+
+- [Diagram Style/Theme](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles)
+- [Diagram Nodes/Objects Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramObjectStyles)
+- [Diagram Link/Connector Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramLinkStyles)
 
 
 
