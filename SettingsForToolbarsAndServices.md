@@ -10,7 +10,7 @@ Configure the beneath Toolbar for:
 - 5 Searches
   - EA Searches
   - [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL) from file
-- 5 Service and Scripts
+- 10 Service and Scripts
   - [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services), like Lock, Change Diagram Style,..
   - [Scripts](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts), to do your job at hand
  
@@ -63,9 +63,15 @@ The Scripts you find at the end of the Combo Box.
 
 ### References
 
+- [Create Activity for Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityForOperation)
+- [Diagram Styles](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramGeneralStyles)
 - [Diagram Style/Theme](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles)
 - [Diagram Nodes/Objects Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramObjectStyles)
 - [Diagram Link/Connector Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramLinkStyles)
+- [Favorites](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Favorite)
+- [Lock/Unlock Package](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Lock)
+- [Port Management](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Port)
+- [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
 
 
 

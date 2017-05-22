@@ -9,15 +9,17 @@ hoTools defines Services you can use as:
 
 Examples are:
 
-- Lock Package
-- Unlock Package
-- Favorites
+- [Create Activity for Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityForOperation)
+- [Diagram Styles](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramGeneralStyles)
+- [Favorites](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Favorite)
+- [Lock/Unlock Package](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Lock)
+- [Port Management](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Port)
 - etc.
 
 
 Services are features you may use by:
 
-* [5 possible Toolbar buttons](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar)
+* [10 possible Toolbar Bbuttons](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar)
 * [Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/GlobalKeys)
 
 ### Specify Service
