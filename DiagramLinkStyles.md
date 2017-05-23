@@ -75,7 +75,7 @@ to a Key to quickly apply the changes.
 ## Configure
 
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsMenuFileDiagram.png)
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/image/SettingsMenuFileDiagram.png)
 
 - [Diagram Styles on Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
 - [Diagram Styles on Key](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
@@ -207,6 +207,8 @@ Examples:
 - Mode=3;
 - LWidth=2;
 - Color=#900;
+- TREE=H;
+- HideLabels=1;
 
 ### Properties
 
@@ -216,6 +218,32 @@ Examples:
 - LineColor=n;  (n=number, Hexa like 0xFF, #ff, -1= default)
 - LineWidth=n;  (-1=default)
 - SuppressSegment=n;
+
+#### Label
+
+See also Thomas Kilians book: InsideEA
+
+Set the Labels property you want to change like: 'LLB=HDN=Hide;'
+
+
+- LLB=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction; // LabelLeftBottom=Source Role
+- LLT=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction; // LabelLeftTop=Source Multiplicity
+- LMT=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction; // LabelMiddleTop=Name
+- LMB=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction; // LabelMiddleBottom=Stereotype
+- LRT=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction; // LabelRightTop=DestRole
+- LRB=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction; // LabelRightBottom=DestMultiplicity
+- IRHS=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction; // Information Flow realized (destination)
+- ILHS=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction; // Information Flow realized (source)
+
+Explanation:
+
+- Hide: 0=show, 1=Hide
+- Bold: 0=normal, 1=Bold
+- Color: 527 or #FFe or 0xFFe
+- Alignment: 0=left,1=center, 2=right
+- Direction: -1 to source, 1 to destination
+
+
 
 
 ## References
