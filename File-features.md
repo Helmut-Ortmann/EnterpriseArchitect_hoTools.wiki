@@ -9,7 +9,7 @@ hoTools supports additional useful features via the hoTools Menu entry "Do". Not
 | [Settings Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)        | Global Keys (Search, Service, Script)   |
 | [Settings Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices) |  Toolbar (Search, Service, Script) |
 | [Settings SQL and Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsSqlAndScript)  | SQL Path and more |
-| [Settings 'Bulk change Diagram Style'](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles) | Opens Settings.json with the Editor associated with '*.json'. You can edit your Diagram Styles for bulk change of Diagram Styles and Themes |
+| [Settings 'Bulk change Diagram Style'](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramGeneralStyles) | Opens Settings.json with the Editor associated with '*.json'. You can edit your Diagram Styles for change Diagram Styles/Themes for Diagram, Diagram Nodes/Objects and Diagram Links/Connectors |
 | [Update Searches, Scripts, Diagram Styles](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/UpdateSearchesScripts)            | Reload EA Searches, Scripts, Diagram Styles after you have changed them |
 | Reset file factory settings       | Resets the settings to hoTools delivery state. You have to restart EA |
 

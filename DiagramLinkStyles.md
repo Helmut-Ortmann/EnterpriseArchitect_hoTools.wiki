@@ -1,6 +1,6 @@
 ## Diagram Style Link/Connector
 
-Change Style/Appearance of one or more [Links/Connector Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramLinkStyles) with one Click from your library of Styles.
+Change Style/Appearance of one or more [Links/Connectors](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramLinkStyles) with one Click from your library of Styles.
 
 You can change:
 
@@ -10,7 +10,7 @@ You can change:
 
 by
 
-- Do Menu, Bulk Change..
+- Do Menu, Change DiagramLink Style
 - Button on Toolbar (configurable)
 - Key (configurable)
 
@@ -21,23 +21,25 @@ for
 - Selected only (direct or indirect)
 - [Type](#Type) to specify what to change (Type, Stereotypes)
 
+You specify your library of Link/Connector Styles via Settings.Json. 
+
 ### Select
 
-- Diagram and change all Links/Notes of Diagram that apply to your choosen [Link Type](#Type)
-- Diagram Link/Connector and change selected Link/Connector if it applies to your choosen [Link Type](#Type)  
-- Diagram Object/Node and change all incoming and outcoming Links/Connectors if they apply to your choosen [Link Type](#Type)
+- Diagram and change all Links/Notes of Diagram that apply to your chosen [Link Type](#Type)
+- Diagram Link/Connector and change selected Link/Connector if it applies to your chosen [Link Type](#Type)  
+- Diagram Object/Node and change all incoming and outcoming Links/Connectors if they apply to your chosen [Link Type](#Type)
 
 
-### Diagram Style/Theme via Menu
+###Change by Menu
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/DiagramStyles.png)
 
-### Diagram Style/Theme via Button
+### Change by Button
 
 You may assign available services to chahnge the Style with a Button
 
-- Bulk change Diagram to 'Style 1'
-- Bulk change Diagram to 'Style 2'
+- Change Diagram Links to 'L1' or so
+- Change Diagram Links to 'L2' or so
 
 by 
 
@@ -47,12 +49,16 @@ to a button to quickly apply the changes.
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/DiagramStyleButton.png)
 
-### Diagram Style/Theme via Key
+### Change by Key
 
-You may assign the two services
+You may assign the services
 
-- Bulk change Diagram to 'Style 1'
-- Bulk change Diagram to 'Style 2'
+- Bulk change Diagram to 'Style 1' or so
+- Bulk change Diagram to 'Style 2' or so
+- Change Diagram Object/Node to 'Node1' or so
+- Change Diagram Object/Node to 'Node2' or so
+- Change Diagram Link/Connector to 'L1' or so
+- Change Diagram Link/Connector to 'L2' or so
 
 by
 
@@ -68,58 +74,76 @@ to a Key to quickly apply the changes.
 
 ## Configure
 
-- [2 Diagram Styles on Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
-- [2 Diagram Styles on Key](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
+
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsMenuFileDiagram.png)
+
+- [Diagram Styles on Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
+- [Diagram Styles on Key](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
+- [EA Reference DiagramLinks Class](http://www.sparxsystems.com/enterprise_architect_user_guide/12.1/automation_and_scripting/diagramlinks.html)
+
+### SQL
+
+
+- Current Link Styles
+  - select Style from t_DiagramLinks
+- Possible Connector Types to use
+  - select * from t_connectortypes 
+
+
 
 ### Example
-    {
-      "Name": "Default 1 (simple, with Notes)",
-      "Description": "Simple:\r\n-Notes\r\n-No Attributes\r\n-No Operations\r\n-Don't show Namespace\r\n- Alias",
-      "Type": "",
-      "PDATA": "ShowNotes=1,PPgs.cx=1, PPgs.cy=1, ScalePI=1,PSize=1, HideAttr=1, HideOps=1, UseAlias=1",
-      "StyleEX": "",
-      "Property": "ShowForeign=False;Orientation=P;ShowBorder=True;ShowDetails=1;"
-    },
-    {
-      "Name": "Default 2 (elaborate, without Notes)",
-      "Description": "No Attributes, Notes\r\n- Show Namespace\r\n- No Alias",
-      "Type": "",
-      "PDATA": "ShowNotes=0, HideAttr=1, HideOps=0, UseAlias=0",
-      "StyleEX": "",
-      "Property": "Orientation=P;ShowForeign=True;ShowBorder=False,cx=160,cy=220;ShowDetails=0;"
-    },
-    {
-      "Name": "My Requirements",
-      "Description": "No Attributes, Notes",
-      "Type": "Cust=Requirements",
-      "PDATA": "HideAtts=0, HideOps=0, OpParams=2, ShowOpRetType=1, PPgs.cx=1, PPgs.cy=1, ScalePI=1",
-      "StyleEX": "ShowNotes=1",
-      "Property": ""
-    },
-    {
-      "Name": "My Test Domain",
-      "Description": "Theme=Parchment: Font, Color, Background Image, Element Shadows\r\nNo Notes",
-      "Type": "Cust=Test",
-      "Pdata": "HideAtts=1, HideOps=1, PPgs.cx=1, PPgs.cy=1, ScalePI=1, Theme=Parchment:113",
-      "StyleEX": "ShowNotes=0",
-      "Property": ""
-    },
-    {
-      "Name": "My special Diagrams (User, Documents)",
-      "Description": "My special Diagrams:\r\n-User\r\n-Documents",
-      "Type": "Cust=User, Cust=Document",
-      "Pdata": "HideAtts=1, HideOps=1, PPgs.cx=1, PPgs.cy=1, ScalePI=1",
-      "StyleEX": "ShowNotes=1",
-      "Property": ""
-    },
-    {
-      "Name": "My special Diagrams (User, Documents)",
-      "Description": "My special Diagrams:\r\n-User\r\n-Documents",
-      "Type": "Cust=User, Cust=Document",
-      "Pdata": "HideAtts=1, HideOps=1, PPgs.cx=1, PPgs.cy=1, ScalePI=1",
-      "StyleEX": "",
-      "Property": ""
-    }
+    'DiagramLinkStyle':
+    [
+	    {
+	      "Name":        "Default1",
+	      "Description": "All Properties",
+	      "Type":        "",
+	      "Style":       "",
+	      "Property":    "LineStyle=9, IsHidden=False, LineColor=#900, HiddenLabels=false, LineWidth=2" 
+	    },
+	    {
+	      "Name":        "Default2",
+	      "Description": "Test Type (LineStyle)",
+	      "Type":        "Types=Association,Dependency;",
+	      "Style":       "",
+	      "Property":    "LineStyle=5, IsHidden=False, LineColor=0xFFFF, HiddenLabels=true, LineWidth=3" 
+	    },
+	    {
+	      "Name":        "LineStyle+Stereotypes",
+	      "Description": "Test Type (LineStyle+Stereotypes)",
+	      "Type":        "Types=Association,Dependency;Stereotypes=a,b;",
+	      "Style":       "",
+	      "Property":    "LineStyle=5, IsHidden=false, LineColor=25000, HiddenLabels=true, LineWidth=3" 
+	    },
+	    {
+	      "Name":        "Stereotype a,b",
+	      "Description": "Test Type (Stereotypes)",
+	      "Type":        "Stereotypes=a,b;",
+	      "Style":       "",
+	      "Property":    "LineStyle=3, IsHidden=false, LineColor=30000, HiddenLabels=false, LineWidth=2" 
+	    },
+	    {
+	      "Name":        "Hide dependency",
+	      "Description": "Hide dependency",
+	      "Type":        "Types=Association,Dependency;",
+	      "Style":       "",
+	      "Property":    "IsHidden=True" 
+	    },
+	    {
+	      "Name":        "Style",
+	      "Description": "Hide dependency",
+	      "Type":        "",
+	      "Style":       "LWidth=3, Color=5800 ",
+	      "Property":    "IsHidden=False" 
+	    },
+	    {
+	      "Name":        "Reset",
+	      "Description": "Reset to defaults",
+	      "Type":        "",
+	      "Style":       "LWidth=-1, Color=-1 ",
+	      "Property":    "IsHidden=False" 
+	    }
+    ]
 
 ### Location
 
@@ -133,24 +157,13 @@ You find the configuration:
 You can use comma/semicolon separated lists in Settings.Json to define Styles:
 
 - Name Name of the Style
-- Description Description/ Tooltip of the
+- Description Description/ Tooltip 
 - [Type](#type)     Type of Diagram, Node, Link
 - Style Styles to be applied
 - [Properties](#properties) EA Property (somehow redundant to PDATA/StyleEx)
 
-Only Diagrams:
-- StyleEx Style according to EA StyleEx Style
-- PDATA Sstyle according to EA Extended Diagram Style
 
-
-Sometimes you can achieve the same effect with [PDATA](#pdata)/[StyleEx](#styleex) or [Properties](#properties).
-
-hoTools apply diagram styles in the following sequence:
-
-1. [PDATA](#pdata)/[StyleEx](#styleex)
-2. [Properties](#properties) Proprties may change StyleEx or PDATA
-
-My preffered way to find the right solution (if no obvious):
+My preffered way to find the right solution (if not obvious):
 
 -  Make a new project
 -  Change style with EA Diagram properties
@@ -169,6 +182,40 @@ hoTools shows the Description as Tooltip. It's also a good idea to have a bit of
 
 Use '\r\n' if you want LineFeeds.
 
+### Type
+
+Define Connector Type and Stereotype to apply your Style.
+
+- "Types=Association,Dependency;Stereotypes=a,b;",
+- "",
+- "Types=Association,Dependency;
+
+The possible Types you get from the SQL:
+- select * from t_connectortypes
+
+### Styles
+
+Have a look in column 'Style' of table t_DiagramLinks for possible values.
+- select * from t_connectortypes
+
+hoTools applies changes in the sequence:
+- Styles
+- Properties
+
+Examples:
+
+- Mode=3;
+- LWidth=2;
+- Color=#900;
+
+### Properties
+
+- HiddenLabel=true;
+- IsHidden=true;
+- LineStyle=n;  
+- LineColor=n;  (n=number, Hexa like 0xFF, #ff, -1= default)
+- LineWidth=n;  (-1=default)
+- SuppressSegment=n;
 
 
 ## References
@@ -177,9 +224,12 @@ Use '\r\n' if you want LineFeeds.
 - [Diagram Style/Theme](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles)
 - [Diagram Note/Object Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramObjectStyles)
 - [Diagram Link/Connector Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramLinkStyles)
-- [2 Diagram Styles as Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
-- [2 Diagram Styles on Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
-- [2 Diagram Styles on Key](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
+- [Diagram Styles as Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
+- [Diagram Styles on Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
+- [Diagram Styles on Key](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
+- [EA Diagram Class](http://www.sparxsystems.com/enterprise_architect_user_guide/12.1/automation_and_scripting/diagram2.html)
+- [EA Diagram Link Class](http://www.sparxsystems.com/enterprise_architect_user_guide/12.1/automation_and_scripting/diagramlinks.html)
+- [EA Diagram Object Class](http://www.sparxsystems.com/enterprise_architect_user_guide/12.1/automation_and_scripting/diagramobjects.html)
 
 
 
