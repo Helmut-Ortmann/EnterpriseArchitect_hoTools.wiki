@@ -225,15 +225,22 @@ See also Thomas Kilians book: InsideEA
 
 Set the Labels property you want to change like: 'LLB=HDN=Hide;'
 
-
-- LLB=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction; // LabelLeftBottom=Source Role
-- LLT=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction; // LabelLeftTop=Source Multiplicity
-- LMT=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction; // LabelMiddleTop=Name
-- LMB=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction; // LabelMiddleBottom=Stereotype
-- LRT=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction; // LabelRightTop=DestRole
-- LRB=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction; // LabelRightBottom=DestMultiplicity
-- IRHS=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction; // Information Flow realized (destination)
-- ILHS=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction; // Information Flow realized (source)
+- LabelLeftBottom=Source Role
+  - LLB=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction;
+- LabelLeftTop=Source Multiplicity 
+  - LLT=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction;
+- LabelMiddleTop=Name
+  - LMT=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction; 
+- LabelMiddleBottom=Stereotype
+  - LMB=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction;
+- LabelRightTop=DestRole
+  - LRT=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction;
+- LabelRightBottom=DestMultiplicity
+  - LRB=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction;
+- Information Flow realized (destination)
+  - IRHS=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction;
+- Information Flow realized (source)
+  - ILHS=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction;
 
 Explanation:
 
