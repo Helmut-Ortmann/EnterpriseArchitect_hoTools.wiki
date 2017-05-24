@@ -19,18 +19,18 @@ for
 - Diagram, Package, Element, Node, Link
 - Recursive
 - Selected only (direct or indirect)
-- [Type](#Type) to specify what to change (Type, Stereotypes)
+- [Type](#type) to specify what to change (Type, Stereotypes)
 
 You specify your library of Link/Connector Styles via Settings.Json. 
 
 ### Select
 
-- Diagram and change all Links/Notes of Diagram that apply to your chosen [Link Type](#Type)
-- Diagram Link/Connector and change selected Link/Connector if it applies to your chosen [Link Type](#Type)  
-- Diagram Object/Node and change all incoming and outcoming Links/Connectors if they apply to your chosen [Link Type](#Type)
+- Diagram and change all Links/Notes of Diagram that apply to your chosen [Link Type](#type)
+- Diagram Link/Connector and change selected Link/Connector if it applies to your chosen [Link type](#type)  
+- Diagram Object/Node and change all incoming and outcoming Links/Connectors if they apply to your chosen [Link Type](#type)
 
 
-###Change by Menu
+### Change by Menu
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/DiagramStyles.png)
 
