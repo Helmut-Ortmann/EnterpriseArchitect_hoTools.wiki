@@ -36,7 +36,7 @@ A good idea is to:
 
 - Change the wanted type be EA Dialog
 - Run SQL to see the values for 'objectStyle'
-- [see Style](#Style)
+- [see Style](#style)
 
 ### Diagram Style/Theme via Menu
 
