@@ -224,14 +224,18 @@ Examples:
 See also Thomas Kilians book: InsideEA
 
 Set the Labels property you want to change like:
+
 -  'LLB=HDN=1:ITA:1;'
 -  'LLB=ITA:0;'
 -  'LLB=CLR:-1;'
 -  'LLB=HDN=0:CLR:#5700;'
 
 Reset the Label property to a value you want like: 
+
 - 'LLB=SET=;' or 
 - 'LLB=SET=HDN=1;'
+
+There is no need to set all values. 
 
 - LabelLeftBottom=Source Role
   - LLB=HDN=1:BLD=1:ITA=1:CLR=-1:ALN=0:ROT=0:DIR=-1; 
@@ -246,6 +250,7 @@ Reset the Label property to a value you want like:
   - LMB=HDN=0:BLD=0:ITA=0:CLR=900:ALN=2:ROT=-1:DIR=-1; 
   - LMB=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction;
 - LabelRightTop=DestRole
+  - LMB=HDN=0:BLD=0:ITA=0:CLR=-1:ALN=2:ROT=-1:DIR=-1
   - LRT=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction;
 - LabelRightBottom=DestMultiplicity
   - LRB=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction;
