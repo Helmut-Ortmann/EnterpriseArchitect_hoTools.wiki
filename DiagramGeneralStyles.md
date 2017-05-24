@@ -1,12 +1,13 @@
 ## Diagram Style General
 
-Change Diagram Style with one Click from your library of Styles. Your library of Styles is stored in Settings.Json and hoTools ships with a reasonable default library you can easily access via the File Menu.
+Change Diagram Style with one Click from your library of Styles. Your library of Styles is stored in Settings.Json and hoTools ships with a reasonable default library you can easily access and adapt via the File Menu.
 
 You can change:
 
 - [Diagram Style/Theme](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles)
 - [Diagram Nodes/Objects Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramObjectStyles)
 - [Diagram Link/Connector Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramLinkStyles)
+- Show hidden connectors in e.g. cromson and later easily hide them by:[Diagram Link/Connector Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramLinkStyles)
 
 by
 
@@ -28,7 +29,7 @@ It's like:
 - Diagram Object Features (Shft+CTRL+Y on Node/Diagramobject)
 - Appearance and more for a Link/Connector
 
-You can define you Styles in Settings.json to use standard visualization.
+You can define you library of Styles in Settings.json to use standard visualization.
 
 
 ### Diagram Style/Theme via Menu
@@ -64,9 +65,6 @@ by
 to a Key to quickly apply the changes.
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/DiagramStyleKey.png)
-
-
-
 
 
 ## Configure
@@ -191,7 +189,7 @@ Here you can define values for single styles to add or change to existing styles
 
 Examples:
 
-- "LWidth=3, Color=#5800 "
+- "LWidth=3, Color=green " [Color](#color)
 - ""
 - Notes=1000,Formatted=1"
 
@@ -225,8 +223,16 @@ Examples:
 - "LineStyle=9, IsHidden=False, LineColor=#900, HiddenLabels=false, LineWidth=2"
 - "ShowPackageAttributes=True; ShowPrivateAttributes=false, ShowProtectedAttributes=false, ShowPublicAttributes=false"
 
+### Color
+
+You can express colors by:
+- Integer (Blue*256*256) + (Green*256) + Red, RGM scheme
+- Heaxadical #BBGGRR  (B=blue, G=green, R= red), RGB scheme 
+- Color names (red, crimson,..) [see](https://www.w3schools.com/colors/colors_names.asp)
+
 ## References
 
+- [Colors](https://msdn.microsoft.com/en-us/library/office/aa212292(v=office.11).aspx)
 - [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools)
 - [Diagram Style/Theme](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles)
 - [Diagram Note/Object Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramObjectStyles)

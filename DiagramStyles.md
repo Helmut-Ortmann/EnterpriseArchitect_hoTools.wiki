@@ -1,6 +1,6 @@
 ## Diagram Style (bulk change)
 
-Change with one Click Diagram Styles - recursive package also supported.
+Change with one Click Diagram Styles - recursive package also supported. Your library of Styles is stored in Settings.Json and hoTools ships with a reasonable default library you can easily access and adapt via the File Menu.
 
 You can change:
 
@@ -277,6 +277,7 @@ Currently you can put the styles in PDATA or StyleEx. This maybe change later.
 
 ## References
 
+- [Colors](https://msdn.microsoft.com/en-us/library/office/aa212292(v=office.11).aspx)
 - [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools)
 - [Diagram Style/Theme](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles)
 - [Diagram Object Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramObjectStyles)

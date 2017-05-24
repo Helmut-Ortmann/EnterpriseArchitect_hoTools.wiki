@@ -1,5 +1,7 @@
 ## Diagram Object Style (bulk change)
 
+Your library of Styles is stored in Settings.Json and hoTools ships with a reasonable default Style library you can easily access and adapt via the File Menu.
+
 You can change:
 
 - [Diagram Style/Theme](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles)
@@ -209,8 +211,8 @@ See the EA Diagram Object Referenz.
 
 Propertis change the DiagramObject Properties:
 
-- BackgroundColor=long
-- BorderColor=long
+- BackgroundColor=long  (standard colors like 'green', 'red', 'blue', 'gold', 'purple', 'yellow', etc., [Color](#color))
+- BorderColor=long  (standard colors like 'green', 'red', 'blue', 'gold', 'purple', 'yellow', etc., [Color](#color))
 - BorderLineWidth=long
 - Bottom=long
 - ElementDisplayMode=long  (1=Resize to longest feature, 2=Wrap feature, 3=Truncate feature)
@@ -247,10 +249,17 @@ Propertis change the DiagramObject Properties:
 - TextAlign=long (1=left aligned, 2=center aligned, 3=Right aligned)
 - Top=long
 
+### Color
+
+You can express colors by:
+- Integer (Blue*256*256) + (Green*256) + Red, RGM scheme
+- Heaxadical #BBGGRR  (B=blue, G=green, R= red), RGB scheme 
+- Color names (red, crimson,..) [see](https://www.w3schools.com/colors/colors_names.asp)
 
 
 ## References
 
+- [Colors](https://msdn.microsoft.com/en-us/library/office/aa212292(v=office.11).aspx)
 - [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools)
 - [Diagram Style/Theme](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles)
 - [Diagram Object Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramObjectStyles)

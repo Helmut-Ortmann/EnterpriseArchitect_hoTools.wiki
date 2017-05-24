@@ -1,12 +1,13 @@
 ## Diagram Style Link/Connector
 
-Change Style/Appearance of one or more [Links/Connectors](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramLinkStyles) with one Click from your library of Styles.
+Change Style/Appearance of one or more [Links/Connectors](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramLinkStyles) with one Click from your library of Styles. Your library of Styles is stored in Settings.Json and hoTools ships with a reasonable default Style library you can easily access and adapt via the File Menu.
 
 You can change:
 
 - [Diagram Style/Theme](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles)
 - [Diagram Nodes/Objects Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramObjectStyles)
 - [Diagram Link/Connector Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramLinkStyles)
+- Show hidden connectors in e.g. cromson and later easily hide them by:[Diagram Link/Connector Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramLinkStyles)
 
 by
 
@@ -99,7 +100,7 @@ to a Key to quickly apply the changes.
 	      "Description": "All Properties",
 	      "Type":        "",
 	      "Style":       "",
-	      "Property":    "LineStyle=9, IsHidden=False, LineColor=#900, HiddenLabels=false, LineWidth=2" 
+	      "Property":    "LineStyle=9, IsHidden=False, LineColor=red, HiddenLabels=false, LineWidth=2" 
 	    },
 	    {
 	      "Name":        "Default2",
@@ -184,11 +185,16 @@ Use '\r\n' if you want LineFeeds.
 
 ### Type
 
-Define Connector Type and Stereotype to apply your Style.
+Define Connector Type, Stereotype, Hidden, Color to specify for what link hoTools shall apply the specified Style.
 
-- "Types=Association,Dependency;Stereotypes=a,b;",
-- "",
-- "Types=Association,Dependency;
+
+#### Example
+
+- "", apply to all links
+- "Types=Association,Dependency;Stereotypes=a,b;", apply to 'Association', or 'Dependency' which have the Stereotypes 'a', or 'b'
+- "Types=Association,Dependency;", apply to 'Association', or 'Dependency'
+- "Hidden=true;", you can visualize hidden links, e.g. in crimson
+- "Color=[Color](#color)" only Links with the selected colors are, you can quickly hide all crimson links
 
 The possible Types you get from the SQL:
 - select * from t_connectortypes
@@ -206,7 +212,7 @@ Examples:
 
 - Mode=3;
 - LWidth=2;
-- Color=#900;
+- Color=inigo;  [Color](#color)
 - TREE=H;
 - HideLabels=1;
 
@@ -215,7 +221,7 @@ Examples:
 - HiddenLabel=true;
 - IsHidden=true;
 - LineStyle=n;  
-- LineColor=n;  (n=number, Hexa like 0xFF, #ff, -1= default)
+- LineColor=n;  (n=number, Hexa like 0xFF, #ff, -1= default, color name like 'green', 'red', 'indigo', [Color](#color))
 - LineWidth=n;  (-1=default)
 - SuppressSegment=n;
 
@@ -227,7 +233,7 @@ Set the Labels property you want to change like:
 
 -  'LLB=HDN=1:ITA:1;'
 -  'LLB=ITA:0;'
--  'LLB=CLR:-1;'
+-  'LLB=CLR:-1;' (green, red, all standard color names, [Color](#color))
 -  'LLB=HDN=0:CLR:#5700;'
 
 Reset the Label property to a value you want like: 
@@ -239,40 +245,46 @@ There is no need to set all values.
 
 - LabelLeftBottom=Source Role
   - LLB=HDN=1:BLD=1:ITA=1:CLR=-1:ALN=0:ROT=0:DIR=-1; 
-  - LLB=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction;
+  - LLB=HDN=Hide:BLD=Bold:ITA=Italic:CLR=[Color](#color):ALN=Alignment:ROT=Rotation:DIR=Direction;
 - LabelLeftTop=Source Multiplicity 
   - LLT=HDN=0:BLD=0:ITA=0:CLR=#900:ALN=1:ROT=1:DIR=1; 
-  - LLT=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction;
+  - LLT=HDN=Hide:BLD=Bold:ITA=Italic:CLR=[Color](#color):ALN=Alignment:ROT=Rotation:DIR=Direction;
 - LabelMiddleTop=Name
   - LMT=HDN=0:BLD=0:ITA=0:CLR=0x900:ALN=1:ROT=1:DIR=1; 
-  - LMT=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction; 
+  - LMT=HDN=Hide:BLD=Bold:ITA=Italic:CLR=[Color](#color):ALN=Alignment:ROT=Rotation:DIR=Direction; 
 - LabelMiddleBottom=Stereotype
-  - LMB=HDN=0:BLD=0:ITA=0:CLR=900:ALN=2:ROT=-1:DIR=-1; 
-  - LMB=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction;
+  - LMB=HDN=0:BLD=0:ITA=0:CLR=green:ALN=2:ROT=-1:DIR=-1; 
+  - LMB=HDN=Hide:BLD=Bold:ITA=Italic:CLR=[Color](#color):ALN=Alignment:ROT=Rotation:DIR=Direction;
 - LabelRightTop=DestRole
   - LMB=HDN=0:BLD=0:ITA=0:CLR=-1:ALN=2:ROT=-1:DIR=-1
-  - LRT=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction;
+  - LRT=HDN=Hide:BLD=Bold:ITA=Italic:CLR=[Color](#color):ALN=Alignment:ROT=Rotation:DIR=Direction;
 - LabelRightBottom=DestMultiplicity
-  - LRB=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction;
+  - LRB=HDN=Hide:BLD=Bold:ITA=Italic:CLR=[Color](#color):ALN=Alignment:ROT=Rotation:DIR=Direction;
 - Information Flow realized (destination)
-  - IRHS=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction;
+  - IRHS=HDN=Hide:BLD=Bold:ITA=Italic:CLR=[Color](#color):ALN=Alignment:ROT=Rotation:DIR=Direction;
 - Information Flow realized (source)
-  - ILHS=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction;
+  - ILHS=HDN=Hide:BLD=Bold:ITA=Italic:CLR=[Color](#color):ALN=Alignment:ROT=Rotation:DIR=Direction;
 
 Explanation:
 
 - HDN: Hide: 0=show, 1=Hide
 - BLD: Bold: 0=normal, 1=Bold
-- CLR: Color: 527 or #FFe or 0xFFe, default=-1
+- CLR: Color: 527 or #FFe or 0xFFe, default=-1, Color=green (all standard color names are supported)
 - ALN: Alignment: 0=left,1=center, 2=right
 - DIR: Direction: -1 to source, 1 to destination
 - ROT: Rotation: (0=none, 0=clockwise, -1=counter clockwise)
 
+### Color
 
+You can express colors by:
+- Integer (Blue*256*256) + (Green*256) + Red, RGM scheme
+- Heaxadical #BBGGRR  (B=blue, G=green, R= red), RGB scheme 
+- Color names (red, crimson,..) [see](https://www.w3schools.com/colors/colors_names.asp)
 
 
 ## References
 
+- [Colors](https://msdn.microsoft.com/en-us/library/office/aa212292(v=office.11).aspx)
 - [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools)
 - [Diagram Style/Theme](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles)
 - [Diagram Note/Object Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramObjectStyles)
