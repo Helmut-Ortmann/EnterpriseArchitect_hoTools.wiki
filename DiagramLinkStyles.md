@@ -223,15 +223,27 @@ Examples:
 
 See also Thomas Kilians book: InsideEA
 
-Set the Labels property you want to change like: 'LLB=HDN=Hide;'
+Set the Labels property you want to change like:
+-  'LLB=HDN=1:ITA:1;'
+-  'LLB=ITA:0;'
+-  'LLB=CLR:-1;'
+-  'LLB=HDN=0:CLR:#5700;'
+
+Reset the Label property to a value you want like: 
+- 'LLB=SET=;' or 
+- 'LLB=SET=HDN=1;'
 
 - LabelLeftBottom=Source Role
+  - LLB=HDN=1:BLD=1:ITA=1:CLR=-1:ALN=0:ROT=0:DIR=-1; 
   - LLB=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction;
 - LabelLeftTop=Source Multiplicity 
+  - LLT=HDN=0:BLD=0:ITA=0:CLR=#900:ALN=1:ROT=1:DIR=1; 
   - LLT=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction;
 - LabelMiddleTop=Name
+  - LMT=HDN=0:BLD=0:ITA=0:CLR=0x900:ALN=1:ROT=1:DIR=1; 
   - LMT=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction; 
 - LabelMiddleBottom=Stereotype
+  - LMB=HDN=0:BLD=0:ITA=0:CLR=900:ALN=2:ROT=-1:DIR=-1; 
   - LMB=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction;
 - LabelRightTop=DestRole
   - LRT=HDN=Hide:BLD=Bold:ITA=Italic:CLR=color:ALN=Alignment:ROT=Rotation:DIR=Direction;
@@ -244,11 +256,12 @@ Set the Labels property you want to change like: 'LLB=HDN=Hide;'
 
 Explanation:
 
-- Hide: 0=show, 1=Hide
-- Bold: 0=normal, 1=Bold
-- Color: 527 or #FFe or 0xFFe
-- Alignment: 0=left,1=center, 2=right
-- Direction: -1 to source, 1 to destination
+- HDN: Hide: 0=show, 1=Hide
+- BLD: Bold: 0=normal, 1=Bold
+- CLR: Color: 527 or #FFe or 0xFFe, default=-1
+- ALN: Alignment: 0=left,1=center, 2=right
+- DIR: Direction: -1 to source, 1 to destination
+- ROT: Rotation: (0=none, 0=clockwise, -1=counter clockwise)
 
 
 
