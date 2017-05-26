@@ -1,6 +1,8 @@
 ## Diagram Style General
 
-Change Diagram Style with one Click from your library of Styles. Your library of Styles is stored in Settings.Json and hoTools ships with a reasonable default library you can easily access and adapt via the File Menu. You can reference EA Layout Styles for Diagram Nodes/Objects and Diagram Links/Connectors.
+Change Layout Style with one Click from your library of Styles - for selected .. or a whole package. 
+
+Your library of Styles is stored in Settings.Json and hoTools ships with a reasonable default library you can easily access and adapt via the File Menu. You can reference EA Layout Styles for Diagram Nodes/Objects and Diagram Links/Connectors.
 
 You can change:
 
@@ -126,14 +128,16 @@ to a Key to quickly apply the changes.
 
 #### EA Layout Styles
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/EaTextStyles.png)
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/EaTextStylesEdit.png)
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/EaLayoutStyles.png)
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/EaLayoutStylesEdit.png)
 
-EA supports Layout Styles (Layout, Style) with:
+[EA supports Layout Styles (Layout, Style) with](http://sparxsystems.com/enterprise_architect_user_guide/13.0/user_interface/using_the_style_panel.html):
 - Font
 - [Colors](#color) (Line, Font, Background)
 - Bold, Underline, Italic
 - You can store them assign them to Diagram Objects/Nodes or Links/Connector.
+
+
 
 #### hoTools
 
