@@ -24,6 +24,15 @@ for
 
 You specify your library of Link/Connector Styles via Settings.Json. 
 
+### Diagram Link and Connector
+
+Usually hoTools changes the DiagramLink of the envolved Diagram(s). If you use:
+
+- ConnectorWidth=n;
+- ConnectorColor=[Color](#color); Color=red, blue,.. 
+
+hoTools changes the connector default style accordingly. EA uses the default connectorstyle for new links or for existing links if they still have the default Width, or [Color](#color). The default link value for Width and [Color](#color) is '-1'.
+
 ### Select
 
 - Diagram and change all Links/Notes of Diagram that apply to your chosen [Link Type](#type)
@@ -95,55 +104,97 @@ to a Key to quickly apply the changes.
 ### Example
     'DiagramLinkStyle':
     [
-	    {
-	      "Name":        "Default1",
-	      "Description": "All Properties",
-	      "Type":        "",
-	      "Style":       "",
-	      "Property":    "LineStyle=9, IsHidden=False, LineColor=red, HiddenLabels=false, LineWidth=2" 
-	    },
-	    {
-	      "Name":        "Default2",
-	      "Description": "Test Type (LineStyle)",
-	      "Type":        "Types=Association,Dependency;",
-	      "Style":       "",
-	      "Property":    "LineStyle=5, IsHidden=False, LineColor=0xFFFF, HiddenLabels=true, LineWidth=3" 
-	    },
-	    {
-	      "Name":        "LineStyle+Stereotypes",
-	      "Description": "Test Type (LineStyle+Stereotypes)",
-	      "Type":        "Types=Association,Dependency;Stereotypes=a,b;",
-	      "Style":       "",
-	      "Property":    "LineStyle=5, IsHidden=false, LineColor=25000, HiddenLabels=true, LineWidth=3" 
-	    },
-	    {
-	      "Name":        "Stereotype a,b",
-	      "Description": "Test Type (Stereotypes)",
-	      "Type":        "Stereotypes=a,b;",
-	      "Style":       "",
-	      "Property":    "LineStyle=3, IsHidden=false, LineColor=30000, HiddenLabels=false, LineWidth=2" 
-	    },
-	    {
-	      "Name":        "Hide dependency",
-	      "Description": "Hide dependency",
-	      "Type":        "Types=Association,Dependency;",
-	      "Style":       "",
-	      "Property":    "IsHidden=True" 
-	    },
-	    {
-	      "Name":        "Style",
-	      "Description": "Hide dependency",
-	      "Type":        "",
-	      "Style":       "LWidth=3, Color=5800 ",
-	      "Property":    "IsHidden=False" 
-	    },
-	    {
-	      "Name":        "Reset",
-	      "Description": "Reset to defaults",
-	      "Type":        "",
-	      "Style":       "LWidth=-1, Color=-1 ",
-	      "Property":    "IsHidden=False" 
-	    }
+    {
+      "Name":        "Default1",
+      "Description": "All Properties",
+      "Type":        "",
+      "Style":       "",
+      "Property":    "LineStyle=9, IsHidden=False, LineColor=Chocolate, HiddenLabels=false, LineWidth=2" 
+    },
+    {
+      "Name":        "Default2",
+      "Description": "Test Type (LineStyle)",
+      "Type":        "Types=Association,Dependency;",
+      "Style":       "",
+      "Property":    "LineStyle=5, IsHidden=False, LineColor=DarkMagenta, HiddenLabels=true, LineWidth=3" 
+    },
+    {
+      "Name":        "LineStyle+Stereotypes",
+      "Description": "Test Type (LineStyle+Stereotypes)",
+      "Type":        "Types=Association,Dependency;Stereotypes=a,b;",
+      "Style":       "",
+      "Property":    "LineStyle=5, IsHidden=false, LineColor=0x8500, HiddenLabels=true, LineWidth=3" 
+    },
+    {
+      "Name":        "Stereotype a,b",
+      "Description": "Test Type (Stereotypes)",
+      "Type":        "Stereotypes=a,b;",
+      "Style":       "",
+      "Property":    "LineStyle=3, IsHidden=false, LineColor=30000, HiddenLabels=false, LineWidth=2" 
+    },
+    {
+      "Name":        "Hide dependency",
+      "Description": "Hide dependency",
+      "Type":        "Types=Association,Dependency;",
+      "Style":       "",
+      "Property":    "IsHidden=True" 
+    },
+    {
+      "Name":        "Style",
+      "Description": "Hide dependency",
+      "Type":        "",
+      "Style":       "LWidth=3, Color=#5800 ",
+      "Property":    "IsHidden=False" 
+    },
+    {
+      "Name":        "Label Top Visible",
+      "Description": "Make Label top visible, , different colors, bold",
+      "Type":        "",
+      "Style":       "LWidth=3, Color=#5800 ",
+      "Property":    "LLT=HDN=0:BLD=1:ITA=1:CLR=0x16000;LMT=HDN=0:BLD=1:ITA=0:CLR=#8000;LRT=HDN=0:BLD=0:ITA=0:CLR=green;" 
+    },
+    {
+      "Name":        "Label Top not Visible",
+      "Description": "Make Label top invisible",
+      "Type":        "",
+      "Style":       "LWidth=3, Color=#5800 ",
+      "Property":    "LLT=HDN=1;LMT=HDN=1;LRT=HDN=1;" 
+    },
+    {
+      "Name":        "Label Reset",
+      "Description": "Reset Labels to their default",
+      "Type":        "",
+      "Style":       "LWidth=3, Color=#5800 ",
+      "Property":    "LLB=SET=;LMB=SET=;LLT=SET=;LMT=SET=;LRB=SET=;LRT=SET=;IRHS=SET=;ILHS=SET=HDN=1;" 
+    },
+    {
+      "Name":        "Show Hidden Links in crimson",
+      "Description": "Show hidden links in crimson to later easily hide them, see next Style",
+      "Type":        "Hidden=True;",
+      "Style":       "LWidth=3, Color=crimson",
+      "Property":    "IsHidden=false;LLB=SET=;LMB=SET=;LLT=SET=;LMT=SET=;LRB=SET=;LRT=SET=;IRHS=SET=;ILHS=SET=HDN=1;" 
+    },
+    {
+      "Name":        "Hide crimson Links",
+      "Description": "Just switch hidden links on and off, hide links which you have shown again.",
+      "Type":        "Color=crimson;",
+      "Style":       "LWidth=3, Color=crimson",
+      "Property":    "IsHidden=true;LLB=SET=;LMB=SET=;LLT=SET=;LMT=SET=;LRB=SET=;LRT=SET=;IRHS=SET=;ILHS=SET=HDN=1;" 
+    },
+    {
+      "Name":        "Reset",
+      "Description": "Reset to defaults",
+      "Type":        "",
+      "Style":       "LWidth=-1, Color=-1 ",
+      "Property":    "IsHidden=False" 
+    },
+    ,
+    {
+      "Name":        "Set Default Style",
+      "Description": "Sets the default style for the connector",
+      "Type":        "",
+      "Style":       "",
+      "Property":    "ConnectorColor=red, ConnectorWidth=2"  // default for links 
     ]
 
 ### Location

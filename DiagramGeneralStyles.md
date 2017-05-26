@@ -1,6 +1,6 @@
 ## Diagram Style General
 
-Change Diagram Style with one Click from your library of Styles. Your library of Styles is stored in Settings.Json and hoTools ships with a reasonable default library you can easily access and adapt via the File Menu.
+Change Diagram Style with one Click from your library of Styles. Your library of Styles is stored in Settings.Json and hoTools ships with a reasonable default library you can easily access and adapt via the File Menu. You can reference EA Layout Styles for Diagram Nodes/Objects and Diagram Links/Connectors.
 
 You can change:
 
@@ -124,6 +124,19 @@ to a Key to quickly apply the changes.
 
 ### Location
 
+#### EA Layout Styles
+
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/EaTextStyles.png)
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/EaTextStylesEdit.png)
+
+EA supports Layout Styles (Layout, Style) with:
+- Font
+- [Colors](#color) (Line, Font, Background)
+- Bold, Underline, Italic
+- You can store them assign them to Diagram Objects/Nodes or Links/Connector.
+
+#### hoTools
+
 You find the configuration:
 
   - c:\users\<user>\AppData\Local\Apps\hoTools\Settings.json   Delivery settings
@@ -219,9 +232,12 @@ See:
 
 Examples:
 
-- "ShowPackageAttributes=True; ShowPrivateAttributes=false, ShowProtectedAttributes=false, ShowPublicAttributes=false"
-- "LineStyle=9, IsHidden=False, LineColor=#900, HiddenLabels=false, LineWidth=2"
-- "ShowPackageAttributes=True; ShowPrivateAttributes=false, ShowProtectedAttributes=false, ShowPublicAttributes=false"
+- "Property": "EaTextStyle=ObjStyle2;"
+- "Property": "ShowPackageAttributes=True; ShowPrivateAttributes=false, ShowProtectedAttributes=false, ShowPublicAttributes=false"
+- "Property": "LineStyle=9, IsHidden=False, LineColor=#900, HiddenLabels=false, LineWidth=2"
+- "Property": "ShowPackageAttributes=True; ShowPrivateAttributes=false, ShowProtectedAttributes=false, ShowPublicAttributes=false"
+
+For [Colors](#color) & Fonts you may use the [EA Layout Styles](#ea-layout-styles).
 
 ### Color
 
@@ -229,6 +245,9 @@ You can express colors by:
 - Integer (Blue*256*256) + (Green*256) + Red, RGM scheme
 - Heaxadical #BBGGRR  (B=blue, G=green, R= red), RGB scheme 
 - Color names (red, crimson,..) [see](https://www.w3schools.com/colors/colors_names.asp)
+
+Often it's easier to use the [EA Layout Styles](#ea-layout-styles) with the Property:
+- "Property": "EaTextStyle=ObjStyle2;"
 
 ## References
 
