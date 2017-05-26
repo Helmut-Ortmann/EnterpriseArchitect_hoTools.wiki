@@ -1,6 +1,10 @@
 ## Diagram Style Link/Connector
 
+Change Diagram Link Styles with one Click from your library of Styles - for selected .. or for a whole package.
+
 Change Style/Appearance of one or more [Links/Connectors](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramLinkStyles) with one Click from your library of Styles. Your library of Styles is stored in Settings.Json and hoTools ships with a reasonable default Style library you can easily access and adapt via the File Menu.
+
+Edit [EA Layouts for Nodes and Links](#ea-layout-styles) with EA and apply them to a bunch of Diagram Links.
 
 You can change:
 
@@ -15,7 +19,7 @@ by
 - Button on Toolbar (configurable)
 - Key (configurable)
 
-for
+for selected
 
 - Diagram, Package, Element, Node, Link
 - Recursive
@@ -199,10 +203,16 @@ to a Key to quickly apply the changes.
 
 ### Location
 
-You find the configuration:
+#### EA Layout Styles
 
-  - c:\users\<user>\AppData\Local\Apps\hoTools\Settings.json   Delivery settings
-  - c:\users\<user>\AppData\Roaming\ho\hoTools\Settings.json   Current settings
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/EaLayoutStyles.png)
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/EaLayoutStylesEdit.png)
+
+[EA supports Layout Styles (Layout, Style) with](http://sparxsystems.com/enterprise_architect_user_guide/13.0/user_interface/using_the_style_panel.html):
+- Font
+- [Colors](#color) (Line, Font, Background)
+- Bold, Underline, Italic
+- You can store them assign them to Diagram Objects/Nodes or Links/Connector.
 
 ### General
 
@@ -328,13 +338,18 @@ Explanation:
 ### Color
 
 You can express colors by:
+
 - Integer (Blue*256*256) + (Green*256) + Red, RGM scheme
 - Heaxadical #BBGGRR  (B=blue, G=green, R= red), RGB scheme 
 - Color names (red, crimson,..) [see](https://www.w3schools.com/colors/colors_names.asp)
 
+Often it's easier to use the [EA Layout Styles](#ea-layout-styles) with the Property:
+
+- "Property": "EaLayoutStyle=ObjStyle2;"
 
 ## References
 
+- [EA Layout Styles (Layout, Style)](http://sparxsystems.com/enterprise_architect_user_guide/13.0/user_interface/using_the_style_panel.html)
 - [Colors](https://msdn.microsoft.com/en-us/library/office/aa212292(v=office.11).aspx)
 - [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools)
 - [Diagram Style/Theme](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles)

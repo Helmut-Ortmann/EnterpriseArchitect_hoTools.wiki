@@ -1,8 +1,10 @@
 ## Diagram Style General
 
-Change Layout Style with one Click from your library of Styles - for selected .. or a whole package. 
+Change Layout Styles with one Click from your library of Styles - for selected .. or for a whole package. 
 
 Your library of Styles is stored in Settings.Json and hoTools ships with a reasonable default library you can easily access and adapt via the File Menu. You can reference EA Layout Styles for Diagram Nodes/Objects and Diagram Links/Connectors.
+
+Edit [EA Layouts for Nodes and Links](#ea-layout-styles) with EA and apply them to a bunch of nodes or links.
 
 You can change:
 
@@ -17,7 +19,7 @@ by
 - Button on Toolbar (configurable)
 - Key (configurable)
 
-for
+for selected
 
 - Diagram, Package, Element, Node, Link
 - Recursive
@@ -31,7 +33,7 @@ It's like:
 - Diagram Object Features (Shft+CTRL+Y on Node/Diagramobject)
 - Appearance and more for a Link/Connector
 
-You can define you library of Styles in Settings.json to use standard visualization.
+You can define you library of Styles in Settings.json to apply standard visualization.
 
 
 ### Diagram Style/Theme via Menu
@@ -155,6 +157,7 @@ You can use comma/semicolon separated lists in Settings.Json to define Styles:
 - [Type](#type)     Type of Diagram, Node, Link
 - Style Styles to be applied
 - [Properties](#properties) EA Property (somehow redundant to PDATA/StyleEx)
+- [EA Layout Styles for nodes and links](#ea-layout-styles)
 
 Only Diagrams:
 - StyleEx Style according to EA StyleEx Style
@@ -255,6 +258,7 @@ Often it's easier to use the [EA Layout Styles](#ea-layout-styles) with the Prop
 
 ## References
 
+- [EA Layout Styles (Layout, Style)](http://sparxsystems.com/enterprise_architect_user_guide/13.0/user_interface/using_the_style_panel.html)
 - [Colors](https://msdn.microsoft.com/en-us/library/office/aa212292(v=office.11).aspx)
 - [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools)
 - [Diagram Style/Theme](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles)

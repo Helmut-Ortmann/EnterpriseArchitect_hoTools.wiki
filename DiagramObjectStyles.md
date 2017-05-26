@@ -1,6 +1,10 @@
 ## Diagram Object Style (bulk change)
 
+Change Diagram Object Styles with one Click from your library of Styles - for selected .. or for a whole package.
+
 Your library of Styles is stored in Settings.Json and hoTools ships with a reasonable default Style library you can easily access and adapt via the File Menu.
+
+Edit [EA Layouts for Nodes and Links](#ea-layout-styles) with EA and apply them to a bunch of Diagram Nodes/Objects.
 
 You can change:
 
@@ -128,9 +132,36 @@ to a Key to quickly apply the changes.
 
 ### Location
 
-  - c:\users\<user>\AppData\Local\Apps\hoTools\Settings.json   Delivery settings
-  - c:\users\<user>\AppData\Roaming\ho\hoTools\Settings.json   Current settings
+#### EA Layout Styles
 
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/EaLayoutStyles.png)
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/EaLayoutStylesEdit.png)
+
+[EA supports Layout Styles (Layout, Style) with](http://sparxsystems.com/enterprise_architect_user_guide/13.0/user_interface/using_the_style_panel.html):
+- Font
+- [Colors](#color) (Line, Font, Background)
+- Bold, Underline, Italic
+- You can store them assign them to Diagram Objects/Nodes or Links/Connector.
+
+### General
+
+You can use comma/semicolon separated lists in Settings.Json to define Styles:
+
+- Name Name of the Style
+- Description Description/ Tooltip 
+- [Type](#type)     Type of Diagram, Node, Link
+- Style Styles to be applied
+- [Properties](#properties) EA Property (somehow redundant to PDATA/StyleEx)
+
+
+My preffered way to find the right solution (if not obvious):
+
+-  Make a new project
+-  Change style with EA Diagram properties
+-  SQL: select pdata, styleEx from t_diagram
+  -  Compare  
+  -  Before Change in EA
+  -  After Change in EA  
 ### General
 
 You can use semicolon separated lists for:
@@ -252,13 +283,18 @@ Propertis change the DiagramObject Properties:
 ### Color
 
 You can express colors by:
+
 - Integer (Blue*256*256) + (Green*256) + Red, RGM scheme
 - Heaxadical #BBGGRR  (B=blue, G=green, R= red), RGB scheme 
 - Color names (red, crimson,..) [see](https://www.w3schools.com/colors/colors_names.asp)
 
+Often it's easier to use the [EA Layout Styles](#ea-layout-styles) with the Property:
+
+- "Property": "EaLayoutStyle=ObjStyle2;"
 
 ## References
 
+- [EA Layout Styles (Layout, Style)](http://sparxsystems.com/enterprise_architect_user_guide/13.0/user_interface/using_the_style_panel.html)
 - [Colors](https://msdn.microsoft.com/en-us/library/office/aa212292(v=office.11).aspx)
 - [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools)
 - [Diagram Style/Theme](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles)
