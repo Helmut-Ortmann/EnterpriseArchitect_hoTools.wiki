@@ -236,7 +236,7 @@ See:
 
 Examples:
 
-- "Property": "EaTextStyle=ObjStyle2;"
+- "Property": "EaLayoutStyle=ObjStyle2;"
 - "Property": "ShowPackageAttributes=True; ShowPrivateAttributes=false, ShowProtectedAttributes=false, ShowPublicAttributes=false"
 - "Property": "LineStyle=9, IsHidden=False, LineColor=#900, HiddenLabels=false, LineWidth=2"
 - "Property": "ShowPackageAttributes=True; ShowPrivateAttributes=false, ShowProtectedAttributes=false, ShowPublicAttributes=false"
@@ -251,7 +251,7 @@ You can express colors by:
 - Color names (red, crimson,..) [see](https://www.w3schools.com/colors/colors_names.asp)
 
 Often it's easier to use the [EA Layout Styles](#ea-layout-styles) with the Property:
-- "Property": "EaTextStyle=ObjStyle2;"
+- "Property": "EaLayoutStyle=ObjStyle2;"
 
 ## References
 
