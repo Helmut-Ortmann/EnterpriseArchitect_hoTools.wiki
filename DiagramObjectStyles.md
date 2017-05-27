@@ -89,19 +89,19 @@ to a Key to quickly apply the changes.
     {
       "Name":        "Default1, no Notes",
       "Description": "No Notes\r\nNo Attributres",
-      "Type":        "",
-      "Style":       "none",
-      "Property":    "ShowNotes=False, ShowPackageAttributes=False, ShowPrivateAttributes=false, ShowProtectedAttributes=false, ShowPublicAttributes=false" 
+      "Type":        "Types=Component, aaa, Class;Stereotypes=a,b",
+      "Style":       "",
+      "Property":    "ShowNotes=false;ShowPackageAttributes=False, ShowPrivateAttributes=false, ShowProtectedAttributes=false, ShowPublicAttributes=false" 
     },
     {
       "Name":        "Default2, Notes",
       "Description": "Notes\r\nNo Attributes",
-      "Type":        "",
-      "Style":       "Notes=1000",
+      "Type":        "Types=Component, aaaa, Class;Stereotypes=a,b",
+      "Style":       "Notes=1000,Formatted=1",
       "Property":    "ShowPackageAttributes=True; ShowPrivateAttributes=false, ShowProtectedAttributes=false, ShowPublicAttributes=false" 
     },
     {
-      "Name":        "Notes, Public Operations",
+      "Name":        "Notes, Public Operations, Class",
       "Description": "Notes\r\nNo Protected,Private Operations\r\nTags",
       "Type":        "",
       "Style":       "Notes=1000;OpPro=0;OpPri=0;OpPkg=0;",
@@ -115,19 +115,35 @@ to a Key to quickly apply the changes.
       "Property":    ""
     },
     {
-      "Name": "Wrap Features",
+      "Name":        "Wrap Features",
       "Description": "Wrap Features",
-      "Type": "", 
-      "Style": "HideIcon=0;RzO=2;",
-      "Property": ""
+      "Type":         "", 
+      "Style":        "HideIcon=0;RzO=2;",
+      "Property":     ""
     },
     {
 
-      "Name": "Resize Features",
-      "Description": "Resize Features",
-      "Type": "", 
-      "Style": "HideIcon=0;RzO=1;",
-      "Property": ""
+      "Name":         "Resize Features",
+      "Description":  "Resize Features",
+      "Type":         "", 
+      "Style":        "HideIcon=0;RzO=1;",
+      "Property":     ""
+    },
+    {
+
+      "Name":        "ObjStyle1",
+      "Description": "According to EA ObjStyle1",
+      "Type":        "", 
+      "Style":       "",
+      "Property":    "EaLayoutStyle=ObjStyle1;"
+    },
+    {
+
+      "Name":        "ObjStyle2",
+      "Description": "According to EA ObjStyle2",
+      "Type":        "", 
+      "Style":       "",
+      "Property":    "EaLayoutStyle=ObjStyle2;"
     }
 
 ### Location

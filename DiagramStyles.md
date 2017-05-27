@@ -82,53 +82,54 @@ to a Key to quickly apply the changes.
 - [2 Diagram Styles on Key](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
 
 ### Example
+
     {
-      "Name": "Default 1 (simple, with Notes)",
-      "Description": "Simple:\r\n-Notes\r\n-No Attributes\r\n-No Operations\r\n-Don't show Namespace\r\n- Alias",
-      "Type": "",
-      "PDATA": "ShowNotes=1,PPgs.cx=1, PPgs.cy=1, ScalePI=1,PSize=1, HideAttr=1, HideOps=1, UseAlias=1",
-      "StyleEX": "",
-      "Property": "ShowForeign=False;Orientation=P;ShowBorder=True;ShowDetails=1;"
+      "Name":         "Diagr1 (simple, with Notes)",
+      "Description":  "Simple:\r\n-Notes\r\n-No Attributes\r\n-No Operations\r\n-Don't show Namespace\r\n- Alias\r\n- Scale diagram to fit one page",
+      "Type":         "Types=Component,Logical; Stereo=ab; Cust=Block;",
+      "PDATA":        "PPgs.cx=1, PPgs.cy=1, ScalePI=1,PSize=1, HideAttr=1, HideOps=1, UseAlias=1",
+      "StyleEX":      "ShowNotes=1;",
+      "Property":     "ShowForeign=False;Orientation=P;ShowBorder=True;ShowDetails=1;"
     },
     {
-      "Name": "Default 2 (elaborate, without Notes)",
-      "Description": "No Attributes, Notes\r\n- Show Namespace\r\n- No Alias",
-      "Type": "",
-      "PDATA": "ShowNotes=0, HideAttr=1, HideOps=0, UseAlias=0",
-      "StyleEX": "",
-      "Property": "Orientation=P;ShowForeign=True;ShowBorder=False,cx=160,cy=220;ShowDetails=0;"
+      "Name":         "Diagr2 (elaborate, without Notes)",
+      "Description":  "No Attributes, Notes\r\n- Show Namespace\r\n- No Alias",
+      "Type":         "Types=Component,Logical;  Cust=Block;",
+      "PDATA":        "HideAttr=1, HideOps=0, UseAlias=0",
+      "StyleEX":      "ShowNotes=0",
+      "Property":     "Orientation=P;ShowForeign=True;ShowBorder=False,cx=160,cy=220;ShowDetails=0;"
     },
     {
-      "Name": "My Requirements",
-      "Description": "No Attributes, Notes",
-      "Type": "Cust=Requirements",
-      "PDATA": "HideAtts=0, HideOps=0, OpParams=2, ShowOpRetType=1, PPgs.cx=1, PPgs.cy=1, ScalePI=1",
-      "StyleEX": "ShowNotes=1",
-      "Property": ""
+      "Name":         "My Requirements",
+      "Description":  "No Attributes, Notes",
+      "Type":         "Cust=Requirements",
+      "PDATA":        "HideAtts=0, HideOps=0, OpParams=2, ShowOpRetType=1, PPgs.cx=1, PPgs.cy=1, ScalePI=1",
+      "StyleEX":      "ShowNotes=1",
+      "Property":     ""
     },
     {
-      "Name": "My Test Domain",
-      "Description": "Theme=Parchment: Font, Color, Background Image, Element Shadows\r\nNo Notes",
-      "Type": "Cust=Test",
-      "Pdata": "HideAtts=1, HideOps=1, PPgs.cx=1, PPgs.cy=1, ScalePI=1, Theme=Parchment:113",
-      "StyleEX": "ShowNotes=0",
-      "Property": ""
+      "Name":         "My Test Domain",
+      "Description":  "Theme=Parchment\r\n- Hide operation\r\n- Scale to fit one page\r\n- No Notes",
+      "Type":         "Cust=Test",
+      "Pdata":        "HideAtts=1, HideOps=1, PPgs.cx=1, PPgs.cy=1, ScalePI=1, Theme=Parchment:113",
+      "StyleEX":      "ShowNotes=0",
+      "Property":     ""
     },
     {
-      "Name": "My special Diagrams (User, Documents)",
+      "Name":         "My special Diagrams (User, Documents)",
+      "Description":  "My special Diagrams:\r\n-User\r\n-Documents",
+      "Type":         "Cust=User, Cust=Document",
+      "Pdata":        "HideAtts=1, HideOps=1, PPgs.cx=1, PPgs.cy=1, ScalePI=1",
+      "StyleEX":      "ShowNotes=1",
+      "Property":     ""
+    },
+    {
+      "Name":        "My special Diagrams (User, Documents)",
       "Description": "My special Diagrams:\r\n-User\r\n-Documents",
-      "Type": "Cust=User, Cust=Document",
-      "Pdata": "HideAtts=1, HideOps=1, PPgs.cx=1, PPgs.cy=1, ScalePI=1",
-      "StyleEX": "ShowNotes=1",
-      "Property": ""
-    },
-    {
-      "Name": "My special Diagrams (User, Documents)",
-      "Description": "My special Diagrams:\r\n-User\r\n-Documents",
-      "Type": "Cust=User, Cust=Document",
-      "Pdata": "HideAtts=1, HideOps=1, PPgs.cx=1, PPgs.cy=1, ScalePI=1",
-      "StyleEX": "",
-      "Property": ""
+      "Type":        "Cust=User, Cust=Document",
+      "Pdata":       "HideAtts=1, HideOps=1, PPgs.cx=1, PPgs.cy=1, ScalePI=1",
+      "StyleEX":     "",
+      "Property":    ""
     }
 
 ### Location

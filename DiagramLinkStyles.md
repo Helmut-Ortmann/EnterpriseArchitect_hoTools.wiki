@@ -192,13 +192,27 @@ to a Key to quickly apply the changes.
       "Style":       "LWidth=-1, Color=-1 ",
       "Property":    "IsHidden=False" 
     },
-    ,
+    {
+      "Name":        "EA style1",
+      "Description": "Sets the default according to default style 1",
+      "Type":        "",
+      "Style":       "",
+      "Property":    "EaLayoutStyle=Style1"  // Use the EA style1 of table t_txtref 
+    },
+    {
+      "Name":        "EA style2",
+      "Description": "Sets the default according to default style 1",
+      "Type":        "",
+      "Style":       "",
+      "Property":    "EaLayoutStyle=Style2"  // Use the EA style2 of table t_txtref 
+    },
     {
       "Name":        "Set Default Style",
       "Description": "Sets the default style for the connector",
       "Type":        "",
       "Style":       "",
-      "Property":    "ConnectorColor=red, ConnectorWidth=2"  // default for links 
+      "Property":    "ConnectorColor=green, ConnectorWidth=3"  // default for links 
+    }
     ]
 
 ### Location
