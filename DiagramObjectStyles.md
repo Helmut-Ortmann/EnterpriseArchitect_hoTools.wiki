@@ -4,12 +4,15 @@ Change Diagram Object Styles with one Click from your library of Styles - for se
 
 Your library of Styles is stored in Settings.Json and hoTools ships with a reasonable default Style library you can easily access and adapt via the File Menu.
 
+
 Edit [EA Layouts for Nodes and Links](#ea-layout-styles) with EA and apply them to a bunch of Diagram Nodes/Objects.
 
 You can change:
 
 - [Diagram Style/Theme](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles)
-- [Diagram Object Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramObjectStyles)
+- [Diagram Nodes/Objects Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramObjectStyles)
+- [Diagram Link/Connector Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramLinkStyles)
+- Show hidden connectors in e.g. cromson and later easily hide them by:[Diagram Link/Connector Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramLinkStyles)
 
 by
 
@@ -220,7 +223,10 @@ Use '\r\n' if you want LineFeeds.
 
 ### Type
 
-Type of the Diagramobject (currently not supported)
+With Type you can conditionally apply your Style:
+
+- Object Type
+- Stereotype
 
 ### Style
 

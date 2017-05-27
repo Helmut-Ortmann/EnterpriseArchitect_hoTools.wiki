@@ -4,6 +4,18 @@ Change Diagram Link Styles with one Click from your library of Styles - for sele
 
 Change Style/Appearance of one or more [Links/Connectors](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramLinkStyles) with one Click from your library of Styles. Your library of Styles is stored in Settings.Json and hoTools ships with a reasonable default Style library you can easily access and adapt via the File Menu.
 
+Set the Type to "Hidden" and Color to "crimson" 
+
+    "Type":     "Hidden=True;"
+    "Style":    "LWidth=3, Color=crimson",
+
+and with one Click you see all hidden Links. Make another Style with Type "Red" and "Hide" and the previous hidden links will disappear:
+
+    "Type":"    "Color=crimson;",
+    "Style":    "LWidth=3, Color=crimson",
+    "Property": "IsHidden=true;
+
+
 Edit [EA Layouts for Nodes and Links](#ea-layout-styles) with EA and apply them to a bunch of Diagram Links.
 
 You can change:
@@ -11,7 +23,7 @@ You can change:
 - [Diagram Style/Theme](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles)
 - [Diagram Nodes/Objects Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramObjectStyles)
 - [Diagram Link/Connector Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramLinkStyles)
-- Show hidden connectors in e.g. cromson and later easily hide them by:[Diagram Link/Connector Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramLinkStyles)
+- Show hidden connectors in e.g. crimson and later easily hide them by:[Diagram Link/Connector Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramLinkStyles)
 
 by
 
@@ -260,7 +272,12 @@ Use '\r\n' if you want LineFeeds.
 
 ### Type
 
-Define Connector Type, Stereotype, Hidden, Color to specify for what link hoTools shall apply the specified Style.
+With Type you can conditionally apply your Style:
+
+- Connector Type
+- Stereotype
+- Hidden
+- Color to specify for what link hoTools shall apply the specified Style.
 
 
 #### Example
