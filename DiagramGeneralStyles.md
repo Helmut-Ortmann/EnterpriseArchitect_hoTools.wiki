@@ -6,6 +6,7 @@ Sounds familiar?
 - You want to ensure same look and feel of your different Diagram types
 - You want to highlight something by Color, Font, LineWidth, 
 - Visualize Hidden Links in e.g. red and let the Links disappear after scrutinizing them
+- Setting Style based on conditions like Type, Stereotype,
 
 Ensure your Look and Feel by just a few clicks.
 
@@ -27,7 +28,7 @@ You can change the Style:
 
 by
 
-- Do Menu, Bulk Change..
+- Do Menu, Bulk Change,
 - Button on Toolbar (configurable)
 - Key (configurable)
 
@@ -42,10 +43,10 @@ It's like:
 
 
 - Changing the EA Diagram Properties (F5, Double Click) in Diagram
-- Diagram Object Features (Shft+CTRL+Y on Node/Diagramobject)
+- Diagram Object Features (Shft+CTRL+Y on Node/Diagram Object)
 - Appearance and more for a Link/Connector
 
-You can define you library of Styles in Settings.json to apply standard visualization.
+You can define your library of Styles in Settings.json to apply standard visualization.
 
 
 ### Diagram Style/Theme via Menu
@@ -85,11 +86,12 @@ to a Key to quickly apply your changes.
 
 ## Configure
 
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsMenuFileDiagram.png)
+
 - [Diagram Styles on Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
 - [Diagram Styles on Key](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
 - c:\users\user\AppData\Roaming\ho\hoTools\Settings.json  Styles for Diagram, Diagram Nodes, Diagram Links
 - [EA: Layout, Style](#ea_layout_styles) (EA Layout Styles you may use for Fonts, Colors, )
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MenuChangeDiagramStyles.png)
 
 
 ### Example

@@ -1,5 +1,17 @@
 ## Diagram Object Style (bulk change)
 
+Sounds familiar?
+
+- You have some standardized Diagrams
+- You want to ensure same look and feel of your different Diagram types
+- You want to highlight something by Color, Font, LineWidth, 
+- Visualize Hidden Links in e.g. red and let the Links disappear after scrutinizing them
+- Setting Style based on conditions like Type, Stereotype,
+
+Ensure your Look and Feel by just a few clicks.
+
+### General
+
 Change Diagram Object Styles with one Click from your library of Styles - for selected .. or for a whole package.
 
 Your library of Styles is stored in Settings.Json and hoTools ships with a reasonable default Style library you can easily access and adapt via the File Menu.
@@ -84,8 +96,12 @@ to a Key to quickly apply the changes.
 
 ## Configure
 
-- [2 Diagram Styles on Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
-- [2 Diagram Styles on Key](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsMenuFileDiagram.png)
+
+- [Diagram Styles on Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
+- [Diagram Styles on Key](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
+- c:\users\user\AppData\Roaming\ho\hoTools\Settings.json  Styles for Diagram, Diagram Nodes, Diagram Links
+- [EA: Layout, Style](#ea_layout_styles) (EA Layout Styles you may use for Fonts, Colors, )
 
 ### Example
 

@@ -1,6 +1,18 @@
 ## Diagram Style (bulk change)
 
-Change with one Click Diagram Styles - recursive package also supported. Your library of Styles is stored in Settings.Json and hoTools ships with a reasonable default library you can easily access and adapt via the File Menu.
+Sounds familiar?
+
+- You have some standardized Diagrams
+- You want to ensure same look and feel of your different Diagram types
+- You want to highlight something by Color, Font, LineWidth, 
+- Visualize Hidden Links in e.g. red and let the Links disappear after scrutinizing them
+- Setting Style based on conditions like Type, Stereotype,
+
+Ensure your Look and Feel by just a few clicks.
+
+### General
+
+Change with one Click Diagram Styles - recursive package and more. Your library of Styles is stored in Settings.Json and hoTools ships with a reasonable default library you can easily access and adapt via the File Menu.
 
 You can change:
 
@@ -30,15 +42,11 @@ If you want to use different Diagram Styles in different circumstances you can *
 - Select Package, Element, Diagram
   - Menu, Do, Bulk change Diagram/Theme Recursive
   - Menu, Do, Bulk change Diagram/Theme
-  - 2 General Diagramstyles to use with Toolbar(Buttons)
-  - 2 General Diagramstyles to use with Keys 
+  - 2 General Diagram Styles to use with Toolbar(Buttons)
+  - 2 General Diagram Styles to use with Keys 
 - Define arbitrary amount of Diagram Styles
 - Define Diagram Styles in Settings.json  
 
-Note:
-
-- Changing Diagram Style works only after the first thing is on the diagram
-- You can set your default Diagram Styles in EA via Settings, Project Template Package Diagrams. 
 
 ### Diagram Style/Theme via Menu
 
@@ -80,8 +88,12 @@ to a Key to quickly apply the changes.
 
 ## Configure
 
-- [2 Diagram Styles on Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
-- [2 Diagram Styles on Key](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsMenuFileDiagram.png)
+
+- [Diagram Styles on Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
+- [Diagram Styles on Key](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
+- c:\users\user\AppData\Roaming\ho\hoTools\Settings.json  Styles for Diagram, Diagram Nodes, Diagram Links
+- [EA: Layout, Style](#ea_layout_styles) (EA Layout Styles you may use for Fonts, Colors, )
 
 ### Example
 

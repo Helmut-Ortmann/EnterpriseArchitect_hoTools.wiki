@@ -1,5 +1,17 @@
 ## Diagram Style Link/Connector
 
+Sounds familiar?
+
+- You have some standardized Diagrams
+- You want to ensure same look and feel of your different Diagram types
+- You want to highlight something by Color, Font, LineWidth, 
+- Visualize Hidden Links in e.g. red and let the Links disappear after scrutinizing them
+- Setting Style based on conditions like Type, Stereotype,
+
+Ensure your Look and Feel by just a few clicks.
+
+### General
+
 Change Diagram Link Styles with one Click from your library of Styles - for selected .. or for a whole package.
 
 Change Style/Appearance of one or more [Links/Connectors](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramLinkStyles) with one Click from your library of Styles. Your library of Styles is stored in Settings.Json and hoTools ships with a reasonable default Style library you can easily access and adapt via the File Menu.
@@ -95,19 +107,17 @@ to a Key to quickly apply the changes.
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/DiagramStyleKey.png)
 
 
-
-
-
 ## Configure
-
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsMenuFileDiagram.png)
 
 - [Diagram Styles on Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
 - [Diagram Styles on Key](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
-- [EA Reference DiagramLinks Class](http://www.sparxsystems.com/enterprise_architect_user_guide/12.1/automation_and_scripting/diagramlinks.html)
+- c:\users\user\AppData\Roaming\ho\hoTools\Settings.json  Styles for Diagram, Diagram Nodes, Diagram Links
+- [EA: Layout, Style](#ea_layout_styles) (EA Layout Styles you may use for Fonts, Colors, )
 
-### SQL
+
+### Explore Styles by SQL
 
 
 - Current Link Styles
