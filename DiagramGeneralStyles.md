@@ -1,12 +1,24 @@
 ## Diagram Style General
 
+Sounds familiar?
+
+- You have some standardized Diagrams
+- You want to ensure same look and feel of your different Diagram types
+- You want to highlight something by Color, Font, LineWidth, 
+- Visualize Hidden Links in e.g. red and let the Links disappear after scrutinizing them
+
+Ensure your Look and Feel by just a few clicks.
+
+
+### General
+
 Change Layout Styles with one Click from your library of Styles - for selected .. or for a whole package. 
 
-Your library of Styles is stored in Settings.Json and hoTools ships with a reasonable default library you can easily access and adapt via the File Menu. You can reference EA Layout Styles for Diagram Nodes/Objects and Diagram Links/Connectors.
+Your library of Styles is stored in Settings.Json and hoTools ships with a reasonable default library you can easily access and adapt. For Styles regarding Font, Color, reference your existing EA Layout Styles.
 
 Edit [EA Layouts for Nodes and Links](#ea-layout-styles) with EA and apply them to a bunch of nodes or links.
 
-You can change:
+You can change the Style:
 
 - [Diagram Style/Theme](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles)
 - [Diagram Nodes/Objects Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramObjectStyles)
@@ -75,6 +87,10 @@ to a Key to quickly apply the changes.
 
 - [Diagram Styles on Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
 - [Diagram Styles on Key](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
+- c:\users\user\AppData\Roaming\ho\hoTools\Settings.json  Styles for Diagram, Diagram Nodes, Diagram Links
+- [EA: Layout, Style](#ea_layout_styles) (EA Layout Styles you may use for Fonts, Colors, )
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MenuChangeDiagramStyles.png)
+
 
 ### Example
 
