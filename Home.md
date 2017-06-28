@@ -31,7 +31,7 @@ The main features are:
 - [Find and Replace](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindAndReplace)
 - [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL)  SQL Workbench with advanced features (
   - [Macros](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlMacro) like #TreeSelectedGUIDS#
-  - [Templates](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlTemplates) and more
+  - [Templates](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlTemplates) like insert 'SQL Branch Template'
 - [Scripts](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts)  Run a Script on SQL results
 - [Hybrid Scripting](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/HybridScripting)
 - [Overview](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Overview)  Overview with all features

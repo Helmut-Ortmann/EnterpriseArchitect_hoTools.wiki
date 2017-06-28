@@ -70,7 +70,8 @@
     * [hoMdgCompilation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MdgCompilation)
     * [hoModelView](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoModelViewMDG)
  * Menu
-    * [Menu Do](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Do-features) 
+    * [Menu Do](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Do-features)
+    * [Menu Spec](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MenuSpecification) 
     * [Menu Help](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MenuHoToolsHelp)
     * [Menu VC](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/VcAndSvn)
     * [Menu File](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/File-features)
