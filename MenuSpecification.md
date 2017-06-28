@@ -3,11 +3,11 @@
 Maintain spacifications by:
 
 - [Auto Counter](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AutoNumber)
- - Requirements
- - Features
+  - Requirements
+  - Features
 - According to
- - Type
- - Stereotype
+  - Type
+  - Stereotype
 - Configuration 
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/MenuSpecification.png)
