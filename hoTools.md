@@ -81,6 +81,7 @@ You decide what you see and what you don't see. Configuration makes it possible!
 - [Update Parameter for Activity](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/UpdateParameter)
 - [Set Diagram Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramGeneralStyles)
 - [Menu Do](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Do-features)
+- [Menu Spec](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MenuSpecification)
 - [Menu File](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/File-features)
 - [Menu Help](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MenuHoToolsHelp)
 - [Menu VC](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/VcAndSvn)
