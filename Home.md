@@ -87,6 +87,7 @@ Have a look. It's worth the effort!
   - [Linestyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Linestyle)
   - [Find and execute Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindSearch)
   - [Set Diagram Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramGeneralStyles) / [Diagram completeness marker](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramNodeIncompleteLinks)
+  - [Auto Generate Name/Alias](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AutoNumber)
 - [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL)
 - [Scripts](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts)
 - [Implementation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Implementation)

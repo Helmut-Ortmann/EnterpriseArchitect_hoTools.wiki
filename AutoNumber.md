@@ -1,6 +1,6 @@
 ## Auto Number
 
-hoTools allows you to Auto Number new created Elements. Auto Numbering is useful for:
+hoTools allows you to generate an Auto Number for new created Elements. Auto Numbering is useful for:
 
 - Requirements
 - Features
@@ -78,3 +78,5 @@ in Settings.json you define Auto Number parameters.
 
 
 ### References
+
+* [Menu Spec/Specification](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/MenuSpecification)
