@@ -1,6 +1,17 @@
 ## Menu Specification 
 
+Maintain spacifications by:
+
+- [Auto Counter](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AutoNumber)
+ - Requirements
+ - Features
+- According to
+ - Type
+ - Stereotype
+- Configuration 
+
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/MenuSpecification.png)
+
 
 | Name   | Description |
 |--------|-------------|
