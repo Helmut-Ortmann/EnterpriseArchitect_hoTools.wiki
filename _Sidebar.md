@@ -28,7 +28,7 @@
  * [Show Specifications](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowSpecification)   
  * [Port](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Port) + [Part Port Synchronization](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/PortSynchronization)  
  * [Sort Features](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SortFeature)
- * [Set Diagram Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramGeneralStyles)
+ * [Set Diagram Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramGeneralStyles) / [Diagram completeness marker](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramNodeIncompleteLinks)
  * Settings
     * [General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
     * [LineStyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings_Default_Linestyle)
@@ -52,6 +52,7 @@
 * [General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/General) 
   * [Tips & Tricks](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/tips&tricks)  
 * References
+ * [Auto Generate Name/Alias](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AutoNumber) 
  * [Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityForOperation)
  * [Add Note/Constraint](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AddNoteOrConstraint)
  * [Change Author](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ChangeAuthor)
