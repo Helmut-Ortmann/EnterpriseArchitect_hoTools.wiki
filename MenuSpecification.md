@@ -1,6 +1,6 @@
 ## Menu Specification 
 
-Maintain spacifications by:
+Create spacifications by:
 
 - [Auto Counter](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AutoNumber)
   - Requirements
@@ -8,7 +8,7 @@ Maintain spacifications by:
 - According to
   - Type
   - Stereotype
-- Configuration 
+- Configuration in Setting.json
 
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/MenuSpecification.png)
 
