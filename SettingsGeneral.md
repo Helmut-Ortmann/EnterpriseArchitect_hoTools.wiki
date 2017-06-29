@@ -5,6 +5,7 @@ Define what you see of:
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/hoToolsFull.png)
 
 Here you define (see also Tooltips):
+
 - Show Addins
   - [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools) (Line style and mor)
   - [Find&Replace](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindAndReplace) 
@@ -39,7 +40,15 @@ You may load the hoTools example MDGs
 - [hoToolsBasic.xml](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MdgBasic)
 - [MdgCompilation.xml](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MdgCompilation) 
 
-### General Setting
+### Auto Counter
+
+You may use [Auto Counter](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AutoNumber) for ObjectTypes and their Stereotype:
+- Generate Name or Alias when creating the specified ObjectType/Stereotype
+- Genearate Name or Alias for all elements according to ObjectType/Stereotype
+- Define rules in Settings.json
+
+
+### General Setting Dialog
 ![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/GeneralSettings.png)
 
 
@@ -51,6 +60,7 @@ Remember, you can define what you see!
 
 ## References
 
+- [Auto Generate Name/Alias](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AutoNumber) 
 - [Composite switch](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Composite)
 - [Conveyed items](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ConveyedItems)
 - [Display Behavior](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DisplayBehavior)
