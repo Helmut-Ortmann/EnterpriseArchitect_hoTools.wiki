@@ -2,25 +2,25 @@
 
 Just click .. and immediately see your results!
 
-hoTools offers you the following different features:
+hoTools offers you the following features:
 
 - [Global Keys:](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/GlobalKeys)
 - [Toolbar:](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar) EA Searches & [SQL file](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Sql)
 - [Toolbar:](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar) [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) & [Scripts](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts)
 - [Quick Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/QuickSearch) &lt;Search Name>, &lt;Search Term>
-- [Set Linestyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LineStyle)
+- [Set Linestyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LineStyle), select & Click
 - [Conveyed Items](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ConveyedItems) Get Conveyed Items, Get Connector of Conveyed Items
 - [Favorites (+,-, F=Find / Show)](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Favorite)
-- [Navigate](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Navigate)
-- [Add Note/Constraint, Add Note Feature](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AddNoteOrConstraint)
+- [Navigate](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Navigate), find with a Click
+- [Add Note/Constraint, Add Note Feature](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AddNoteOrConstraint), annotate quickly
 - [Port](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Port) + [Property Port Synchronization](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/PortSynchronization)
 - [Copy SQL results to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
-- [Set Diagram Style (bulk change)](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramGeneralStyles)
+- [Set Diagram Style (bulk change)](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramGeneralStyles), Diagram, Nodes, Links
 - [Copy CSV of Clipboard to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
 - [Lock/Unlock](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Lock)
-- [Sort Features](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SortFeature)
-- [Hybrid Scripting](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/HybridScripting)
-- [Auto Generate Name/Alias](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AutoNumber)
+- [Sort Features](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SortFeature), Attributes, Operations
+- [Hybrid Scripting](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/HybridScripting), use C# or Java for your Scripting
+- [Auto Generate Name/Alias](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AutoNumber), Autonumber your Requirement types,..
 
 
 You decide what you see and what you don't see. Configuration makes it possible!

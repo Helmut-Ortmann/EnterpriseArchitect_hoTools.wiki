@@ -1,6 +1,22 @@
 ## Hybrid Scripting
 
-EA Version 13 supports developing in C# and Java with full EA API support. They name it Hybrid Scripting. hoTools provides the VB Script 'RunCommand' to easily run your C# or Java Console Program from the powerful EA Script Environment.
+You want to integrate C#, Java, or. With VBScript, JScript or JavaScript EA Integration is easy and well known. Use the Script in a Context Menu of Browser, Diagram, Search-Results. But how to do it with C# or Java? Use the power of Script Integration together with state of the art languages - or simply languages you like most.
+
+It's simple: Just call your C# or Java from within your favorite EA Scripting language. Make the EA integration as you are familiar with and then call C# or Java to make the heavy work. In essence, the sripting language is a small wrapper for Integration.
+
+This works for all EA Versions.  
+
+With Version 13 EA adds C# and Java support into their developing environment. You can use it, you can look at it how it works, or you make your work with your beloved environment. Sparx names it Hybrid Scripting. hoTools provides the VB Script 'RunCommand' to easily run your C# or Java Console Program from the powerful EA Script Environment.
+
+The things you have to learn are:
+
+- How do I call C# or Java from VBScript, JScript or JavaScript
+- How do I connect C# or Java to the right EA Repository
+- How do I pass parameters and get the result
+
+You are not confined to C# or Java. If your language support Microsoft COM you can use the here described principles.
+
+### EA Environment
 
 SPARX delivers two files:
 
