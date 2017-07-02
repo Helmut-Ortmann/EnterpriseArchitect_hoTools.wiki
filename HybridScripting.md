@@ -100,6 +100,7 @@ Critical for success is to easyly find the files to execute. Some possible solut
 ### Examples
 
 | Short      | Technology | Description                                   | pro                                     | cons                     |
+| -----------| ---------- | --------------------------------------------- | --------------------------------------  | ------------             |
 | C# Sparx   | *.exe      | SPARX Environment, no admin rights required   | easy, out of the box, no rights         | only basic types         |
 | Java Sparx | *.jar      | SPARX Environment, no admin rights required   | easy, out of the box, no rights         | only basic types         |
 | C# VS2017  | *.dll      | VS2017, admin rights required to register dll | IDE, full Script integration, all types | registration, admin right|
