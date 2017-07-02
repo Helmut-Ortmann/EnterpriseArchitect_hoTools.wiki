@@ -10,9 +10,9 @@ hoTools allows you to generate an Auto Number for new created Elements. Auto Num
 
 In Settings.json you define the rules for Auto Numbering.
 
-![Example Auto Number](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/AutoNumberExample1.png)
+![Example Auto Number](images/AutoNumberExample1.png)
 
-You have to enable this feature with [Setting General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral).
+You have to enable this feature with [Setting General](SettingsGeneral).
 
 
 ### Features
@@ -22,7 +22,7 @@ You have to enable this feature with [Setting General](https://github.com/Helmut
 - Define format (e.g. 'B_Req:0.00.0.2')
 - Drag and drop on canvas
 - New generation of all or of a Type/Stereotype according to createdDate
-- Enable/Disable functionality in [Setting General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
+- Enable/Disable functionality in [Setting General](SettingsGeneral)
  
 
 **After getting the error by:**
@@ -126,5 +126,5 @@ The following example shows two possible solution which generates the same name.
 
 ### References
 
-* [Setting General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
-* [Menu Spec/Specification](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MenuSpecification)
+* [Setting General](SettingsGeneral)
+* [Menu Spec/Specification](MenuSpecification)
