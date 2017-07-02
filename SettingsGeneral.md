@@ -49,7 +49,8 @@ You may use [Auto Counter](https://github.com/Helmut-Ortmann/EnterpriseArchitect
 
 
 ### General Setting Dialog
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/GeneralSettings.png)
+
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsGeneral.png)
 
 
 

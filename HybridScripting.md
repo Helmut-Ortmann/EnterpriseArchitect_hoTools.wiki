@@ -8,7 +8,7 @@ You want to integrate C#, Java, or so. With VBScript, JScript or JavaScript EA I
 
 It's simple: Just call your C# or Java from within your favorite EA Scripting language. Make the EA integration as you are familiar with and then call C# or Java to make the heavy work. In essence, the sripting language is a small wrapper for Integration.
 
-**This works for all EA Versions.**
+**This works for all EA Versions, without Administration rights to install**
 
 With Version 13 EA adds C# and Java support into their developing environment. You can use it, you can look at it how it works, or you make your work with your beloved environment. Sparx names it Hybrid Scripting. hoTools provides the VB Script 'RunCommand' to easily run your C# or Java Console Program from the powerful EA Script Environment.
 
@@ -107,7 +107,7 @@ Critical for success is to easyly find the files to execute. Some possible solut
 | C# VS2017  | *.dll      | VS2017, admin rights required to register dll, [[see HybridScriptingDll|https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/HybridScriptingDll]] | IDE, full Script integration, all types | registration, admin right|
 | C# VS2017  | *.exe      | VS2017, no admin rights required, [[see HybridScriptingExe|https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/HybridScriptingExe]]              | IDE, no rights                          | only basic types         |
 
-Best integration offers implementing C# Scripting as a EA Addin.
+Best integration offers implementing C# Scripting as an EA Addin. But it's more effort and needs Administration rights for installation.
 
 Of course, there are other possible good solutions!
 
