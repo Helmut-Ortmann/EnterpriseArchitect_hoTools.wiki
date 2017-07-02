@@ -2,7 +2,7 @@
 
 Use C#, Java from your EA Context Menu:
 
-![Call C#, Java from Context](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/HybridScriptingCallFromContext.png)
+![Call C#, Java from Context](images/HybridScriptingCallFromContext.png)
 
 You want to integrate C#, Java, or so. With VBScript, JScript or JavaScript EA Integration is easy and well known. Use the Script in a Context Menu of Browser, Diagram, Search-Results. But how to do it with C# or Java? Use the power of Script Integration together with state of the art languages - or simply languages you like most.
 

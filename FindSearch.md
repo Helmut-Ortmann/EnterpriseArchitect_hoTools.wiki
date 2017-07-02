@@ -14,13 +14,13 @@ Another approach is to organize Searches as MDG. The benefits are:
 ### Execute
 
 
-- [Execute the Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ExecuteSearch) with "Enter"
+- [Execute the Search](ExecuteSearch) with "Enter"
   - Enter &lt;Search Name>, &lt;Search Term> as you know from EA 
   - hoTools consider Searches:
     - All EA Searches
     - SQL Search Scripts (*.sql) according to [SQL Path](#sql-path) 
 
-The results you see in the EA Model Search Window, as usual. You can Export the results to [Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Excel).
+The results you see in the EA Model Search Window, as usual. You can Export the results to [Excel](Excel).
 
 
 
@@ -29,7 +29,7 @@ The results you see in the EA Model Search Window, as usual. You can Export the 
 
 Type the starting characters of your search. Autocomplete shows you the search.
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/QuickSearchAutocomplete.png)
+![](images/QuickSearchAutocomplete.png)
 
 ### Find Search 
 
@@ -37,7 +37,7 @@ Type Blank in the Empty "Quick Search" field and get all available Searches.
 
 Type some characters and then Blank. hoTools find matching searches. See:
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/QuickSearchFind.png)
+![](images/QuickSearchFind.png)
 
 
 ### Inventory of Searches
@@ -49,9 +49,9 @@ hoTools makes during start up an inventory of available Searches and Scripts. It
 
 #### SQL Path
 
-The SQL Path is defined in [Settings SQL and Scripts](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsSqlAndScript). It specifies in a semicolon separated list the directories hoTools searches for SQL Scripts (*.sql files). 
+The SQL Path is defined in [Settings SQL and Scripts](SettingsSqlAndScript). It specifies in a semicolon separated list the directories hoTools searches for SQL Scripts (*.sql files). 
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsQueryAndScript.png)
+![](images/SettingsQueryAndScript.png)
 
 
 #### Default EA Searches
@@ -63,7 +63,7 @@ The default EA-Searches are shipped with hoTools together with the dll in:
    - users\&lt;userName>\Roaming\ho\hoTools\ 
 
 See also:
-- [Installation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Installation.md).
+- [Installation](Installation.md).
 
 #### Update Inventory
 

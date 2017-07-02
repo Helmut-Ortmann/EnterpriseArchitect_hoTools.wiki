@@ -4,49 +4,49 @@ Run an SQL script file like 'myScript.sql' or 'c:\mySearches\myScript.sql'.
 
 ![](http://i.imgur.com/X5k9J44.png)
 
-hoTools SQL has the Search features I have missed in daily project work. There are  [Macros](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlMacros) I missed in EA, [Templates](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlTemplates) to start from, [tabbed editing](#tab-editing) to quickly switch between SQLs and of course all the benefits of using files and using my beloved [SQL Editor](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SqlExternalEdit).
+hoTools SQL has the Search features I have missed in daily project work. There are  [Macros](EaSqlMacros) I missed in EA, [Templates](EaSqlTemplates) to start from, [tabbed editing](#tab-editing) to quickly switch between SQLs and of course all the benefits of using files and using my beloved [SQL Editor](SqlExternalEdit).
 
-It's integrated in [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools) so you can:
+It's integrated in [hoTools](hoTools) so you can:
 
-- Execute SQL from freely definable [Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
-- Execute SQL from [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar)
-- Execute SQL by [Quick Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/QuickSearch)
-- Find SQL by [Auto Complete](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindSearch#autocomplete), [Fuzzy Find](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindSearch#find-search) or just typing the SQL name 
-- [Get SQL error](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SqlError)
+- Execute SQL from freely definable [Global Keys](Settings-Global-Keys)
+- Execute SQL from [Toolbar](Toolbar)
+- Execute SQL by [Quick Search](QuickSearch)
+- Find SQL by [Auto Complete](FindSearch#autocomplete), [Fuzzy Find](FindSearch#find-search) or just typing the SQL name 
+- [Get SQL error](SqlError)
 
-Part of [installation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Installation) is a sql.zip file with a lot of example scripts. You can start with these or with elaborate [SQL Templates](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlTemplates).
-To quickly access EA Items you can choose from a wide range of [SQL Macros](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlMacros). hoTools stores all SQL scripts as files.
+Part of [installation](Installation) is a sql.zip file with a lot of example scripts. You can start with these or with elaborate [SQL Templates](EaSqlTemplates).
+To quickly access EA Items you can choose from a wide range of [SQL Macros](EaSqlMacros). hoTools stores all SQL scripts as files.
 
-Run SQL and output results in EA Model Search Window with [Macros](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlMacros) and &lt;Search Term>:
+Run SQL and output results in EA Model Search Window with [Macros](EaSqlMacros) and &lt;Search Term>:
 
 - Query
 - Insert
 - Update
 - Delete
-- [Export SQL results to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
-- [Export Clipboard csv to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
+- [Export SQL results to Excel](Export)
+- [Export Clipboard csv to Excel](Export)
 
 ## Features
-- SQL on file system, you may also use your beloved [SQL Editor](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SqlExternalEdit) (*.sql files)
-- [Tab Editor](#tab-editing) / [Edit SQL with External Editor](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SqlExternalEdit)
-- [SQL Macros](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlMacros) (the well known + a lot more)
-- [SQL Templates](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlTemplates) (give it a try)
+- SQL on file system, you may also use your beloved [SQL Editor](SqlExternalEdit) (*.sql files)
+- [Tab Editor](#tab-editing) / [Edit SQL with External Editor](SqlExternalEdit)
+- [SQL Macros](EaSqlMacros) (the well known + a lot more)
+- [SQL Templates](EaSqlTemplates) (give it a try)
 - &lt;Search Term> (as you know it from EA)
 - Undo/Redo
-- [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
-- [Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
+- [Toolbar](SettingsForToolbarsAndServices)
+- [Global Keys](Settings-Global-Keys)
 - Recent files
 - [Comments](#comments)
 - DB specific as you know from EA
-- [Wild cards](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/WildCards) transformation to current used database ('*','%','_','?','#WC#') 
-- [Export csv in Clipboard to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
-- [Export to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
+- [Wild cards](WildCards) transformation to current used database ('*','%','_','?','#WC#') 
+- [Export csv in Clipboard to Excel](Export)
+- [Export to Excel](Export)
 - Keys
   - CTRL+L Load from file
   - CTRL+R [Run](#run-sql-query)
   - CTRL+S Store
   - CTRL+SHIFT+S  Store all
-- [Help, SQL Error](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlError)
+- [Help, SQL Error](EaSqlError)
   - Show last error
   - Show SQL as send to EA 
 - You may edit it outside EA with your favorite Editor (change monitoring)
@@ -55,7 +55,7 @@ Run SQL and output results in EA Model Search Window with [Macros](https://githu
 ## Tab Editing
 
 
-Tabbed Editor. You may also use this as a separated EA Window (see [SQL Settings](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsSqlAndScript))
+Tabbed Editor. You may also use this as a separated EA Window (see [SQL Settings](SettingsSqlAndScript))
 
 ![](http://i.imgur.com/X5k9J44.png)
 
@@ -86,27 +86,27 @@ Almost every input field has a detailed Tooltip. Just hover the Mouse over the f
 For most tasks, you don't need any Documentation or [WiKi](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki).
 
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SqlToolTipAdvanced.png) 
+![](images/SqlToolTipAdvanced.png) 
 
 
 ## Settings
 
-see also: [Settings SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsSqlAndScript)
+see also: [Settings SQL](SettingsSqlAndScript)
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsQueryAndScript.png) 
+![](images/SettingsQueryAndScript.png) 
 
  
 
 ## References
 
-- [Edit SQL with External Editor](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SqlExternalEdit)
-- [Execute Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ExecuteSearch)
-- [Export SQL results to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
-- [Export csv from Clipboard to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
-- [Find Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindSearch)
-- [Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
-- [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools)
-- [Settings SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsSqlAndScript)
-- [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL)
-- [SQL Error](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlError)
-- [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
+- [Edit SQL with External Editor](SqlExternalEdit)
+- [Execute Search](ExecuteSearch)
+- [Export SQL results to Excel](Export)
+- [Export csv from Clipboard to Excel](Export)
+- [Find Search](FindSearch)
+- [Global Keys](Settings-Global-Keys)
+- [hoTools](hoTools)
+- [Settings SQL](SettingsSqlAndScript)
+- [SQL](SQL)
+- [SQL Error](EaSqlError)
+- [Toolbar](SettingsForToolbarsAndServices)

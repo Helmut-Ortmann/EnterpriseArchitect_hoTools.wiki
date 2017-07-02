@@ -1,6 +1,6 @@
 ## Quick Search
 
-With 'Quick Search' you have EA Searches and hoTools [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL) Searches at your finger tip:
+With 'Quick Search' you have EA Searches and hoTools [SQL](SQL) Searches at your finger tip:
 
 
 - [Quick Search](#quick-search) with default Search Name
@@ -13,17 +13,17 @@ The results you see in the EA Model Search Window, as usual.
 - Press Enter to run the default or entered Search
 
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/QuickSearch.png)
+![](images/QuickSearch.png)
 
 At run time you may change the:
 - EA Search name
-- [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL) Query file name ('mySql.sql') which is in the defined path (see: [Settings SQL ](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsSqlAndScript) )
+- [SQL](SQL) Query file name ('mySql.sql') which is in the defined path (see: [Settings SQL ](SettingsSqlAndScript) )
   - mySearch.sql (see SQL Paths)
   - c:\..\..\mySearch.sql (absolute path)
 
 ### Search Term
 - Search Term (here: 'mySearchTerm') you want to search for
-  - '*','%','#WC#' as arbitrary characters (see [Wild cards](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/WildCards))
+  - '*','%','#WC#' as arbitrary characters (see [Wild cards](WildCards))
   - '_','?' as one single character 
 
 
@@ -37,7 +37,7 @@ At run time you may change the:
 
 Type the starting characters of your search. Autocomplete shows you the search.
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/QuickSearchAutocomplete.png)
+![](images/QuickSearchAutocomplete.png)
 
 ### Find Search 
 
@@ -45,7 +45,7 @@ Type Blank in the Empty "Quick Search" field and get all available Searches.
 
 Type some characters and then Blank. hoTools find matching searches. See:
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/QuickSearchFind.png)
+![](images/QuickSearchFind.png)
 
 
 ### Inventory of Searches
@@ -60,7 +60,7 @@ The default EA-Searches are shipped with hoTools together with the dll in:
 -- EaStandardSearches.json
 
 See also:
-- [Installation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Installation.md).
+- [Installation](Installation.md).
 
 #### Update Inventory
 
@@ -77,6 +77,6 @@ You can define a default 'Search Name' for a Quick Search. You may overwrite the
 - [Find Search](#find-search)
  
 
-[General Settings](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
+[General Settings](SettingsGeneral)
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/QuickSearchExample.png)
+![](images/QuickSearchExample.png)

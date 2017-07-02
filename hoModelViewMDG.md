@@ -12,15 +12,15 @@ For more information see also the SPARX Community Resource from Dr. Konrad Wiela
 
 ### Example Model View
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/hoModelView.png)
+![](images/hoModelView.png)
 
 ### Example Switch on/off MDG or Search categories
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/hoModelViewSwitchOnOff.png)
+![](images/hoModelViewSwitchOnOff.png)
 
 ### Example Categories in EA Model Search
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SearchCategory.png)
+![](images/SearchCategory.png)
 
 ### Searches
 
@@ -66,10 +66,10 @@ In users\<userName>AppData\Local\Apps\hoTools\ you find the MDG 'hoModelViewsMDG
 
 ### Reference
 
-- [MDG](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MDG) 
-   * [hoMdgBasic](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MdgBasic)
-   * [hoMdgCompilation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MdgCompilation)
-   * [hoModelView](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoModelViewMDG)
+- [MDG](MDG) 
+   * [hoMdgBasic](MdgBasic)
+   * [hoMdgCompilation](MdgCompilation)
+   * [hoModelView](hoModelViewMDG)
 - MDG
   - [SPARX: Import MDG Technology to Model](http://sparxsystems.com/enterprise_architect_user_guide/13.0/modeling_tools/importmdgtechnologies.html)
   - [SPARX: Manage MDG Technologies](http://sparxsystems.com/enterprise_architect_user_guide/13.0/modeling_tools/manage_mdg_technologies.html)

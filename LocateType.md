@@ -8,7 +8,7 @@ hoTools shows in Project Browser:
 - Behavior Diagram of Activity/Operation and vice versa
 - A typical model element I would want to know while clicking on something
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/LocateType.png)
+![](images/LocateType.png)
 
 
 ### Overview
@@ -36,15 +36,15 @@ If Package and it is a ModelDocument: Select the Package
 
 ## Configure
 
-[File, Settings General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral), Advanced Features
+[File, Settings General](SettingsGeneral), Advanced Features
 
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsGeneral.png)
+![](images/SettingsGeneral.png)
 
 
 ## References
 
-- [Settings General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
+- [Settings General](SettingsGeneral)
 
 
 

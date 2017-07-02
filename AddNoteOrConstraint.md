@@ -17,21 +17,21 @@ With 'Show Feature' hoTools create a Note and links the note to selected:
 - Operations    
 
 ### Example Add Note, Constraint
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ShowFeatureExample.png)
+![](images/ShowFeatureExample.png)
 
 ### Example: Add/Show Feature
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ShowFeature.png)
+![](images/ShowFeature.png)
 
 
 ### hoTools with Add Feature, Note, Constraint
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/AddNoteContraint.png)
+![](images/AddNoteContraint.png)
 
 ### Settings
 
 With File, General Settings, Diagram Note Support
 you can enable or disable the Note/Constraint features.
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsGeneral.png)
+![](images/SettingsGeneral.png)
 
 
 

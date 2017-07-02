@@ -10,16 +10,16 @@ hoTools allows you to mark Diagram nodes with incomplete links. For example:
 
 ### The complete model
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/CompleteNessMarkerAll.png)
+![](images/CompleteNessMarkerAll.png)
 
 ### Apply Completeness Marker
 
 #### Apply Object Style
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ComplenessMarkerApply.png)
+![](images/ComplenessMarkerApply.png)
 
 #### See the result
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/CompleteNessMarkerExample.png)
+![](images/CompleteNessMarkerExample.png)
 
 ### The Configuration
 
@@ -49,13 +49,13 @@ You think you don't want to see a marker for a link to class outside the Diagram
 
 - [EA Layout Styles (Layout, Style)](http://sparxsystems.com/enterprise_architect_user_guide/13.0/user_interface/using_the_style_panel.html)
 - [Colors](https://msdn.microsoft.com/en-us/library/office/aa212292(v=office.11).aspx)
-- [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools)
-- [Diagram Style/Theme](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramNodeIncompleteLinks)
-- [Diagram Style/Theme](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles)
-- [Diagram Object Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramObjectStyles)
-- [Diagram Styles as Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
-- [Diagram Styles on Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
-- [Diagram Styles on Key](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
+- [hoTools](hoTools)
+- [Diagram Style/Theme](DiagramNodeIncompleteLinks)
+- [Diagram Style/Theme](DiagramStyles)
+- [Diagram Object Style](DiagramObjectStyles)
+- [Diagram Styles as Service](Services)
+- [Diagram Styles on Toolbar](SettingsForToolbarsAndServices)
+- [Diagram Styles on Key](Settings-Global-Keys)
 - [EA Diagram Class](http://www.sparxsystems.com/enterprise_architect_user_guide/12.1/automation_and_scripting/diagram2.html)
 - [EA Diagram Link Class](http://www.sparxsystems.com/enterprise_architect_user_guide/12.1/automation_and_scripting/diagramlinks.html)
 - [EA Diagram Object Class](http://www.sparxsystems.com/enterprise_architect_user_guide/12.1/automation_and_scripting/diagramobjects.html)

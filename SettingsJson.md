@@ -2,7 +2,7 @@
 
 The file Settings.json contains specifications you may change with a text editor.
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/MenuHoToolsFile.png)
+![](images/MenuHoToolsFile.png)
 
 With the File Menu you can edit:
 
@@ -33,10 +33,10 @@ The file is structered in the following Chapters:
 
 ### Features
 
-- [DiagramStyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles)
-- [DiagramObject Styles](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramObjectStyles)
-- [DiagramLinkStyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramLinkStyles)
-- [Auto Counter Name/Alias](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AutoNumber), [You have to enable it.](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
+- [DiagramStyle](DiagramStyles)
+- [DiagramObject Styles](DiagramObjectStyles)
+- [DiagramLinkStyle](DiagramLinkStyles)
+- [Auto Counter Name/Alias](AutoNumber), [You have to enable it.](SettingsGeneral)
 
 ### Examples
 
@@ -81,9 +81,9 @@ The file is structered in the following Chapters:
 
 ### References
 
-* [Setting General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsGeneral)
-* [Menu Spec/Specification](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/MenuSpecification)
-* [DiagramStyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles)
-- [DiagramObject Styles](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramObjectStyles)
-- [DiagramLinkStyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramLinkStyles)
-- [Auto Counter Name/Alias](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AutoNumber)
+* [Setting General](images/SettingsGeneral)
+* [Menu Spec/Specification](images/MenuSpecification)
+* [DiagramStyle](DiagramStyles)
+- [DiagramObject Styles](DiagramObjectStyles)
+- [DiagramLinkStyle](DiagramLinkStyles)
+- [Auto Counter Name/Alias](AutoNumber)

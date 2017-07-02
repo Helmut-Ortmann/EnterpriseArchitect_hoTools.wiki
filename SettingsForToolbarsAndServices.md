@@ -1,20 +1,20 @@
 ## Settings Toolbar EA Searches and hoTools Services
 
-Run [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL), [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Script), [Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) by clicking on a Toolbar button.
+Run [SQL](SQL), [Script](Script), [Service](Services) by clicking on a Toolbar button.
 
-You may also use the [Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys) to quickly run [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL), [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Script), [Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services).
+You may also use the [Global Keys](Settings-Global-Keys) to quickly run [SQL](SQL), [Script](Script), [Service](Services).
 
 ### Features
 
 Configure the beneath Toolbar for:
 - 5 Searches
   - EA Searches
-  - [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL) from file
+  - [SQL](SQL) from file
 - 10 Service and Scripts
-  - [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services), like Lock, Change Diagram Style,..
-  - [Scripts](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts), to do your job at hand
+  - [Services](Services), like Lock, Change Diagram Style,..
+  - [Scripts](Scripts), to do your job at hand
  
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ExampleEASearches.png)
+![](images/ExampleEASearches.png)
 
 Give the Button a meaningful:
 
@@ -34,44 +34,44 @@ to make it easy to remember after 6 weeks of holiday at your beloved beach.
      - A Tool to show
      
 ### hoTools Service
-[see: Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) (in hoTools implemented because of usage in projects)
+[see: Services](Services) (in hoTools implemented because of usage in projects)
    - Check in
    - Check out
    - Favorite (show, add, remove)
    - and a lot more
    - Specify:
      - Enter Button Text to show on Toolbar
-     - Choose [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) from the available [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services).
+     - Choose [Services](Services) from the available [Services](Services).
 
 
 
 
 ### Example EA Searches
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ExampleEASearches.png)
+![](images/ExampleEASearches.png)
 
 ### Example Service + Script
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ToolbarWithService.png)
+![](images/ToolbarWithService.png)
 
 
 ### Settings
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsToolbar.png)
+![](images/SettingsToolbar.png)
 
 The Scripts you find at the end of the Combo Box.
 
 ### References
 
-- [Create Activity for Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityForOperation)
-- [Diagram Styles](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramGeneralStyles)
-- [Diagram Style/Theme](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles)
-- [Diagram Nodes/Objects Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramObjectStyles)
-- [Diagram Link/Connector Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramLinkStyles)
-- [Favorites](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Favorite)
-- [Lock/Unlock Package](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Lock)
-- [Port Management](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Port)
-- [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
+- [Create Activity for Operation](CreateActivityForOperation)
+- [Diagram Styles](DiagramGeneralStyles)
+- [Diagram Style/Theme](DiagramStyles)
+- [Diagram Nodes/Objects Style](DiagramObjectStyles)
+- [Diagram Link/Connector Style](DiagramLinkStyles)
+- [Favorites](Favorite)
+- [Lock/Unlock Package](Lock)
+- [Port Management](Port)
+- [Services](Services)
 
 
 

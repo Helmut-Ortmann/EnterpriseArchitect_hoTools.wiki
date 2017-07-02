@@ -1,6 +1,6 @@
 ## Locate Operation
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/LocateOperationCommand.png)
+![](images/LocateOperationCommand.png)
 
 Locates the Operation / Method for the selected:
 
@@ -11,7 +11,7 @@ Locates the Operation / Method for the selected:
 
 and vice versa.
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/LocateOperationFromBehavior.png)
+![](images/LocateOperationFromBehavior.png)
 
 
 ## Configure
@@ -19,18 +19,18 @@ and vice versa.
 File, Settings General, Advanced Features
 
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsGeneral.png)
+![](images/SettingsGeneral.png)
 
 
 ## References
 
-- [Create Actitity for Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityForOperation)
-- [Find Usage](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindUsage)
-- [Display Behavior](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DisplayBehavior)
-- [Locate Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LocateOperation)
-- [Locate Type](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LocateOperation)
-- [Settings General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
-- [Update Activity Parameter from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/UpdateParameter)
+- [Create Actitity for Operation](CreateActivityForOperation)
+- [Find Usage](FindUsage)
+- [Display Behavior](DisplayBehavior)
+- [Locate Operation](LocateOperation)
+- [Locate Type](LocateOperation)
+- [Settings General](SettingsGeneral)
+- [Update Activity Parameter from Operation](UpdateParameter)
 
 
 

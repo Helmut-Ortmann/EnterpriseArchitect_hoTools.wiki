@@ -1,14 +1,14 @@
 ## Settings Global Keys
 
-Run EA Search, [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL), [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Script), [Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) with a Key combination like 'CTRL+F1'. 
+Run EA Search, [SQL](SQL), [Script](Script), [Service](Services) with a Key combination like 'CTRL+F1'. 
 
-You may also use the hoTools [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices) to quickly run [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL), [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Script), [Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services).
+You may also use the hoTools [Toolbar](SettingsForToolbarsAndServices) to quickly run [SQL](SQL), [Script](Script), [Service](Services).
 
 ## Features
 - EA Search (all EA Searches)
-- [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL) Searches of hoTools with advanced features 
-- Your beloved [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Script)
-- Predefined [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
+- [SQL](SQL) Searches of hoTools with advanced features 
+- Your beloved [Script](Script)
+- Predefined [Services](Services)
 
 ## Configuration
 
@@ -20,16 +20,16 @@ You can define global keys which EA don't uses for Searches and Services. Just s
   - Window Key
   - F1, F2...
   - Key like A-Z,...
-- EA Search, [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL),  [Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) or [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Script)
+- EA Search, [SQL](SQL),  [Service](Services) or [Script](Script)
  
 ## Window Settings Global Keys
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsGlobalKeys.png)
+![](images/SettingsGlobalKeys.png)
 
 Note:
 hoTools shows Scripts at the end of the Combo Boxes!
 
 ## Window Settings Global Keys for Scripts
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsScripts.png)
+![](images/SettingsScripts.png)
 
 ### Table free Global Keys
 

@@ -1,7 +1,7 @@
 ## Find Usage
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/FindUsageCommand.png)
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/DoExport.png)
+![](images/FindUsageCommand.png)
+![](images/DoExport.png)
 
 Find usage of the selected 
 
@@ -14,17 +14,17 @@ Find usage of the selected
 in Browser or Diagram
 
 with one click. hoTools shows the result in the EA Model Search Window.
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/FindUsageExample.png)
+![](images/FindUsageExample.png)
 
 ### Export to Excel
-If you want to [Export](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export) the results to Excel just:
+If you want to [Export](Export) the results to Excel just:
 
 
 - CTRL+A Select all found lines
 - CTRL+C Copy selected to Clipboard
-- [Do](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Do-features), Export csv of Clipboard to Excel 
+- [Do](Do-features), Export csv of Clipboard to Excel 
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ExportResultsToExcel.png)
+![](images/ExportResultsToExcel.png)
 
 
 ### Settings
@@ -61,9 +61,9 @@ These EA Searches are part of the MDGs:
 
  
 
-- [Export csv of Clipboard to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
-- [Export hoTools SQL results to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
-- [Display Behavior](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DisplayBehavior)
-- [Locate Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LocateOperation)
-- [Locate Type](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LocateOperation)
-- [Settings General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
+- [Export csv of Clipboard to Excel](Export)
+- [Export hoTools SQL results to Excel](Export)
+- [Display Behavior](DisplayBehavior)
+- [Locate Operation](LocateOperation)
+- [Locate Type](LocateOperation)
+- [Settings General](SettingsGeneral)

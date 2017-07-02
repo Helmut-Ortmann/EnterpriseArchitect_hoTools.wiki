@@ -8,7 +8,7 @@ Start VS2017 as Administrator to ensure installation of COM *.dlls!
 
 ### Structure
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/DependenciesGraph.png)
+![](images/DependenciesGraph.png)
 
 | Projects | Description | Addin Tab |
 |--------|-------------|-----------|
@@ -18,8 +18,8 @@ Start VS2017 as Administrator to ensure installation of COM *.dlls!
 |DuoVia.FuzzyStrings| Fuzzy Search algorithm from Duovia Inc.||
 |EaServices| Reusable services ||
 |hoFindAndReplace| Find and Replace| 'Find'|
-|[HybridScriptDll](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/HybridScripting) | Example how to develop an C# .dll to call from EA Script (VB,JavaScript, JScript)| no |
-|[HybridScriptExe](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/HybridScripting) | Example how to develop an C# .exe to call from EA Script (VB,JavaScript, JScript)| no |
+|[HybridScriptDll](HybridScripting) | Example how to develop an C# .dll to call from EA Script (VB,JavaScript, JScript)| no |
+|[HybridScriptExe](HybridScripting) | Example how to develop an C# .exe to call from EA Script (VB,JavaScript, JScript)| no |
 |hoSqlGui| SQL + Script | 'SQL' and 'Script'|
 |Setup| WIX project to create a Windows installer *.msi||
 |Util| Utilities||   
@@ -77,15 +77,15 @@ The files are also accessible via hoTools, Help menu.
 
 ## References
 
-- [Hybrid Scripting](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/HybridScripting)
+- [Hybrid Scripting](HybridScripting)
 - [Hybrid Scripting in SPARX Community](http://community.sparxsystems.com/community-resources/1065-use-c-java-for-your-vb-script)
-- [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools)
-- [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL)
-- [Find&Replace](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindAndReplace)
+- [hoTools](hoTools)
+- [SQL](SQL)
+- [Find&Replace](FindAndReplace)
 - Settings
-  * [General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
-  * [LineStyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings_Default_Linestyle)
-  * [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
-  * [Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
-  * [SQL + Script ](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsSqlAndScript)
-- [Set Diagram Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramGeneralStyles) 
+  * [General](SettingsGeneral)
+  * [LineStyle](Settings_Default_Linestyle)
+  * [Toolbar](SettingsForToolbarsAndServices)
+  * [Global Keys](Settings-Global-Keys)
+  * [SQL + Script ](SettingsSqlAndScript)
+- [Set Diagram Style](DiagramGeneralStyles) 

@@ -11,5 +11,5 @@ By selecting which edge(s) TO REVERSE
 - Edges connected to selected Items
 - Selected connector 
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ReverseEdgeDirection.png)
+![](images/ReverseEdgeDirection.png)
 

@@ -4,8 +4,8 @@ Navigating is supported by:
 - Display Behavior
 - Locate Operation
 - Locate Type
-- [Find Usage](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindUsage)
-- [Quick Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/QuickSearch)
+- [Find Usage](FindUsage)
+- [Quick Search](QuickSearch)
 - Composite
 
 ![](http://i.imgur.com/W48jQ1f.png)

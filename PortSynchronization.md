@@ -6,7 +6,7 @@ Port synchronization works for parts/properties that are typed by a classifier (
 
 You can create a part/property without EA generating its ports. After you visualize it EA generates the port.
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/PartPortSynchronization.png)
+![](images/PartPortSynchronization.png)
 
 The picture shows the synchronization of EA from Block (Block2) to all its parts (here nameless Part with type Block2).
 
@@ -18,7 +18,7 @@ The feature:
 
 synchronizes Part with its Class/Block and links them to the defining port of the Class/Block.
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/PortInAction.png)
+![](images/PortInAction.png)
  
 
 ### EA Background
@@ -46,7 +46,7 @@ EA synchronizes Ports of Class/Blocks and their dependent Part/Properties. In EA
 
 File, Settings General
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsPortParameterPin.png)
+![](images/SettingsPortParameterPin.png)
 
 The following table show the mechanism of synchronization and handling of deleted Ports in the Port type (Class/Block).
 

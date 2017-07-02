@@ -18,7 +18,7 @@
 
 #### hoModelViewsMDG.xml
 
-[Features](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoModelViewMDG)
+[Features](hoModelViewMDG)
 
 In users\<userName>AppData\Local\Apps\hoTools\ you find the MDG 'hoModelViewsMDG.xml'. To install it see:
 
@@ -37,12 +37,12 @@ It contains Model Views and Searches for:
   - hoToolsRemove.ps1 (deinstall with PowerShell, just for convenience)
 - hoTools Settings
   - hoTools Tab 
-    * [General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
-    * [LineStyle](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Setting-default-Linestyle)
-    * [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-for-Toolbars-and-Services)
-    * [Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys) 
+    * [General](SettingsGeneral)
+    * [LineStyle](Setting-default-Linestyle)
+    * [Toolbar](Settings-for-Toolbars-and-Services)
+    * [Keys](Settings-Global-Keys) 
   - SQL and Script Tab
-   * [SQL + Script ](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-for-Toolbars-and-Services) 
+   * [SQL + Script ](Settings-for-Toolbars-and-Services) 
 
   hoTools saves the settings.
 
@@ -56,9 +56,9 @@ users\<userName>AppData\Local\Apps\hoTools\
 |-------------------------|-----------------------------------------------------------|
 | ActiveX.dll.config      | Default configuration                                     |
 | EaStandardSearches.json | Documentation EA Standard Searches for Searching          |
-| [hoModelViewsMDG.xml](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoModelViewMDG)     | MDG: Model Views (Diagram, Example to structure Searches  |
-| [hoToolsBasic.xml](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MdgBasic)        | MDG: Basic Searches for hoTools                           |
-| [hoToolsCompilation.xml](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MdgCompilation)  | MDG: Compilation of Searches for hoTools                  |
+| [hoModelViewsMDG.xml](hoModelViewMDG)     | MDG: Model Views (Diagram, Example to structure Searches  |
+| [hoToolsBasic.xml](MdgBasic)        | MDG: Basic Searches for hoTools                           |
+| [hoToolsCompilation.xml](MdgCompilation)  | MDG: Compilation of Searches for hoTools                  |
 | SQL.zip                 | Some of my searches you may use to see how it works       |
 
 
@@ -69,7 +69,7 @@ users\<userName>AppData\Roaming\Apps\ho\hoTools\..
 | Name              | Description                                                                             |
 |-------------------|-----------------------------------------------------------------------------------------|
 | user.config       | Current configuration, delete to get the default settings                               |
-| UserSearches.json | Definition of user Searches to easily [find](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindSearch) them, just an easier [access](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindSearch) to your Searches |
+| UserSearches.json | Definition of user Searches to easily [find](FindSearch) them, just an easier [access](FindSearch) to your Searches |
 
 
 

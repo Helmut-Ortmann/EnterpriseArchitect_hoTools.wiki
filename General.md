@@ -3,12 +3,12 @@
 The general features are:
 - Highly configurable / settings
 - Toolbar
-  -  5 [Searches](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EASearches)  
-  -  5 [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/services) 
+  -  5 [Searches](EASearches)  
+  -  5 [Services](services) 
 - Global Keys
   -  You have to use free EA keys
-    - [Searches](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EASearches) 
-    - [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/services)  
+    - [Searches](EASearches) 
+    - [Services](services)  
   -  Of course, remembering would be good 
 
 ###hoTools Menu: File,..

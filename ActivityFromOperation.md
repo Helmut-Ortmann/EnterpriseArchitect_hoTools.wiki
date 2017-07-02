@@ -3,7 +3,7 @@
 You can:
 
 - generate Activity from Operation
-- [update Activity Parameter from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/UpdateParameter) 
+- [update Activity Parameter from Operation](UpdateParameter) 
 
 Procedure:
 1. Define Operation

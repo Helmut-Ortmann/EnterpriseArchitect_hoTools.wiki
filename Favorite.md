@@ -23,4 +23,4 @@ Click on 'S' (show) and you see your Favorites in the EA Model Search Window.
 ![](http://i.imgur.com/IOsQTfi.png)
 
 ### Configure
-[General Favorite & more](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
+[General Favorite & more](SettingsGeneral)

@@ -2,9 +2,9 @@
 
 Configure an Action:
 
-- [Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSearches) 
-- [Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services), a predefined action
-- [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts), your beloved script in your script language 
+- [Search](EaSearches) 
+- [Service](Services), a predefined action
+- [Script](Scripts), your beloved script in your script language 
 
 you want to perform on a free key combination like'CTRL+F1'.
 
@@ -17,19 +17,19 @@ Enter your Key Combination like'CTRL+F1' and run the stored Search.
 | Type      | &lt;Search Name> | &lt;Seach Term> |  Description                             | 
 |-----------|------------------|-----------------|------------------------------------------|
 | [EA Search](http://sparxsystems.com/enterprise_architect_user_guide/13.0/model_navigation/search_view.html) | Simple           | my              |  Search with EA Search 'Simple' for 'my' |
-| [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts)| myScript.sql | mySearchTerm* | Run the hoTools SQL script file|
+| [SQL](Scripts)| myScript.sql | mySearchTerm* | Run the hoTools SQL script file|
 
 
 
 ### Service / Script 
 
-Enter your Key Combination like 'CTRL+F1' and run the stored [Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) or [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts).
+Enter your Key Combination like 'CTRL+F1' and run the stored [Service](Services) or [Script](Scripts).
 
 
 | Type      | Name |   Description                             | 
 |-----------|------|------------------------------------------|
-| [Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) | LockPackage | Run the Service |
-| [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts)| hoDemo.run | Run the Script|
+| [Service](Services) | LockPackage | Run the Service |
+| [Script](Scripts)| hoDemo.run | Run the Script|
 
 
 
@@ -37,37 +37,37 @@ Enter your Key Combination like 'CTRL+F1' and run the stored [Service](https://g
 
 - 'F1+Shift+Ctrl' may run the Search to display my modules
 - 'F2+Shift+Ctrl' may run the SQL Query TopDiagrams.sql
-- 'F3+Ctrl' may lock the selected Package (see [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services))
-- 'F4+Ctrl' may unlock the selected Package (see [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services))
-- 'F5+Ctrl' may unlock all items locked by current user (see [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services))
-- 'F6+Ctrl' may run your Script 'UpdateMyModule.Run' (see [Scripts](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Scripts))
+- 'F3+Ctrl' may lock the selected Package (see [Services](Services))
+- 'F4+Ctrl' may unlock the selected Package (see [Services](Services))
+- 'F5+Ctrl' may unlock all items locked by current user (see [Services](Services))
+- 'F6+Ctrl' may run your Script 'UpdateMyModule.Run' (see [Scripts](Scripts))
 
 ### Settings
 
 #### Settings Global Keys
 
-[File, Settings Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
+[File, Settings Global Keys](Settings-Global-Keys)
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsGlobalKeys.png)
+![](images/SettingsGlobalKeys.png)
 
 #### Setting General
 
 To define the SQL search path for your SQL Scripts define it by a semicolon seperated list:
 
-[File, Setting General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral) 
+[File, Setting General](SettingsGeneral) 
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsGeneral.png)
+![](images/SettingsGeneral.png)
 
 ### References
 
-- [Searches](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSearches)
-- [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
-- [Scripts](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
-- [Export csv of Clipboard to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
-- [Export result of hoTools SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
+- [Searches](EaSearches)
+- [Services](Services)
+- [Scripts](Services)
+- [Export csv of Clipboard to Excel](Export)
+- [Export result of hoTools SQL](Export)
 - Settings
-  - [File, Settings Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
-  - [File, Setting General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
+  - [File, Settings Global Keys](Settings-Global-Keys)
+  - [File, Setting General](SettingsGeneral)
 
 
 

@@ -1,10 +1,10 @@
 ## Create Activity for Operation
 
-Create an Activity from Operations in Class. Later you can simply click on [Update Activity Parameter](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/UpdateParameter) to update changes you have done to operations.
+Create an Activity from Operations in Class. Later you can simply click on [Update Activity Parameter](UpdateParameter) to update changes you have done to operations.
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/CreateActivityForOperationCommand.png)
+![](images/CreateActivityForOperationCommand.png)
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/CreateActivityForOperation.png)
+![](images/CreateActivityForOperation.png)
 
 Select:
 
@@ -27,9 +27,9 @@ This will create for you:
 
 | Name | Description |
 |------|-------------|
-|[Display Behavior](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DisplayBehavior)| From Operation, Call Behavior Action to Activity Diafgram |
-|[Find Usage](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindUsage)| From Operation, Call Behavior Action to Activity Diagram] |
-| [Update Activity Parameter](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/UpdateParameter) | Update Activity Parameters from Operation |
+|[Display Behavior](DisplayBehavior)| From Operation, Call Behavior Action to Activity Diafgram |
+|[Find Usage](FindUsage)| From Operation, Call Behavior Action to Activity Diagram] |
+| [Update Activity Parameter](UpdateParameter) | Update Activity Parameters from Operation |
 
 
 
@@ -38,17 +38,17 @@ This will create for you:
 
 File, Settings General, Advanced Features
 
-[Settings General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
+[Settings General](SettingsGeneral)
 
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsGeneral.png)
+![](images/SettingsGeneral.png)
 
 
 ## References
 
-- [Display Behavior](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DisplayBehavior)
-- [Find Usage](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindUsage)
-- [Locate Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LocateOperation)
-- [Locate Type](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LocateType)
-- [Settings General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
-- [Update Activity Parameter](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/UpdateParameter)
+- [Display Behavior](DisplayBehavior)
+- [Find Usage](FindUsage)
+- [Locate Operation](LocateOperation)
+- [Locate Type](LocateType)
+- [Settings General](SettingsGeneral)
+- [Update Activity Parameter](UpdateParameter)

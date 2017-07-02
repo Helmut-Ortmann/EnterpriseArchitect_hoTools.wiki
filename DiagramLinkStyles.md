@@ -5,7 +5,7 @@ Sounds familiar?
 - You have some standardized Diagrams
 - You want to ensure same look and feel of your different Diagram types
 - You want to highlight something by Color, Font, LineWidth, 
-- [Mark nodes with missing links](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramNodeInCompleteLinks)
+- [Mark nodes with missing links](DiagramNodeInCompleteLinks)
 - Visualize Hidden Links in e.g. red and let the Links disappear after scrutinizing them
 - Setting Style based on conditions like Type, Stereotype,
 
@@ -15,7 +15,7 @@ Ensure your Look and Feel by just a few clicks.
 
 Change Diagram Link Styles with one Click from your library of Styles - for selected .. or for a whole package.
 
-Change Style/Appearance of one or more [Links/Connectors](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramLinkStyles) with one Click from your library of Styles. Your library of Styles is stored in Settings.Json and hoTools ships with a reasonable default Style library you can easily access and adapt via the File Menu.
+Change Style/Appearance of one or more [Links/Connectors](DiagramLinkStyles) with one Click from your library of Styles. Your library of Styles is stored in Settings.Json and hoTools ships with a reasonable default Style library you can easily access and adapt via the File Menu.
 
 Set the Type to "Hidden" and Color to "crimson" 
 
@@ -33,11 +33,11 @@ Edit [EA Layouts for Nodes and Links](#ea-layout-styles) with EA and apply them 
 
 You can change:
 
-- [Diagram Style/Theme](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles)
-- [Diagram Nodes/Objects Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramObjectStyles)
-- [Diagram Link/Connector Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramLinkStyles)
-- Show hidden connectors in e.g. crimson and later easily hide them by:[Diagram Link/Connector Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramLinkStyles)
-- [Mark nodes with missing links](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramNodeInCompleteLinks)
+- [Diagram Style/Theme](DiagramStyles)
+- [Diagram Nodes/Objects Style](DiagramObjectStyles)
+- [Diagram Link/Connector Style](DiagramLinkStyles)
+- Show hidden connectors in e.g. crimson and later easily hide them by:[Diagram Link/Connector Style](DiagramLinkStyles)
+- [Mark nodes with missing links](DiagramNodeInCompleteLinks)
 
 by
 
@@ -72,7 +72,7 @@ hoTools changes the connector default style accordingly. EA uses the default con
 
 ### Change by Menu
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/DiagramStyles.png)
+![](images/DiagramStyles.png)
 
 ### Change by Button
 
@@ -83,11 +83,11 @@ You may assign available services to chahnge the Style with a Button
 
 by 
 
-- [File, Settings Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
+- [File, Settings Toolbar](SettingsForToolbarsAndServices)
 
 to a button to quickly apply the changes.
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/DiagramStyleButton.png)
+![](images/DiagramStyleButton.png)
 
 ### Change by Key
 
@@ -102,19 +102,19 @@ You may assign the services
 
 by
 
-- [File, Settings Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
+- [File, Settings Global Keys](Settings-Global-Keys)
 
 to a Key to quickly apply the changes.
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/DiagramStyleKey.png)
+![](images/DiagramStyleKey.png)
 
 
 ## Configure
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsMenuFileDiagram.png)
+![](images/SettingsMenuFileDiagram.png)
 
-- [Diagram Styles on Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
-- [Diagram Styles on Key](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
+- [Diagram Styles on Toolbar](SettingsForToolbarsAndServices)
+- [Diagram Styles on Key](Settings-Global-Keys)
 - c:\users\user\AppData\Roaming\ho\hoTools\Settings.json  Styles for Diagram, Diagram Nodes, Diagram Links
 - [EA: Layout, Style](#ea_layout_styles) (EA Layout Styles you may use for Fonts, Colors, )
 
@@ -243,8 +243,8 @@ to a Key to quickly apply the changes.
 
 #### EA Layout Styles
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/EaLayoutStyles.png)
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/EaLayoutStylesEdit.png)
+![](images/EaLayoutStyles.png)
+![](images/EaLayoutStylesEdit.png)
 
 [EA supports Layout Styles (Layout, Style) with](http://sparxsystems.com/enterprise_architect_user_guide/13.0/user_interface/using_the_style_panel.html):
 - Font
@@ -394,13 +394,13 @@ Often it's easier to use the [EA Layout Styles](#ea-layout-styles) with the Prop
 
 - [EA Layout Styles (Layout, Style)](http://sparxsystems.com/enterprise_architect_user_guide/13.0/user_interface/using_the_style_panel.html)
 - [Colors](https://msdn.microsoft.com/en-us/library/office/aa212292(v=office.11).aspx)
-- [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools)
-- [Diagram Style/Theme](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramNodeIncompleteLinks)
-- [Diagram Style/Theme](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramStyles)
-- [Diagram Object Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramObjectStyles)
-- [Diagram Styles as Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
-- [Diagram Styles on Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
-- [Diagram Styles on Key](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
+- [hoTools](hoTools)
+- [Diagram Style/Theme](DiagramNodeIncompleteLinks)
+- [Diagram Style/Theme](DiagramStyles)
+- [Diagram Object Style](DiagramObjectStyles)
+- [Diagram Styles as Service](Services)
+- [Diagram Styles on Toolbar](SettingsForToolbarsAndServices)
+- [Diagram Styles on Key](Settings-Global-Keys)
 - [EA Diagram Class](http://www.sparxsystems.com/enterprise_architect_user_guide/12.1/automation_and_scripting/diagram2.html)
 - [EA Diagram Link Class](http://www.sparxsystems.com/enterprise_architect_user_guide/12.1/automation_and_scripting/diagramlinks.html)
 - [EA Diagram Object Class](http://www.sparxsystems.com/enterprise_architect_user_guide/12.1/automation_and_scripting/diagramobjects.html)

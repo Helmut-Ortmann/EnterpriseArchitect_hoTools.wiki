@@ -2,7 +2,7 @@
 
 Create spacifications by:
 
-- [Auto Counter](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AutoNumber)
+- [Auto Counter](AutoNumber)
   - Requirements
   - Features
 - According to
@@ -10,7 +10,7 @@ Create spacifications by:
   - Stereotype
 - Configuration in Setting.json
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/MenuSpecification.png)
+![](images/MenuSpecification.png)
 
 
 | Name   | Description |
@@ -27,7 +27,7 @@ By Settings.json, Chapter 'AutoIncrement':
 
 ### References
 
-* [Auto Generate Name/Alias](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AutoNumber) 
+* [Auto Generate Name/Alias](AutoNumber) 
 
 
 

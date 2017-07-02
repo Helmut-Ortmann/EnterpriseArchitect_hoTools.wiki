@@ -1,6 +1,6 @@
 ## Change Author
 
-![Change Author via Do Menu in hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/DoChangeAuthor.png)
+![Change Author via Do Menu in hoTools](images/DoChangeAuthor.png)
 
 Select the EA items:
 
@@ -26,23 +26,23 @@ hoTools changes all the selected items recursively.
 ### Menu Do in hoTools
 
 
-- [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools) [Menu:](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Do-features) File, Do
+- [hoTools](hoTools) [Menu:](Do-features) File, Do
 
 ## Configuration Toolbar, Keys
 
-![Toolbar Settings for Change Author](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ToolbarChangeAuthor.png)
-You may configure [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/GlobalKeys) or [Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar) with the Change User or Change User (recursive) [Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services):
+![Toolbar Settings for Change Author](images/ToolbarChangeAuthor.png)
+You may configure [Toolbar](GlobalKeys) or [Keys](Toolbar) with the Change User or Change User (recursive) [Service](Services):
 
-- [Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar)
-- [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/GlobalKeys)
+- [Keys](Toolbar)
+- [Toolbar](GlobalKeys)
  
 
 ##References
 
-- [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools)
-- [Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar)
-- [Menu Do](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Do-features)
-- [Service](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
-- [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/GlobalKeys)
+- [hoTools](hoTools)
+- [Keys](Toolbar)
+- [Menu Do](Do-features)
+- [Service](Services)
+- [Toolbar](GlobalKeys)
 
 

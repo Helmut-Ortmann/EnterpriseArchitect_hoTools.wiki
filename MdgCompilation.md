@@ -34,10 +34,10 @@ In General, Setting you can define that hoTools load the Basic MDG during startu
 
 ### Reference
 
-- [MDG](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MDG) 
-   * [hoMdgBasic](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MdgBasic)
-   * [hoMdgCompilation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MdgCompilation)
-   * [hoModelView](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoModelViewMDG)
+- [MDG](MDG) 
+   * [hoMdgBasic](MdgBasic)
+   * [hoMdgCompilation](MdgCompilation)
+   * [hoModelView](hoModelViewMDG)
 
 
 

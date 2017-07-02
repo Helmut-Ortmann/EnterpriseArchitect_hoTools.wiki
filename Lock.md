@@ -1,6 +1,6 @@
 ## Lock / Unlock
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/LockToolbar.png)
+![](images/LockToolbar.png)
 
 You can perform Lock / Unlock for
 
@@ -10,11 +10,11 @@ You can perform Lock / Unlock for
 - Unlock all Locks for current user
 
 You can define the Button Label and the Service by:
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsToolbarExampleLock.png)
+![](images/SettingsToolbarExampleLock.png)
 
-These functions are implemented as hoTools [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services) and can used by
-- [Settings Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
-- [Settings Toolbar Buttons](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
+These functions are implemented as hoTools [Services](Services) and can used by
+- [Settings Keys](Settings-Global-Keys)
+- [Settings Toolbar Buttons](SettingsForToolbarsAndServices)
 
 You have to Switch on EA Security to use this functionality.
 
@@ -22,17 +22,17 @@ You have to Switch on EA Security to use this functionality.
 
 File,
  
-- [Settings Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
-- [Settings Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
+- [Settings Keys](Settings-Global-Keys)
+- [Settings Toolbar](SettingsForToolbarsAndServices)
 
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsToolbar.png)
+![](images/SettingsToolbar.png)
 
 
 ## References
 
-- [Settings Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Settings-Global-Keys)
-- [Settings Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices)
+- [Settings Keys](Settings-Global-Keys)
+- [Settings Toolbar](SettingsForToolbarsAndServices)
 
 
 

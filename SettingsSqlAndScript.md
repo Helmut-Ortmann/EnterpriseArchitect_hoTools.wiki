@@ -1,6 +1,6 @@
 ## Settings SQL and Script
 
-The hoTools Windows [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL) and [Script](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Script) can be figured respectively:
+The hoTools Windows [SQL](SQL) and [Script](Script) can be figured respectively:
 
 ### Show Addin Tab SQL and/or Script
 
@@ -21,6 +21,6 @@ The paths hoTools searches for the SQL file as semicolon delimited list like:
 
 ### Settings 
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsQueryAndScript.png)
+![](images/SettingsQueryAndScript.png)
 
 

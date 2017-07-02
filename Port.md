@@ -24,15 +24,15 @@ If Ports contain Ports, Interfaces than make the port resizable (Right Click, Ad
 
 Give it a try!
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/PortInAction.png)
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/RequiredProvidedInterface.png)
+![](images/PortInAction.png)
+![](images/RequiredProvidedInterface.png)
 
 
 The Port features were mostly intended for embedded systems. Behind the scene are feature to support AUTOSAR receive/ send Ports. If you need such things, ask me. 
 
 | Button Name | Description                                |
 |-------------|--------------------------------------------|
-| SP          | **S**how **P**ort + [Port Synchronization](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/PortSynchronization), Parameter, Action Pin   |
+| SP          | **S**how **P**ort + [Port Synchronization](PortSynchronization), Parameter, Action Pin   |
 | HP          | **H**ide **P**ort, Parameter, Action Pin   |
 | SPL         | **S**how **P**ort **L**abel / Name , Parameter, Action Pin|
 | HPL         | **H**ide **P**ort **L**abel / Name, Parameter, Action Pin|
@@ -48,15 +48,15 @@ Select:
 
 **SP** Show Port, supports the synchronization of Ports between a Block/Class Ports and its Parts. 
 
-See [Port Synchronization](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/PortSynchronization)
+See [Port Synchronization](PortSynchronization)
 
 
 
 
 ### Advanced Features
 
-- [Locate Port Type](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LocateType)
-- [Locate Part Type](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LocateType)
+- [Locate Port Type](LocateType)
+- [Locate Part Type](LocateType)
 - Copy Ports 
 - Delete Ports
 - Connect Ports
@@ -91,12 +91,12 @@ See [Port Synchronization](https://github.com/Helmut-Ortmann/EnterpriseArchitect
 
 ### Configure
 
-See: [Settings General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
+See: [Settings General](SettingsGeneral)
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsPortParameterPin.png)
+![](images/SettingsPortParameterPin.png)
 
 
 ## References
-- [Locate Type](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/LocateType)
-- [Port Synchronization](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/PortSynchronization)
-- [Settings General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
+- [Locate Type](LocateType)
+- [Port Synchronization](PortSynchronization)
+- [Settings General](SettingsGeneral)

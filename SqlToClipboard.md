@@ -1,8 +1,8 @@
 ## SQL to Clipboard
 
-![Copy SQL string from selection to Clipboard](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/DoSelectedToClipboard.png)
+![Copy SQL string from selection to Clipboard](images/DoSelectedToClipboard.png)
 
-[hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools), File, [Do](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Do-features), SQL selected to Clipboard.
+[hoTools](hoTools), File, [Do](Do-features), SQL selected to Clipboard.
 
 
 Select something and run 'SQL selected to Clipboard'.
@@ -99,7 +99,7 @@ hoTools gives you information like:
 
 ### Menu Do in hoTools
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/DoSelectedToClipboard.png)
+![](images/DoSelectedToClipboard.png)
 
 
 
@@ -110,13 +110,13 @@ Keine.
 
 ##References
 
-- [Menu Do](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Do-features)
-- [Execute Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ExecuteSearch)
-- [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools)
-- [Find Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindSearch)
-- [Quick Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/QuickSearch)
-- [Settings General](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsGeneral)
-- [SQL to Clipboard](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL to Clipboard)
+- [Menu Do](Do-features)
+- [Execute Search](ExecuteSearch)
+- [hoTools](hoTools)
+- [Find Search](FindSearch)
+- [Quick Search](QuickSearch)
+- [Settings General](SettingsGeneral)
+- [SQL to Clipboard](SQL to Clipboard)
 
 
 

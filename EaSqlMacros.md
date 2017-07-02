@@ -2,7 +2,7 @@
 
 ### General
 
-In [SQL Templates](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSqlTemplates) you see macros at work.
+In [SQL Templates](EaSqlTemplates) you see macros at work.
 
 Macros are an efficient way to use EA selected items in SQL like:
 - Item  (Element, Package, Attribute, Operation, #CurrentItemID#, #CurrentItemGUID#)
@@ -22,7 +22,7 @@ With hoTools Templates you get runnable SQL statements for almost every macro an
 
 ### Insert Macros
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SqlMacros.png)
+![](images/SqlMacros.png)
 
 
 

@@ -1,6 +1,6 @@
 ## Execute Search
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/ExecuteSearch.png)
+![](images/ExecuteSearch.png)
 
 Type:
 
@@ -10,8 +10,8 @@ Type:
 
 The results you see in the EA Model Search Window, as usual. You can Export the results:
 
-- [Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
-- [From csv in Clipboard to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
+- [Excel](Export)
+- [From csv in Clipboard to Excel](Export)
 
 ### See the SQL Error
 
@@ -24,12 +24,12 @@ Just
 
 und you often see a more eloborate Error message.
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/LastSqlStringSentToEa.png)
+![](images/LastSqlStringSentToEa.png)
 
 
 ### Find Search
 
-- [Find Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindSearch)
+- [Find Search](FindSearch)
 - All available EA Searches
 - SQL Scripts (*.sql files) according to SQL Path 
 - New Scripts you may have to inventory by
@@ -41,22 +41,22 @@ und you often see a more eloborate Error message.
 
 #### General
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsGeneral.png)
+![](images/SettingsGeneral.png)
 
 #### SQL
 
-![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SettingsQueryAndScript.png)
+![](images/SettingsQueryAndScript.png)
 
 
 ## References
 
-- [Edit SQL Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SqlExternalEdit)
-- [Execute Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ExecuteSearch)
-- [Export SQL results to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
-- [Export csv from Clipboard to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
-- [Find Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindSearch)
-- [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/hoTools)
-- [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL)
+- [Edit SQL Search](SqlExternalEdit)
+- [Execute Search](ExecuteSearch)
+- [Export SQL results to Excel](Export)
+- [Export csv from Clipboard to Excel](Export)
+- [Find Search](FindSearch)
+- [hoTools](hoTools)
+- [SQL](SQL)
 
 
 
