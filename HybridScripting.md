@@ -101,7 +101,7 @@ Critical for success is to easyly find the files to execute. Some possible solut
 
 | Short      | Technology | Description                                   | pro                                     | cons                     |
 | -----------| ---------- | --------------------------------------------- | --------------------------------------  | ------------             |
-| Connect EA | C# Class   | Example how to connect to EA Instance by the passed EA process id. See: [[Snippet get EA connection|https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Util/COM/Com.cs]] | Understand, customize to your needs | Use the off the shelf EA 'SparxSystems.Repository.dll'|
+| Connect EA | C# Class   | Example how to connect to EA Instance by the passed EA process id using the windows ROT (Running Object Table). See Project 'HybridScriptingConnectEA' in hoTools. | Understand, customize to your needs | Use the off the shelf EA 'SparxSystems.Repository.dll'|
 | C# Sparx   | *.exe      | SPARX Environment, no admin rights required   | easy, out of the box, no rights         | only basic types         |
 | Java Sparx | *.jar      | SPARX Environment, no admin rights required   | easy, out of the box, no rights         | only basic types         |
 | C# VS2017  | *.dll      | VS2017, admin rights required to register dll | IDE, full Script integration, all types | registration, admin right|
