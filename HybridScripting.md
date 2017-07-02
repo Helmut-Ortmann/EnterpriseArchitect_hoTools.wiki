@@ -1,6 +1,8 @@
 ## Hybrid Scripting
 
-You want to integrate C#, Java, or. With VBScript, JScript or JavaScript EA Integration is easy and well known. Use the Script in a Context Menu of Browser, Diagram, Search-Results. But how to do it with C# or Java? Use the power of Script Integration together with state of the art languages - or simply languages you like most.
+[Call C#, Java from Context](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/HybridScriptingCallFromContext.png)
+
+You want to integrate C#, Java, or so. With VBScript, JScript or JavaScript EA Integration is easy and well known. Use the Script in a Context Menu of Browser, Diagram, Search-Results. But how to do it with C# or Java? Use the power of Script Integration together with state of the art languages - or simply languages you like most.
 
 It's simple: Just call your C# or Java from within your favorite EA Scripting language. Make the EA integration as you are familiar with and then call C# or Java to make the heavy work. In essence, the sripting language is a small wrapper for Integration.
 
