@@ -56,7 +56,8 @@ The SQL Path is defined in [Settings SQL and Scripts](SettingsSqlAndScript). It 
 
 #### Default EA Searches
 
-The default EA-Searches are shipped with hoTools together with the dll in:
+The default EA-Searches are shipped with hoTools together with the dlls in:
+
 - users\&lt;userName>\AppData\Local\Apps\hoTools\
  - EaStandardSearches.json
  - UserSearches.json Example to specify user Searches, copy into:
@@ -70,5 +71,16 @@ See also:
 If you have added new Searches or Scripts make:
 
 - File, Update Searches and Scripts
+
+
+### References
+
+-  [Edit SQL with External Editor](SqlExternalEdit)
+-  [Execute the Search](ExecuteSearch)
+-  [Excel export of results](Excel)
+-  [Installation, Default Searches](Installation.md)
+-  [Settings SQL and Scripts](SettingsSqlAndScript)
+-  [SQL Overview](SQL)
+-  [SQL Templates](EaSqlTemplates)
 
 
