@@ -31,6 +31,7 @@
  * [Sort Features](SortFeature)
  * [Set Diagram Style](DiagramGeneralStyles) / [Diagram completeness marker](DiagramNodeIncompleteLinks)
  * [Auto Generate Name/Alias](AutoNumber) 
+ * [Update Hyperlinks in Notes](UpdateHyperlinksInNotes)
  * Settings
     * [General](SettingsGeneral)
     * [LineStyle](Settings_Default_Linestyle)
@@ -97,4 +98,5 @@
 * [SQL to Clipboard](EaSqlError)
 * [Installation](Installation) 
 * [Implementation](Implementation) 
+* [Update Hyperlinks in Notes](UpdateHyperlinksInNotes)
 * [Update Activity Parameter](UpdateParameter)

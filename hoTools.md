@@ -72,6 +72,7 @@ You decide what you see and what you don't see. Configuration makes it possible!
 - [Find Usage](FindUsage)
 - [Locate Type](LocateType)
 - [Composite](Composite)
+- [Update Hyperlinks in Notes](UpdateHyperlinksInNotes)
 - Note / Constraint
   - [Add Note with Feature 'Note'](AddNoteOrConstraint)
   - [Add Note](AddNoteOrConstraint)
