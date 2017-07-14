@@ -1,3 +1,4 @@
+![hoTools compact](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/OverviewHoTools.png)
 ## Why hoTools?
 
 I like when things run smoothly and easyly, without searching or thinking a lot. An [EA SQL error message](SqlError) with means almost nothing to me was the start. Thinking, searching - ah remember, there was something, a file were I can get this message - just....
