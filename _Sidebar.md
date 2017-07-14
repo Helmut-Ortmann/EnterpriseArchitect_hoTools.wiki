@@ -91,7 +91,7 @@
     * [Export to Excel](Export)    
     * [SQL Macros](EaSqlMacros)
     * [SQL Templates](EaSqlTemplates)
-    * [SQL Error](EaSqlError)
+    * [SQL Error](SqlError)
     * [Wild cards](WildCards)
     * [Find Search](FindSearch)
 * [SQL to Clipboard](EaSqlError)

@@ -13,11 +13,11 @@ hoTools shows you what you needs to analyze what has happened.
 - Help,
 - Show last SQL Error
 
-![](images/LastSqlStringSentToEa.png)
+![](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/LastSqlStringSentToEa.png)
 
 ### Example of SQL Error
 
-![Example of an SQL error](images/SqlErrorExample.png)
+![Example of an SQL error](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/SqlErrorExample.png)
 
 ### Backgound
 
