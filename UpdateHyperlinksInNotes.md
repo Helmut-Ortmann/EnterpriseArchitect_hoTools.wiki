@@ -14,7 +14,7 @@ The Downside is: If you change the name of the target item EA don't updates the 
 
 The hoTools feature 'Udate Hyperlinks in Notes' refreshes the Hyperlinks. If someone has deleted the target of the Hyperlink hoTools updates the Hyperlink name to 'don't exists'.
 
-![Update Hyperlinks in Note](image/UpdateHyperlinksInNotes.png)
+![Update Hyperlinks in Note](images/UpdateHyperlinksInNotes.png)
 
 ### Background
 
