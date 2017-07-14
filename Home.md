@@ -93,6 +93,7 @@ Have a look. It's worth the effort!
   - [Find and execute Search](FindSearch)
   - [Set Diagram Style](DiagramGeneralStyles) / [Diagram completeness marker](DiagramNodeIncompleteLinks)
   - [Auto Generate Name/Alias](AutoNumber)
+  - [Update Hyperlinks in Notes](UpdateHyperlinksInNotes)
 - [SQL](SQL)
 - [Scripts](Scripts)
 - [Implementation](Implementation)
