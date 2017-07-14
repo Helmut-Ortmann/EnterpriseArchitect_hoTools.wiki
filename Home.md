@@ -20,12 +20,12 @@ hoTools is a graphical EA Addin to make work with EA easier. Many functions are 
 
 **Too complicated to start? Probably, configure the appearance according to your needs. [See Settings.](SettingsGeneral)**
 
-![](images/OverviewHoTools.png)
-![](images/OverviewFind.png)
-![](images/hoToolsFull.png)
+![hoTools compact](images/OverviewHoTools.png)
+![Find and Replace](images/OverviewFind.png)
+![hoTools full](images/hoToolsFull.png)
 
-![](images/OverviewSQL.png)
-![](images/OverviewScript.png)
+![hoSQL](images/OverviewSQL.png)
+![hoScript](images/OverviewScript.png)
 
 The main features are:
 
