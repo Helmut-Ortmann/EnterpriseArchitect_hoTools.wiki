@@ -1,6 +1,12 @@
 ## Menu Do
 
+![](images/MenuDo.png)
+
 hoTools supports additional useful features via the hoTools Menu entry "Do". Note that these Menu entries are dependent on your [settings/configuration](SettingsGeneral) and you may not see all.
+
+
+
+### Features
 
 | Name                                 | Description                                 |
 |--------------------------------------|---------------------------------------------|
@@ -12,13 +18,13 @@ hoTools supports additional useful features via the hoTools Menu entry "Do". Not
 | [Change Author Package (standard)](SqlToClipboard)                         | Select something on the Diagram. hoTools copies SQL and more to Cliboard                                          |
 | [Change Author (recursive)](ChangeAuthor)             | Change the Author of selected Package (content), Element(recursive) or Diagram                              |
 | [Change Author selected](ChangeAuthor)             | Change the Author of selected Package, Element or Diagram                               |
+| [Update Hyperlinks in Notes](UpdateHyperlinksInNotes) | Update Hyperlink names in Notes for Package, Diagram, Element, Attribute, Operation |
 | [Set Diagram Style](DiagramGeneralStyles)  | Set Diagram Styles for Package recursive, Package, Diagrams. Configurable via Settings.json. |
 
-### Menu Do in hoTools
 
-![](images/MenuDo.png)
 
 ### Menu Do in SQL and Script
+
 ![](images/MenuSqlDo.png)
 
 ### Configuration
