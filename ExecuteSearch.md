@@ -7,7 +7,7 @@ Type:
 - The &lt;Search Name> (EA Search, SQL Search stored in directory according to SQL Path)
   - 'Simple'
   - 'Quick Search'
-  - [see Find Search](find-search)
+  - [see Find Search](#find-search)
   - [see Configure](#configure)
 - The &lt;Search Term> as you know from EA
 - Enter or double left click in &lt;Search Term> to copy Clipboard and run Search
