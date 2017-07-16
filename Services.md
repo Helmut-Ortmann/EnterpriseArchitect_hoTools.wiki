@@ -45,7 +45,10 @@ A lot of services are to special for general usage. Therefore only the most impo
 | Check in                       | Checkin package with Version Control                              |
 | Check out                      | Checkin package with Version Control                              |
 | Check in with get latest       | It updates VC macros, usage in documentation for Version, user,.. |
-| Copy selected item name to clipboard | Select Element, Package,... Click and copy the name on Clipboard |
+| Copy selected item GUID to clipboard | Select Element, Package,... Click and hoTools copies the GUID on Clipboard |
+| Copy selected item FQ to clipboard | Select Element, Package,... Click and hoTools copies the FQ (Full Qualified Name) name on Clipboard |
+| Copy selected item GUID to clipboard | Select Element, Package,... Click and hoTools copies the GUID on Clipboard.  |
+| Copy selected item Stereotypes to clipboard | Select Element, Package,... Click and hoTools copies the Stereotypes on Clipboard.  |
 | [Create Activity for Operation](CreateActivityForOperation)  | Activity Diagram, Activity with parameters,..                     |
 | [Change Diagram Object 'Style 1'](DiagramObjectStyles) | Apply the Diagram Object Style 1 to the selected Diagram Objects/Nodes | 
 | [Change Diagram Object 'Style 2'](DiagramObjectStyles) | Apply the Diagram Object Style 2 to the selected Diagram Objects/Nodes | 
