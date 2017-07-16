@@ -59,7 +59,7 @@ users\<userName>AppData\Local\Apps\hoTools\
 | [hoModelViewsMDG.xml](hoModelViewMDG)     | MDG: Model Views (Diagram, Example to structure Searches  |
 | [hoToolsBasic.xml](MdgBasic)        | MDG: Basic Searches for hoTools                           |
 | [hoToolsCompilation.xml](MdgCompilation)  | MDG: Compilation of Searches for hoTools                  |
-| SQL.zip                 | Some of my searches you may use to see how it works       |
+| SQL.zip                 | Some of my searches you may use to see how it works. Copy the content to your defined SQL path in [Settings SQL and Scripts](SettingsSqlAndScript).       |
 
 
 #### Configuration
@@ -81,7 +81,17 @@ The files are also accessable via hoTools, Help menu.
 * %APPDATA%\Sparx Systems\EA\hoTools_SqlTemplatesAndMacros.txt (hoTools Macros and templates, after first SQL execution)
 
 
-### References
+## References
+
+- [Edit SQL Search](SqlExternalEdit)
+- [Execute Search](ExecuteSearch)
+- [Export SQL results to Excel](Export)
+- [Export csv from Clipboard to Excel](Export)
+- [Find Search](FindSearch)
+- [hoTools](hoTools)
+- [SQL](SQL)
+- [MdgBasic: Basic Searches and more](MdgBasic)
+- [MdgCompilation: Advanced Searches and more](MdgCompilation)
 - [Manage Add-Ins](http://www.sparxsystems.com/enterprise_architect_user_guide/13.0/automation/addinmanager.html)
 
 - MDG
