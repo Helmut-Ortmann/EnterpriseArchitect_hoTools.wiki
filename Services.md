@@ -113,5 +113,5 @@ If you need Services just contact me.
 - [Settings Global Keys](Settings-Global-Keys)
 - [Settings Toolbar](SettingsForToolbarsAndServices)
 - [Toolbar Buttons](Toolbar)
- 
-
+- [MdgBasic: Basic Searches and more](MdgBasic)
+- [MdgCompilation: Advanced Searches and more](MdgCompilation)

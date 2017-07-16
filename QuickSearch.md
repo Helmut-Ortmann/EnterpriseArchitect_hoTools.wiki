@@ -9,27 +9,40 @@ With 'Quick Search' you have EA Searches and hoTools [SQL](SQL) Searches at your
 - [Just type Blank](#find-search) to see all Searches. 
 
 The results you see in the EA Model Search Window, as usual.
+
+Tips:
+
+- Double Left Click in <Search Term>: Copies the Clipboard and runs the search.
+- [MdgBasic: Basic Searches and more](MdgBasic)
+- [MdgCompilation: Advanced Searches and more](MdgCompilation)
+
 ### Quick Search Field
 - Press Enter to run the default or entered Search
+- Double Left Click in <Search Term>: Copies the Clipboard and runs the search.
 
 
 ![](images/QuickSearch.png)
 
 At run time you may change the:
+
 - EA Search name
 - [SQL](SQL) Query file name ('mySql.sql') which is in the defined path (see: [Settings SQL ](SettingsSqlAndScript) )
   - mySearch.sql (see SQL Paths)
   - c:\..\..\mySearch.sql (absolute path)
 
+### Boost your Reviews
+
+Locate the GUID [Service](Services) on a Button. Click on the Button and insert the GUID in your review document by simple CTRL +V (Insert).
+
+To find the location in EA use the hoTools [Search](ExecuteSearch) 'Quick Search'. Insert the GUID from Clipboard copy it into the <Search Term>. E.g. Double Left Click does the job and shows the wanted element.
+
+Note: You find 'Quick Search' in [MdgBasic](MdgBasic) shipped with hoTools. 
+
+![Review with GUID](images/Review.png)
 ### Search Term
 - Search Term (here: 'mySearchTerm') you want to search for
   - '*','%','#WC#' as arbitrary characters (see [Wild cards](WildCards))
   - '_','?' as one single character 
-
-
-
-
-
 
 
 
@@ -80,3 +93,15 @@ You can define a default 'Search Name' for a Quick Search. You may overwrite the
 [General Settings](SettingsGeneral)
 
 ![](images/QuickSearchExample.png)
+
+## References
+
+- [Edit SQL Search](SqlExternalEdit)
+- [Execute Search](ExecuteSearch)
+- [Export SQL results to Excel](Export)
+- [Export csv from Clipboard to Excel](Export)
+- [Find Search](FindSearch)
+- [hoTools](hoTools)
+- [SQL](SQL)
+- [MdgBasic: Basic Searches and more](MdgBasic)
+- [MdgCompilation: Advanced Searches and more](MdgCompilation)

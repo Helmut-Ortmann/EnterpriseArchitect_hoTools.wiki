@@ -13,6 +13,13 @@ The results you see in the EA Model Search Window, as usual. You can Export the 
 - [Excel](Export)
 - [From csv in Clipboard to Excel](Export)
 
+
+Tips:
+
+- Double Left Click in <Search Term>: Copies the Clipboard and runs the search.
+- [MdgBasic: Basic Searches and more](MdgBasic)
+- [MdgCompilation: Advanced Searches and more](MdgCompilation)
+
 ### See the SQL Error
 
 I often ask: What have I done wrong with my SQL?
@@ -35,6 +42,15 @@ und you often see a more eloborate Error message.
 - New Scripts you may have to inventory by
   - hoTools, File, Update Searches and Scripts 
 
+### Boost your Reviews
+
+Locate the GUID [Service](Services) on a Button. Click on the Button and insert the GUID in your review document by simple CTRL +V (Insert).
+
+To find the location in EA use the hoTools [Search](ExecuteSearch) 'Quick Search'. Insert the GUID from Clipboard copy it into the <Search Term>. E.g. Double Left Click does the job and shows the wanted element.
+
+Note: You find 'Quick Search' in [MdgBasic](MdgBasic) shipped with hoTools. 
+
+![Review with GUID](images/Review.png)
 
 ### Configure
 
@@ -57,6 +73,8 @@ und you often see a more eloborate Error message.
 - [Find Search](FindSearch)
 - [hoTools](hoTools)
 - [SQL](SQL)
+- [MdgBasic: Basic Searches and more](MdgBasic)
+- [MdgCompilation: Advanced Searches and more](MdgCompilation)
 
 
 
