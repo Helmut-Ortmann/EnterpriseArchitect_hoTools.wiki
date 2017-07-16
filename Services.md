@@ -11,6 +11,7 @@ Examples are:
 
 - [Create Activity for Operation](CreateActivityForOperation)
 - [Diagram Styles](DiagramGeneralStyles)
+- Copy GUID, Name/Guard, Stereotype, FQ (Full Qualified Name) to Clipboard
 - [Favorites](Favorite)
 - [Lock/Unlock Package](Lock)
 - [Port Management](Port)
@@ -21,6 +22,16 @@ Services are features you may use by:
 
 * [10 possible Toolbar Bbuttons](Toolbar)
 * [Global Keys](GlobalKeys)
+
+### Boost your Reviews
+
+Locate the GUID Service on a Button. Click on the Button and insert the GUID in your review document by simple CTRL +V (Insert).
+
+To find the location in EA use the hoTools [Search](ExecuteSearch) 'Quick Search'. Insert the GUID from Clipboard copy it into the <Search Term>. E.g. Double Left Click does the job and shows the wanted element.
+
+Note: You find 'Quick Search' in [MdgBasic](MdgBasic) shipped with hoTools. 
+
+![Review with GUID](images/Review.png)
 
 ### Specify Service
 A service contains:
