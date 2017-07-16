@@ -3,7 +3,7 @@
 With 'Quick Search' you have EA Searches and hoTools [SQL](SQL) Searches at your finger tip:
 
 
-- [Quick Search](#quick-search) with default Search Name defined in [Configuration](#Configure) 
+- [Quick Search](#quick-search) with default Search Name defined in [Configuration](#configure) 
 - [Autocomplete](#autocomplete)Type the Search Name (Autocomplete)
 - [Fuzzy Find Search](#find-search) by typing a part of the Search Name with Blank to see all matching Searches
 - [Just type Blank](#find-search) to see all Searches. 
