@@ -30,6 +30,29 @@ hoTools contains two C# Visual Studio 2017 projects which show:
 - Two Example Shape Script methods:
   -  public string GetValueForShape(EA.Repository repository, string eaGuid, object theParams)
   -  public string GetParentProperty(EA.Repository repository, string eaGuid, object theParams)
+
+#### GetParentProperty
+
+The Shape Script print method GetParentProperty outputs the specified information of a parent Element. GetParentProperty supports the following theParams values (see implementation):
+
+- ALIAS
+- COMPLEXITY
+- ISSUE=&lt;IssueName> (visualize Reporter)
+- KEYWORDS
+- LANGUAGE
+- NAME
+- PHASE
+- RESOURCE=&lt;ResourceName> (Visualize Role)
+- RISK=&lt;RiskName>   (visualize weight)
+- RUNSTATE
+- STATUS
+- STEREOTYPE
+- TAG=&lt;TagName>
+- TEST=&lt;TestName> (visualize test result)
+- TYPE
+- VERSION
+
+
         
 
 ### Cons
