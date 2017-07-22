@@ -8,10 +8,10 @@ With EA Add-Ins you can make marvelous things. Usually you need some time to:
 
 ### Application area
 
-- Make your own Views with user interaction
+- Make your own [Views](home.md) with user interaction
 - Generate and navigate
 - Automation
-- Give Shape Scripts the extra feature
+- Give [Shape Scripts](addinshapescript) the extra feature
 - Make your arbitrary complex search 
 
 ### Cons
