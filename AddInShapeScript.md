@@ -11,13 +11,13 @@ You need something you can't express with [EA ShapeScript](http://www.sparxsyste
 
 
 1. Specify what you want to visualize
-  *  print("#ADDIN:AddInSimple, GetParentProperty, TAG=TEST#");
-1. Define a Stereotype, [see e.g. Domain specific Profiles, by Thomas Kilian](https://leanpub.com/EA-MDG-Profiles)
-1. Write your ShapeScript, [see e.g. Shape Script made easy, by Thomas Kilian](https://leanpub.com/shapescript)
-1. Develop your Add-In (usually, add a public function to an existing one)
+   print("#ADDIN:AddInSimple, GetParentProperty, TAG=TEST#");
+2. Define a Stereotype, [see e.g. Domain specific Profiles, by Thomas Kilian](https://leanpub.com/EA-MDG-Profiles)
+3. Write your ShapeScript, [see e.g. Shape Script made easy, by Thomas Kilian](https://leanpub.com/shapescript)
+4. Develop your Add-In (usually, add a public function to an existing one)
   * public string GetParentProperty(EA.Repository repository, string eaGuid, object theParams) {..}
-1. Install Add-In (you can test it in DEBUG mode first)
-1. Test, improve and give feedback
+5. Install Add-In (you can test it in DEBUG mode first)
+6. Test, improve and give feedback
 
 ### Example
 
