@@ -12,6 +12,8 @@ Start VS2017 as Administrator to ensure installation of COM *.dlls!
 
 | Projects | Description | Addin Tab |
 |--------|-------------|-----------|
+|[AddInSimple](AddIn)| Simple Add-In with Shape Script feature | no |
+|[AddInSimpleSetup](AddIn)| Simple Add-In Setup for Deployment (WIX toolset) | no |
 |hoToolsGui | MainWindow |'hoTools'|
 |hoToolsRoot| Basic class to register hoTools Addin by EA| |
 |AddinFramework| Geert Bellekens Framework, modified||
@@ -77,6 +79,8 @@ The files are also accessible via hoTools, Help menu.
 
 ## References
 
+- [Add-In](AddIn)
+- [Set Diagram Style](DiagramGeneralStyles) / [Diagram completeness marker](DiagramNodeIncompleteLinks)
 - [Hybrid Scripting](HybridScripting)
 - [Hybrid Scripting in SPARX Community](http://community.sparxsystems.com/community-resources/1065-use-c-java-for-your-vb-script)
 - [hoTools](hoTools)
