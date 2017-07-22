@@ -52,12 +52,16 @@ The Shape Script print method GetParentProperty outputs the specified informatio
 - TYPE
 - VERSION
 
+#### More
 
+If you understand how to implement & deploy an Add-In, then it's just a few lines of code. The example should give you the know-how to do it or to find someone who will make it for you.
         
 
 ### Cons
 
 To install Add-Ins the user needs local administration rights. You may look to [Non-admin installation of Add-Ins](https://exploringea.com/2016/05/26/non-admin-installation-of-addins/) to find a way around.
+
+Be aware: Excessive use of Add-In to print in Shape Scripts may decrease diagram rendering performance. 
 
 
 
