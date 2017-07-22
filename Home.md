@@ -32,7 +32,7 @@ The main features are:
 
 - [hoTools](hoTools) Assortment of one click Tools ([set LineStyle](LineStyle), [show Port](Port), [Quick Search](QuickSearch), [Diagram Styles](DiagramGeneralStyles),)
 - [Find and Replace](FindAndReplace)
-- [SQL](SQL)  SQL Workbench with advanced features (
+- [SQL](SQL)  SQL Workbench with advanced features 
   - [Macros](EaSqlMacro) like #TreeSelectedGUIDS#
   - [Templates](EaSqlTemplates) like insert 'SQL Branch Template'
 - [Scripts](Scripts)  Run a Script on SQL results
@@ -99,6 +99,7 @@ Have a look. It's worth the effort!
 - [Scripts](Scripts)
 - [Implementation](Implementation)
 - [Installation](Installation)
+- [Add-In support, ShapScript & more](addin)
 - [Hybrid Scripting](HybridScripting)
 - Settings
   * [General](SettingsGeneral)
