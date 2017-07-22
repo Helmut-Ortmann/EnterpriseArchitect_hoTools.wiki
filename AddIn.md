@@ -1,0 +1,32 @@
+## Add-Ins
+
+With EA Add-Ins you can make marvelous things. Usually you need some time to:
+
+- grasp the possibilities
+- avoid typical pitfalss
+- cope with the nuts and bolts
+
+### Application area
+
+- Make your own Views with user interaction
+- Generate and navigate
+- Automation
+- Give Shape Scripts the extra feature
+- Make your arbitrary complex search 
+
+### Cons
+
+To install Add-Ins the user needs local administration rights. You may look to [Non-admin installation of Add-Ins](https://exploringea.com/2016/05/26/non-admin-installation-of-addins/) to find a way around.
+
+
+
+
+### References
+
+- [AddInSimple: C# Example Addin with Shape Script extension](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/AddInSimple)
+- [AddinSimpleSetup: C#/WIX Example Installation Project for AddinSimple](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/AddInSimpleSetup)
+- [Tip&Tricks](tips&tricks)
+- [EA Installation Inspector V2, by Adrian](https://exploringea.com/2015/11/18/ea-installation-inspectorv2/)
+- [Non-admin installation of Add-Ins](https://exploringea.com/2016/05/26/non-admin-installation-of-addins/)
+- [Tutorial: C# Add-In in 10 minutes, by Geert Bellekens](https://bellekens.com/2011/01/29/tutorial-create-your-first-c-enterprise-architect-addin-in-10-minutes/)
+

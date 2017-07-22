@@ -53,7 +53,9 @@
    * [Edit Found Items](EditFoundItem)
 * [hoTools as COM server](ComServer)
 * [General](General) 
-  * [Tips & Tricks](tips&tricks)  
+  * [Tips & Tricks](tips&tricks) 
+  * [Add-In](addin) 
+  * [Add-In ShapeScript](addinshapescript)
 * References
  * [Auto Generate Name/Alias](AutoNumber) 
  * [Activity from Operation](CreateActivityForOperation)
