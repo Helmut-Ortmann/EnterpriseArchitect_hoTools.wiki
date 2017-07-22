@@ -15,16 +15,16 @@ Start VS2017 as Administrator to ensure installation of COM *.dlls!
 |[AddInSimple](AddIn)| Simple Add-In with Shape Script feature | no |
 |[AddInSimpleSetup](AddIn)| Simple Add-In Setup for Deployment (WIX toolset) | no |
 |hoToolsGui | MainWindow |'hoTools'|
-|hoToolsRoot| Basic class to register hoTools Addin by EA| |
-|AddinFramework| Geert Bellekens Framework, modified||
-|DuoVia.FuzzyStrings| Fuzzy Search algorithm from Duovia Inc.||
-|EaServices| Reusable services ||
+|hoToolsRoot| Basic class to register hoTools Addin by EA|no |
+|AddinFramework| Geert Bellekens Framework, modified|no|
+|DuoVia.FuzzyStrings| Fuzzy Search algorithm from Duovia Inc.|no|
+|EaServices| Reusable services |no|
 |hoFindAndReplace| Find and Replace| 'Find'|
 |[HybridScriptDll](HybridScripting) | Example how to develop an C# .dll to call from EA Script (VB,JavaScript, JScript)| no |
 |[HybridScriptExe](HybridScripting) | Example how to develop an C# .exe to call from EA Script (VB,JavaScript, JScript)| no |
 |hoSqlGui| SQL + Script | 'SQL' and 'Script'|
-|Setup| WIX project to create a Windows installer *.msi||
-|Util| Utilities||   
+|Setup| WIX project to create a Windows installer *.msi|no|
+|Util| Utilities|no|   
 
 ### Needed
 
