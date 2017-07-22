@@ -14,6 +14,9 @@ With EA Add-Ins you can make marvelous things. Usually you need some time to:
 - Give [Shape Scripts](addinshapescript) the extra feature
 - Make your arbitrary complex search 
 
+![Shape Script](images/ShapeScript.png)
+![hoTools compact](images/OverviewHoTools.png)
+
 ### Cons
 
 To install Add-Ins the user needs local administration rights. You may look to [Non-admin installation of Add-Ins](https://exploringea.com/2016/05/26/non-admin-installation-of-addins/) to find a way around.
