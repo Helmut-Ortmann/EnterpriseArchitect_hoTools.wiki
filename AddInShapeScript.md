@@ -11,6 +11,7 @@ You need something you can't express with [EA ShapeScript](http://www.sparxsyste
 
 
 1. Specify what you want to visualize
+
    print("#ADDIN:AddInSimple, GetParentProperty, TAG=TEST#");
 2. Define a Stereotype, [see e.g. Domain specific Profiles, by Thomas Kilian](https://leanpub.com/EA-MDG-Profiles)
 3. Write your ShapeScript, [see e.g. Shape Script made easy, by Thomas Kilian](https://leanpub.com/shapescript)
