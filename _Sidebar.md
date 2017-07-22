@@ -57,7 +57,8 @@
   * [Add-In](addin) 
   * [Add-In ShapeScript](addinshapescript)
 * References
- * [Add-In support, ShapScript & more](addin)
+ * [Add-In support, ShapScript & 
+ * ](addin)
  * [Auto Generate Name/Alias](AutoNumber) 
  * [Activity from Operation](CreateActivityForOperation)
  * [Add Note/Constraint](AddNoteOrConstraint)
