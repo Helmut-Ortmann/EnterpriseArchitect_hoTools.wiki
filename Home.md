@@ -37,6 +37,7 @@ The main features are:
   - [Templates](EaSqlTemplates) like insert 'SQL Branch Template'
 - [Scripts](Scripts)  Run a Script on SQL results
 - [Hybrid Scripting](HybridScripting)
+- [Add-In support, ShapScript & more](addin)
 - [Overview](Overview)  Overview with all features
 
 
