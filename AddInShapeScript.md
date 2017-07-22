@@ -1,6 +1,6 @@
 ## Add-In: Shape Script
 
-![](images/shapescript.png)
+![](images/ShapeScript.png)
 
 You need something you can't express with [EA ShapeScript](http://www.sparxsystems.com/enterprise_architect_user_guide/10/extending_uml_models/shape_editor_2.html) language. Add-Ins give you the power to almost visualize everything. The things you have to consider:
 
