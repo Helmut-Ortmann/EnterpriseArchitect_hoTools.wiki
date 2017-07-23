@@ -15,7 +15,8 @@ The AddIn Search works the same way as other EA Searches. An easy way is:
 
 1. Specify what you want to search for
 
-   It's a good idea to specify the first two Columns as guid with the name 'CLASSGUID' and object_type with the name 'CLASSTYPE'
+   It's a good idea to specify the first two columns as guid with the name 'CLASSGUID' and object_type with the name 'CLASSTYPE'
+   [See **The GUID and Type**](http://sparxsystems.com/enterprise_architect_user_guide/13.5/model_navigation/creating_filters.html)
 2. Define the signature of your method
 
    public object AddInSearchSample(EA.Repository repository, string searchText, out string xmlResults)
