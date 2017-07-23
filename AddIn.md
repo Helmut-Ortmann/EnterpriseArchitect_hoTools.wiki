@@ -12,7 +12,7 @@ With EA Add-Ins you can make marvelous things. Usually you need some time to:
 - Generate and navigate
 - Automation
 - Give [Shape Scripts](addinshapescript) the extra feature
-- Make your arbitrary complex search 
+- Make your arbitrary complex [Model Search](AddInModelSearch) 
 
 ![Shape Script](images/ShapeScript.png)
 ![hoTools compact](images/OverviewHoTools.png)
