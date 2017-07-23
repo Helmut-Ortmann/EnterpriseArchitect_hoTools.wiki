@@ -4,18 +4,33 @@
 
 Sometimes it's useful to define complex searches with a so called [Add-In Search](file:///C:/Program%20Files%20(x86)/Sparx%20Systems/User%20Guide/model_navigation/creating_filters.html). If you have an Add-In ready to insert a function and to deploy it's an easy task.
 
-The AddIn Search works the same way as other EA Searches. An easy way is:
+The AddIn Search works the same way as other EA Searches. A simple way is:
 
 - Store Information in a DataTable
-- Run LINQ for the DataTable Selects, Order and Filter rows of the table
+- Run LINQ for the DataTable Selects, Order, and Filter rows of the table
 - Generate xml from LINQ result/enumeration (standard method: 'MakeXml')
+
+### LINQ
+
+LINQ is a powerful query tool in .NET. Using LINQ you only have to write the found data in one or more data tables. With LINQ you can:
+
+- Filter
+- Order
+- JOIN 
+- GROUP
+- Aggregate
+- and a lot more
+
+After querying the data just write '**xmlResult = MakeXml(dt, rows);**' and you are done. 
+
+The simple query make with EA Query or SQL. For the complex queries concider Add-In Model Search with LINQ.
 
 ### Steps
 
 
 1. Specify what you want to search for
 
-   It's a good idea to specify the first two columns as guid with the name 'CLASSGUID' and object_type with the name 'CLASSTYPE'
+   It's a good idea to define the first two columns as guid with the name 'CLASSGUID' and object_type with the name 'CLASSTYPE'
    [See **The GUID and Type**](http://sparxsystems.com/enterprise_architect_user_guide/13.5/model_navigation/creating_filters.html)
 2. Define the signature of your method
 
@@ -50,7 +65,13 @@ The AddIn Search works the same way as other EA Searches. An easy way is:
           return "ok";
     }
 
+### Support
 
+AddInSimple has a function:
+
+- private string MakeXml(dt, rows ) {}
+
+MakeXml makes an EA-xml from a LINQ Enumeration and a DataTable. Have a look in the example. 
 
 
 
