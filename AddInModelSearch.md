@@ -4,7 +4,11 @@
 
 Sometimes it's useful to define complex searches with a so called [Add-In Search](file:///C:/Program%20Files%20(x86)/Sparx%20Systems/User%20Guide/model_navigation/creating_filters.html). If you have an Add-In ready to insert a function and to deploy it's an easy task.
 
-The AddIn Search works the same way as other EA Searcher.
+The AddIn Search works the same way as other EA Searches. An easy way is:
+
+- Store Information in a DataTable
+- Run LINQ for the DataTable Selects, Order and Filter rows of the table
+- Generate xml from LINQ result/enumeration (standard method: 'MakeXml')
 
 ### Steps
 
@@ -12,7 +16,6 @@ The AddIn Search works the same way as other EA Searcher.
 1. Specify what you want to search for
 
    It's a good idea to specify the first two Columns as guid with the name 'CLASSGUID' and object_type with the name 'CLASSTYPE'
-
 2. Define the signature of your method
 
    public object AddInSearchSample(EA.Repository repository, string searchText, out string xmlResults)
@@ -37,8 +40,12 @@ The AddIn Search works the same way as other EA Searcher.
     {
           // 1. Collect data into a data table
           DataTable dt = SetTable();
-          // 2. Order, Filter, Join, Format to XML
-          xmlResults = QueryAndMakeXml(dt);
+          // 2. LINQ: Order, Filter, Join, 
+          OrderedEnumerableRowCollection<DataRow> rows = from row in dt.AsEnumerable()
+                orderby row.Field<string>("Name") descending
+                select row;
+          // 3. Make xml (standard method provided by AddInSimple)
+          xmlResults = MakeXml(dt, rows );
           return "ok";
     }
 
