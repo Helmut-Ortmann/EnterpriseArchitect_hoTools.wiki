@@ -33,7 +33,7 @@ The simple query make with EA Query or SQL. For the complex queries concider Add
 ### cons
 
 - Often EA Standard Query or SQL is easier
-- Might be slow is searching a lot in the model (you may mitigate this additional using of SQL)
+- Might be slow is searching a lot in the model (you may mitigate this by additional using SQL)
 
 ### Steps
 
