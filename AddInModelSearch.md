@@ -10,6 +10,8 @@ The AddIn Search works the same way as other EA Searches. A simple way is:
 - Run LINQ for the DataTable Selects, Order, and Filter rows of the table
 - Generate xml from LINQ result/enumeration (standard method: 'MakeXml')
 
+With hoTools you can export the results to [Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export).
+
 ### LINQ
 
 LINQ is a powerful query tool in .NET. Using LINQ you only have to write the found data in one or more data tables. With LINQ you can:
@@ -97,6 +99,7 @@ I've found, bought, and appreciated the following books
 
 ### References
 
+- [Excel Export](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
 - [EA Forum entry to show the principles](http://www.sparxsystems.com/cgi-bin/yabb/YaBB.cgi?num=1326759082/1#1)
 - [AddInSimple: C# Example Addin with Shape Script extension](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/AddInSimple)
 - [AddinSimpleSetup: C#/WIX Example Installation Project for AddinSimple](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/AddInSimpleSetup)
