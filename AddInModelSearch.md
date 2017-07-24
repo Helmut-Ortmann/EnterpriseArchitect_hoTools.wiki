@@ -25,6 +25,16 @@ After querying the data just write '**xmlResult = MakeXml(dt, rows);**' and you 
 
 The simple query make with EA Query or SQL. For the complex queries concider Add-In Model Search with LINQ.
 
+### pros
+
+- Complex Model Searches
+- You may combine SQL and Add-In Searches (performant and complex)
+
+### cons
+
+- Often EA Standard Query or SQL is easier
+- Might be slow is searching a lot in the model (you may mitigate this additional using of SQL)
+
 ### Steps
 
 
