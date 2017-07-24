@@ -14,7 +14,7 @@ With hoTools you can export the results to [Excel](https://github.com/Helmut-Ort
 
 ### LINQ
 
-LINQ is a powerful query tool in .NET. Using LINQ you only have to write the found data in one or more data tables. With LINQ you can:
+LINQ is a powerful query tool in .NET. Using LINQ you only have to write the found data in a data tables. With LINQ you can:
 
 - Filter
 - Order
