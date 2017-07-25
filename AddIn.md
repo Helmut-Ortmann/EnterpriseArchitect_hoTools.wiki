@@ -34,3 +34,11 @@ To install Add-Ins the user needs local administration rights. You may look to [
 - [Non-admin installation of Add-Ins, by Adrian](https://exploringea.com/2016/05/26/non-admin-installation-of-addins/)
 - [Tutorial: C# Add-In in 10 minutes, by Geert Bellekens](https://bellekens.com/2011/01/29/tutorial-create-your-first-c-enterprise-architect-addin-in-10-minutes/)
 
+#### Books
+
+- [Fifty Enterprise Architect tricks, by Peter Doomen](https://leanpub.com/entarch)
+- [Scripting Enterprise Architect, by Thomas Kilian](https://leanpub.com/ScriptingEA)
+- [Inside Enterprise Architect, by Thomas Kilian](https://leanpub.com/InsideEA)
+- [Shape Script made easy, by Thomas Kilian](https://leanpub.com/shapescript)
+- [Domain Specific Profiles, by Thomas Kilian](https://leanpub.com/EA-MDG-Profiles)
+

@@ -81,7 +81,7 @@ The files are also accessable via hoTools, Help menu.
 * %APPDATA%\Sparx Systems\EA\hoTools_SqlTemplatesAndMacros.txt (hoTools Macros and templates, after first SQL execution)
 
 
-## References
+### References
 
 - [Edit SQL Search](SqlExternalEdit)
 - [Execute Search](ExecuteSearch)
@@ -97,3 +97,12 @@ The files are also accessable via hoTools, Help menu.
 - MDG
   - [SPARX: Import MDG Technology to Model](http://sparxsystems.com/enterprise_architect_user_guide/13.0/modeling_tools/importmdgtechnologies.html)
   - [SPARX: Manage MDG Technologies](http://sparxsystems.com/enterprise_architect_user_guide/13.0/modeling_tools/manage_mdg_technologies.html)
+
+
+#### Books
+
+- [Fifty Enterprise Architect tricks, by Peter Doomen](https://leanpub.com/entarch)
+- [Scripting Enterprise Architect, by Thomas Kilian](https://leanpub.com/ScriptingEA)
+- [Inside Enterprise Architect, by Thomas Kilian](https://leanpub.com/InsideEA)
+- [Shape Script made easy, by Thomas Kilian](https://leanpub.com/shapescript)
+- [Domain Specific Profiles, by Thomas Kilian](https://leanpub.com/EA-MDG-Profiles)

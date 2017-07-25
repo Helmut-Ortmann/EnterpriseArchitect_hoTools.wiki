@@ -112,7 +112,7 @@ Best integration offers implementing C# Scripting as an EA Addin. But it's more 
 Of course, there are other possible good solutions!
 
 
-## References
+### References
 
 - [SPARX Community: Hybrid Scripting with C# for VB Script](http://community.sparxsystems.com/community-resources/1065-use-c-java-for-your-vb-script)
 - [SPARX Webinar Hybrid Scripting](http://www.sparxsystems.com/resources/webinar/release/ea13/videos/hybrid-scripting.html)
@@ -120,3 +120,12 @@ Of course, there are other possible good solutions!
 - [RunCommand.vbs, the wrapper to call C#/Java](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/HybridScriptingExe/vb)
 - [HybridScripting for *.exe (C#, vbscript JAVA+C#)](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/HybridScriptingExe)
 - [HybridScripting for *.dll (C#)](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/HybridScriptingDll)
+
+
+#### Books
+
+- [Fifty Enterprise Architect tricks, by Peter Doomen](https://leanpub.com/entarch)
+- [Scripting Enterprise Architect, by Thomas Kilian](https://leanpub.com/ScriptingEA)
+- [Inside Enterprise Architect, by Thomas Kilian](https://leanpub.com/InsideEA)
+- [Shape Script made easy, by Thomas Kilian](https://leanpub.com/shapescript)
+- [Domain Specific Profiles, by Thomas Kilian](https://leanpub.com/EA-MDG-Profiles)

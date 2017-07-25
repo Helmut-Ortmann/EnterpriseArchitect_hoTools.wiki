@@ -77,7 +77,7 @@ The files are also accessible via hoTools, Help menu.
 * %APPDATA%\Sparx Systems\EA\hoTools_LastSql.txt (The SQL string send to database)
 * %APPDATA%\Sparx Systems\EA\hoTools_SqlTemplatesAndMacros.txt (hoTools Macros and templates, after first SQL execution)
 
-## References
+### References
 
 - [Add-In](AddIn)
 - [Set Diagram Style](DiagramGeneralStyles) / [Diagram completeness marker](DiagramNodeIncompleteLinks)
@@ -93,3 +93,12 @@ The files are also accessible via hoTools, Help menu.
   * [Global Keys](Settings-Global-Keys)
   * [SQL + Script ](SettingsSqlAndScript)
 - [Set Diagram Style](DiagramGeneralStyles) 
+
+
+#### Books
+
+- [Fifty Enterprise Architect tricks, by Peter Doomen](https://leanpub.com/entarch)
+- [Scripting Enterprise Architect, by Thomas Kilian](https://leanpub.com/ScriptingEA)
+- [Inside Enterprise Architect, by Thomas Kilian](https://leanpub.com/InsideEA)
+- [Shape Script made easy, by Thomas Kilian](https://leanpub.com/shapescript)
+- [Domain Specific Profiles, by Thomas Kilian](https://leanpub.com/EA-MDG-Profiles)
