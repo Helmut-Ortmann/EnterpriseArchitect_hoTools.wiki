@@ -3,7 +3,7 @@
 
 You find standard SQL somehow old, limited, difficult to learn and a lot of dialects? Then give LINQ to SQL a try. You have two possibilities:
 
-- [LINPad](https://www.linqpad.net/#db) as an interactive query and debugging tool
+- [LINPad](https://www.linqpad.net/#db) as an interactive query and debugging tool, database independent, C#, F#, VB
 - Develop your [Add-Ins](AddIn) with LINQ to SQL (C#, F#, VB)
 
 to get the most out of your EA. The best: All the solutions are database independent.
