@@ -66,7 +66,7 @@ You find two examples to tinker with in [AddInSimple](Implementation). In essenc
 - Output DataTable to EA Model Search 
 - Enjoy
 
-### The results
+#### The results
 
 Try it with [AddInSimple](AddIn) and the Example Database.
 
@@ -74,7 +74,7 @@ Try it with [AddInSimple](AddIn) and the Example Database.
 ![](images/LinqToSqlExample3.png)
 
 
-### Control code
+#### Control code
 
                 // Advanced LINQ to SQL example
                 case MenuShowRunLinq2DbAdvanced:
@@ -93,7 +93,7 @@ Try it with [AddInSimple](AddIn) and the Example Database.
                     repository.RunModelSearch("", "", "", xml);
                     break; 
 
-### Query code
+#### Query code
 
 - Query "countObjectTypes" for number of objects
 - Query "q" for all object_types, grouped with some results for each object_type
@@ -158,7 +158,28 @@ Try it with [AddInSimple](AddIn) and the Example Database.
         }
       }
 
-## References
+#### Useful hoTools functions
+
+| Signature                                              | Description                               |
+|--------------------------------------------------------|-------------------------------------------|
+| string = GetConnectionString(repository, out provider) | Get provider and connection string from EA|
+| xml = Util.MakeXml(dt, rowsAdvanced)                   | Get EA XML from DataTable and the query rowsAdvanced |
+
+#### Get rowsAdvanced
+
+                    // Make EA xml from DataTable
+                    OrderedEnumerableRowCollection<DataRow> rowsAdvanced = from row in dt.AsEnumerable()
+                        orderby row.Field<string>(dt.Columns[0].Caption)
+                        select row;
+                    // Convert query into xml
+                    xml = Util.MakeXml(dt, rowsAdvanced);
+                    // Output to EA
+                    repository.RunModelSearch("", "", "", xml);
+
+You find everything in hoTools Project AddInSimple!
+
+
+### References
 
 - [AddInSimple](AddIn) to show the basics
 - [LINQPad for SQL](https://www.linqpad.net/#db)
