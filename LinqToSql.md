@@ -1,10 +1,10 @@
 ## LINQ to SQL
 
 
-You find standard SQL somehow old, limited, difficult to learn and a lot of dialects. Then give LINQ to SQL a try. You have two possibilities:
+You find standard SQL somehow old, limited, difficult to learn and a lot of dialects? Then give LINQ to SQL a try. You have two possibilities:
 
 - [LINPad](https://www.linqpad.net/#db) as an interactive query and debugging tool
-- Develop your Add-Ins with LINQ to SQL (C#, F#, VB)
+- Develop your [Add-Ins](AddIn) with LINQ to SQL (C#, F#, VB)
 
 to get the most out of your EA. The best: All the solutions are database independent.
 
@@ -49,7 +49,7 @@ You can:
 - Same query independent of Database (all EA Databases supported)
 - [LINPad](https://www.linqpad.net/#db) as an interactive query and debugging tool
 - Interactive develop, debug and see your valuable EA data on the spot
-- Use it in your Add-In (hoTools use LINQ to SQL, AddInSimple has to examples)
+- Use it in your [Add-In](AddIn) (hoTools use LINQ to SQL, [AddInSimple](AddIn#AddInSimple) has to examples)
  
 ### Summary
 
