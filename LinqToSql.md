@@ -58,6 +58,13 @@ Just for fun: Try it with SQL.
 - [LINPad](https://www.linqpad.net/#db) as an interactive query and debugging tool
 - Interactive develop, debug and see your valuable EA data on the spot
 - Use it in your [Add-In](AddIn) (hoTools use LINQ to SQL, [AddInSimple](AddIn#AddInSimple) has to examples)
+
+### Steps with LINQPad
+
+- Create a new connection to your EA Database
+- Assign this connection to the query at hand
+
+![LINQPad Connections](LinqPadConnections)
  
 ### Summary
 
