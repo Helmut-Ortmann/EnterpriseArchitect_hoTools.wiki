@@ -17,6 +17,8 @@ Get the count of your Requirement types and a bit more... Try to implement it in
 
 ![](images/LinqToSqlExample1.png)
 
+You can export the [LINPad](https://www.linqpad.net/#db) results to [Excel](export-to-excel),
+
 ### The LINQPad Query
 
     // Requirement summary:
