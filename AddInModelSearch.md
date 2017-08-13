@@ -110,5 +110,6 @@ I've found, bought, and appreciated the following books
 - [Tutorial: C# Add-In in 10 minutes, by Geert Bellekens](https://bellekens.com/2011/01/29/tutorial-create-your-first-c-enterprise-architect-addin-in-10-minutes/)
 - [Shape Script made easy, by Thomas Kilian](https://leanpub.com/shapescript)
 - [Domain specific Profiles, by Thomas Kilian](https://leanpub.com/EA-MDG-Profiles)
+- [Implementation](Implementation#Structure)
 
 

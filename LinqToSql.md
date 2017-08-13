@@ -16,7 +16,7 @@ Get the count of your Requirement types and a bit more... Try to implement it in
 
 ![](images/LinqToSqlExample1.png)
 
-### The Query
+### The LINQPad Query
 
     // Requirement summary:
     // - Type
@@ -57,7 +57,106 @@ LINQ to SQL is the solution for complex queries. As
 - interactive query tool [LINPad](https://www.linqpad.net/#db)
 - in your [Add-In](AddIn) to easily handle complex queries database independent.
 
+### Add-In with LINQ to SQL
 
+You find two examples to tinker with in [AddInSimple](Implementation). In essence:
+
+- Determine Database and connection string
+- Run LINQ query to DataTable
+- Output DataTable to EA Model Search 
+- Enjoy
+
+### The results
+
+Try it with AddInSimple and the Example Database.
+
+![](images/LinqToSqlExample2)
+![](images/LinqToSqlExample3)
+
+
+### Control code
+
+                // Advanced LINQ to SQL example
+                case MenuShowRunLinq2DbAdvanced:
+                    // get connection string of repository
+                    connectionString = LinqUtil.GetConnectionString(repository, out provider);
+
+                    // Run LINQ query to dataTable
+                    dt = LinqUtil.RunLinq2DbAdvanced(provider, connectionString);
+                    // Make EA xml
+                    OrderedEnumerableRowCollection<DataRow> rowsAdvanced = from row in dt.AsEnumerable()
+                        orderby row.Field<string>(dt.Columns[0].Caption)
+                        select row;
+                    xml = Util.MakeXml(dt, rowsAdvanced);
+
+                    // Output to EA
+                    repository.RunModelSearch("", "", "", xml);
+                    break; 
+
+### Query code
+
+- Query "countObjectTypes" for number of objects
+- Query "q" for all object_types, grouped with some results for each object_type
+- Query countReq for number of requirements
+- Query "q1" for all requireents, grouped by stereotype with some results for each requirement type
+- var sum = q.Concat(q1); // combine the two queries
+- // return as table to easily convert to EA xml by xml = Util.MakeXml(dt, rowsAdvanced);
+- return sum.ToDataTable(); 
+
+    public static DataTable RunLinq2DbAdvanced(IDataProvider provider, string connectionString)
+    {
+        using (var db = new DataModels.EaDataModel(provider, connectionString))
+        {
+            // Total amount of Object_Types
+            var countObjectTypes = db.t_object.Count();
+
+            // All object_types summary:
+            // - Type
+            // - Count
+            // - Percentage
+            // - Total count of object_types
+            var q =
+            (from c in db.t_object.AsEnumerable()
+                group c by c.Object_Type into g
+                orderby g.Key
+
+                select new
+                {
+                    Type = $"{g.Key}",
+                    Prozent = $"{ (float)g.Count() * 100 / countObjectTypes:00.00}%",
+                    Count = g.Count(),
+                    Total = countObjectTypes
+                });
+
+
+            // Requirement summary:
+            // - Type
+            // - Count
+            // - Percentage
+            // - Total count of requirements
+            var countReq = db.t_object.Where(e => e.Object_Type == "Requirement").Count();
+            var q1 =
+            (from c in db.t_object.AsEnumerable()
+                where c.Object_Type == "Requirement"
+                group c by c.Stereotype into g
+                orderby g.Key
+
+                select new
+                {
+                    Type = $"Req:<<{g.Key}>>",
+                    Prozent = $"{ (float)g.Count() * 100 / countReq:00.00}%",
+                    Count = g.Count(),
+                    Total = countReq
+                });
+
+            // Concatenate Object Types with Requirement Types
+            var sum = q.Concat(q1);
+
+            // return as DataTable
+            return sum.ToDataTable();
+
+        }
+    }
 
 ## References
 
