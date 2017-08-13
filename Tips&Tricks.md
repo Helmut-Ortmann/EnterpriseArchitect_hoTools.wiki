@@ -8,8 +8,14 @@ There are lot more great references and people who share their knowledge. Thanks
 
 ### Tips
 
+#### Basic
+
 - Review, use GUID to identify an EA item
 - Use Glossary
+
+### Advanced
+
+- LINQPad for SQL and C# development (powerfull for power user)
 
 ### Addins
 
