@@ -14,7 +14,7 @@ to get the most out of your EA. The best: All the solutions are database indepen
 
 Get the count of your Requirement types and a bit more... Try to implement it in SQL. 
 
-![](images\LinqToSqlExample1.png)
+![](images/LinqToSqlExample1.png)
 
 ### The Query
 
