@@ -11,7 +11,7 @@ Get the most of your EA Model.
 The best: All the solutions are database independent, and you can explore them in hoTool, Project AddInSimple.
 
 
-### Example
+### Example LINQPad
 
 Get the count of your Requirement types and a bit more... Try to implement it in SQL. 
 
