@@ -68,10 +68,10 @@ You find two examples to tinker with in [AddInSimple](Implementation). In essenc
 
 ### The results
 
-Try it with AddInSimple and the Example Database.
+Try it with [AddInSimple](AddIn) and the Example Database.
 
-![](images/LinqToSqlExample2)
-![](images/LinqToSqlExample3)
+![](images/LinqToSqlExample2.png)
+![](images/LinqToSqlExample3.png)
 
 
 ### Control code
@@ -103,8 +103,8 @@ Try it with AddInSimple and the Example Database.
 - // return as table to easily convert to EA xml by xml = Util.MakeXml(dt, rowsAdvanced);
 - return sum.ToDataTable(); 
 
-    public static DataTable RunLinq2DbAdvanced(IDataProvider provider, string connectionString)
-    {
+       public static DataTable RunLinq2DbAdvanced(IDataProvider provider, string connectionString)
+       {
         using (var db = new DataModels.EaDataModel(provider, connectionString))
         {
             // Total amount of Object_Types
@@ -156,7 +156,7 @@ Try it with AddInSimple and the Example Database.
             return sum.ToDataTable();
 
         }
-    }
+      }
 
 ## References
 
