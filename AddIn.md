@@ -33,6 +33,13 @@ AddiÍnSimple is based on [Geert Bellekens Tutorial Your First AddIn in 10 Minut
 
 To install Add-Ins the user needs local administration rights. You may look to [Non-admin installation of Add-Ins](https://exploringea.com/2016/05/26/non-admin-installation-of-addins/) to find a way around.
 
+### Tips
+
+I use
+
+- [LINQPad](https://www.linqpad.net/) to test code and make quick queries in EA (C#, F#, VB)
+- [LinqToSql](LinqToSql) to develop complex and database independent queries
+
 
 
 

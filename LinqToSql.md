@@ -41,7 +41,6 @@ Get the count of your Requirement types and a bit more... Try to implement it in
 
 ### Look inside
 
-You can:
 - Write queries database independent
 - Combine queries like "query", "countReq",..
 - Arbitrary complex queries without the limitations of SQL and the different dialects
@@ -56,7 +55,7 @@ You can:
 LINQ to SQL is the solution for complex queries. As 
 
 - interactive query tool [LINPad](https://www.linqpad.net/#db)
-- in your Add-In to easily handle complex queries database independent.
+- in your [Add-In](AddIn) to easily handle complex queries database independent.
 
 
 
@@ -66,6 +65,7 @@ LINQ to SQL is the solution for complex queries. As
 - [LINQPad for SQL](https://www.linqpad.net/#db)
 - [LINQ to SQL driver](https://github.com/linq2db/linq2db/wiki)
 - [Tips&Tricks](Tips&Tricks)
+- [Implementation](Implementation#Structure)
 
 
 

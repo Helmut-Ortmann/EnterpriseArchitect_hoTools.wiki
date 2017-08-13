@@ -10,9 +10,11 @@ Start VS2017 as Administrator to ensure installation of COM *.dlls!
 
 ![](images/DependenciesGraph.png)
 
+### Projects
+
 | Projects | Description | Addin Tab |
 |--------|-------------|-----------|
-|[AddInSimple](AddIn)| Simple Add-In with Shape Script feature | no |
+|[AddInSimple](AddIn)| Simple Add-In with [Shape Script feature](addinshapescript), [LINQ to SQL](LinqToSql), [Add-In Search](AddInModelSearch) | no |
 |[AddInSimpleSetup](AddIn)| Simple Add-In Setup for Deployment (WIX toolset) | no |
 |hoToolsGui | MainWindow |'hoTools'|
 |hoToolsRoot| Basic class to register hoTools Addin by EA|no |
@@ -20,6 +22,7 @@ Start VS2017 as Administrator to ensure installation of COM *.dlls!
 |DuoVia.FuzzyStrings| Fuzzy Search algorithm from Duovia Inc.|no|
 |EaServices| Reusable services |no|
 |hoFindAndReplace| Find and Replace| 'Find'|
+|[hoLinqToSql](LinqToSql)| Drivers and utilities to use and write LINQ to SQL queries| no|
 |[HybridScriptDll](HybridScripting) | Example how to develop an C# .dll to call from EA Script (VB,JavaScript, JScript)| no |
 |[HybridScriptExe](HybridScripting) | Example how to develop an C# .exe to call from EA Script (VB,JavaScript, JScript)| no |
 |hoSqlGui| SQL + Script | 'SQL' and 'Script'|
@@ -38,6 +41,7 @@ I use NuGet packages. To build the *.msi with WIX Setup Project I use paths to t
 | Json.NET                  | Newtonsoft.Json.10        | JSON framework for .NET              |Newtonsoft.Json.dll|
 | KBCsv                     | KBCsv.5.0.0               | CSV import                           |KBCsv.dll       |
 | KBCsv.Extension.Data      | KBCsv.Extension.Data.5.0.0| CSV import Extensions                |KBCsv.Extensions.Data.dll       |
+| linq2db, linq2dbAccess,linq2dbMySql, linq2dbPostgreSQL, linq2dbSqlServer, linq2dbSybase, linq2db.t4models                    |                           | Core+DataProviders for LINQ to SQL   | linq2db.dll, MySql.Data.dll, Microsoft.SqlServer.Types.dll, Oracle.ManagedDataAccess.dll, Npgsql.dll, Sybase.AdoNet2.AseClient.dll, sybdrvado20.dll  |
 | WIX TOOLSET               | no                        | To create Windows installer package  |no       |
 
 
