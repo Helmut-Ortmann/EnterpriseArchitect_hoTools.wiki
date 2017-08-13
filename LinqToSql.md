@@ -176,7 +176,7 @@ Try it with [AddInSimple](AddIn) and the Example Database.
                     // Output to EA
                     repository.RunModelSearch("", "", "", xml);
 
-You find everything in hoTools Project AddInSimple!
+You find everything in hoTools Project AddInSimple! Search for "case MenuShowRunLinq2DbAdvanced:".
 
 
 ### References
