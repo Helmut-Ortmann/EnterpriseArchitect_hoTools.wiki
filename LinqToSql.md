@@ -6,8 +6,9 @@ You find standard SQL somehow old, limited, difficult to learn and a lot of dial
 - [LINPad](https://www.linqpad.net/#db) as an interactive query and debugging tool, database independent, C#, F#, VB
 - Develop your [Add-Ins](AddIn) with LINQ to SQL (C#, F#, VB), [see example](LinqToSql#add-in-with-linq-to-sql)
 
-to get the most out of your EA. The best: All the solutions are database independent.
+Get the most of your EA Model. 
 
+The best: All the solutions are database independent, and you can explore them in hoTool, Project AddInSimple.
 
 
 ### Example
