@@ -1,10 +1,22 @@
 ## Add-Ins
 
-With EA Add-Ins you can make marvelous things. Usually you need some time to:
+With EA Add-Ins you can make marvelous things. Usually, you need some time to:
 
 - grasp the possibilities
-- avoid typical pitfalss
+- avoid typical pitfalls
 - cope with the nuts and bolts
+
+### AddInSimple
+
+AddInSimple is part of hoTools and shows basic features to develop your Add-Ins with:
+
+- Structure of a simple Add-In
+- Use [LINQ to SQL](LinqToSql) to get almost everything from EA
+- Example to visualize information with [Shape Scripts](addinshapescript) and Add-In extensions
+- Example of an [Add-In Search](AddInModelSearch)
+- See how to distribute your Add-In with the WIX Toolset.
+
+AddiÍnSimple is based on [Geert Bellekens Tutorial Your First AddIn in 10 Minutes](https://bellekens.com/2011/01/29/tutorial-create-your-first-c-enterprise-architect-addin-in-10-minutes/)
 
 ### Application area
 

@@ -15,7 +15,8 @@ There are lot more great references and people who share their knowledge. Thanks
 
 ### Advanced
 
-- LINQPad for SQL and C# development (powerfull for power user)
+- [LINQ to SQL](LinqToSql), the powerful environment for your Add-In in C#, VB, F# ((Database independent)
+- [LINQPad](https://www.linqpad.net/#db) to interactive develop and test your EA query (Database independent)
 
 ### Addins
 

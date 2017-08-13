@@ -87,6 +87,8 @@ Have a look. It's worth the effort!
 
 ## References
 
+- [Add-In Development](AddIn)
+- [Tips&Tricks](Tips&Tricks)
 - [hoTools](hoTools)
   - [Global Keys](GlobalKeys)
   - [Toolbar](Toolbar)
@@ -95,6 +97,7 @@ Have a look. It's worth the effort!
   - [Set Diagram Style](DiagramGeneralStyles) / [Diagram completeness marker](DiagramNodeIncompleteLinks)
   - [Auto Generate Name/Alias](AutoNumber)
   - [Update Hyperlinks in Notes](UpdateHyperlinksInNotes)
+- [LINQ to SQL](LinqToSql), Powerful!
 - [SQL](SQL)
 - [Scripts](Scripts)
 - [Implementation](Implementation)

@@ -52,7 +52,10 @@ You decide what you see and what you don't see. Configuration makes it possible!
 
 ### References
 
+- [Add-In](AddIn), unleash the power of Add-Ins
+- [Tips&Tricks](Tips&Tricks)
 - [Hybrid Scripting](HybridScripting)
+- [LINQ to SQL](LinqToSql), Powerful!
 
 #### hoTools
 

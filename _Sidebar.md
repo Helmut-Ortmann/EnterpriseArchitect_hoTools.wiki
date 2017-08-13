@@ -57,7 +57,9 @@
   * [Add-In](addin) 
   * [Add-In ShapeScript](addinshapescript)
 * References
+ * [AddIn]Develop Add-In 
  * [Add-In support, Shape Script](addin)
+ * [AddInSimple](AddIn)
  * [Auto Generate Name/Alias](AutoNumber) 
  * [Activity from Operation](CreateActivityForOperation)
  * [Add Note/Constraint](AddNoteOrConstraint)
@@ -90,6 +92,7 @@
  * [Show Folder](ShowFile)
  * [Show Specifications](ShowSpecification)
  * [Sort Features](SortFeature)
+ * [SQL to LINQ](SqlToLinq)
  * [SQL](SQL)
     * [External Editor](sqlExternalEdit)
     * [Export to Excel](Export)    
