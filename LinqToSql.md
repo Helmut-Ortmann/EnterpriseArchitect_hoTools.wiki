@@ -40,6 +40,12 @@ Get the count of your Requirement types and a bit more... Try to implement it in
                              });
     query.Dump("EAExample JET, SqlServer, MySQL,..");
 
+Just for fun: Try it with SQL.
+
+### Export to Excel
+
+![Export to Excel](images/LinqToSqlExportToExcel.png)
+
 ### Look inside
 
 - Write queries database independent
