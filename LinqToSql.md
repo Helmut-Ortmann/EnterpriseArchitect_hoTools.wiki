@@ -19,7 +19,7 @@ Get the count of your Requirement types and a bit more... Try to implement it in
 
 You can export the [LINPad](https://www.linqpad.net/#db) results to [Excel](export-to-excel),
 
-### The LINQPad Query
+#### The LINQPad Query
 
     // Requirement summary:
     // - Type
@@ -44,11 +44,11 @@ You can export the [LINPad](https://www.linqpad.net/#db) results to [Excel](expo
 
 Just for fun: Try it with SQL.
 
-### Export to Excel
+#### Export to Excel
 
 ![Export to Excel](images/LinqToSqlExportToExcel.png)
 
-### Look inside
+#### Look inside
 
 - Write queries database independent
 - Combine queries like "query", "countReq",..
@@ -59,12 +59,12 @@ Just for fun: Try it with SQL.
 - Interactive develop, debug and see your valuable EA data on the spot
 - Use it in your [Add-In](AddIn) (hoTools use LINQ to SQL, [AddInSimple](AddIn#AddInSimple) has to examples)
 
-### Steps with LINQPad
+#### Steps with LINQPad
 
 - Create a new connection to your EA Database
 - Assign this connection to the query at hand
 
-![LINQPad Connections](LinqPadConnections)
+![LINQPad Connections](images/LinqPadConnection.png)
  
 ### Summary
 
