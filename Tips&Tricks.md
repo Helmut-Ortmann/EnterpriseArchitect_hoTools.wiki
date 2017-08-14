@@ -27,17 +27,35 @@ My ways are: Use a good example, run it, change it. For me a great help was:
 - [EA Installation Inspector V2, by Adrian](https://exploringea.com/2015/11/18/ea-installation-inspectorv2/)
 - [Non-admin installation of Add-Ins](https://exploringea.com/2016/05/26/non-admin-installation-of-addins/)
 - [Tutorial: C# Add-In in 10 minutes, by Geert Bellekens](https://bellekens.com/2011/01/29/tutorial-create-your-first-c-enterprise-architect-addin-in-10-minutes/)
+- Do everything once more, step by step (boring, I know, but sometimes it helps)
+  - Build all 
+  - Update the product version (+1) in product.wxs 
+  - Collect the dll registry information for all COM objects with WIX Heat (I have a little Collect.bat file)
+  - Update the file.wxs for all COM objects (between <component> and </component> with the by Heat collected information)
+  - Build all (don't forget!!!!)
+  - Deinstall (check if folder is really deleted)
+  - Install
 
 Most errors are simple, and sometimes it looks as if they suddenly (hopefully) disappear.
 
 - Be careful with letter case
-- Make Add-In identification explicit with (C#):
+- Be careful with changing the Assembly version of COM objects (every dll you register by EA)
+  - Changing Assembly version means you have to update the registry information for the dll 
+  - Build, run Collect.bat, update file.wxs, Build, Deinstall, Install 
+- Make Add-In identification explicit with (C#, for all COM DLLs):
   - [ComVisible(true)]
   - [ClassInterface(ClassInterfaceType.None)]
   - [Guid("58E7B70F-16C4-4538-A4E8-AF4EAC27519B")] // replace GUID with a new one
   - [ProgId("AddInSimple.AddInSimpleClass")]
 - In Visual Studio ensure that 'Register for COM interop' is checked
 - If you use WIX Installer ensure thar the File entry is updated (harvest it and update file entry)
+- Be careful in COM constructors (Exceptions don't show up, your dll isn't loaded and you have no clue why)
+
+#### COM Objects
+
+The root dll of your Add-In and every window you want to register by EA/COM is a dll and have to be registered as COM object. Usually every dll is in a Project. If you change the Assembly version you have to update the register information.
+
+Non COM objects are easy: Just include them and update the version as you like. 
 
 ### Debug
 
