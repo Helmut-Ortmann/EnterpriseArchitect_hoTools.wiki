@@ -6,7 +6,6 @@ You find standard SQL somehow old, limited, difficult to learn and a lot of dial
 - [LINPad](https://www.linqpad.net/#db) as an interactive query and debugging tool, database independent, C#, F#, VB
 - Develop your [Add-Ins](AddIn) with LINQ to SQL (C#, F#, VB), [see example](LinqToSql#add-in-with-linq-to-sql)
 
-Get the most of your EA Model. 
 
 The best: All the solutions are database independent, and you can explore them in hoTool, Project AddInSimple.
 
@@ -41,6 +40,10 @@ You can export the [LINPad](https://www.linqpad.net/#db) results to [Excel](expo
                                  Total = countReq
                              });
     query.Dump("EAExample JET, SqlServer, MySQL,..");
+
+#### IntelliSense, Autocomplete
+
+Let the Compiler find your typos.
 
 ![](images/LinqToSqlIntelliSense.png)
 
@@ -191,6 +194,22 @@ Try it with [AddInSimple](AddIn) and the Example Database.
                     repository.RunModelSearch("", "", "", xml);
 
 You find everything in hoTools Project AddInSimple! Search for "case MenuShowRunLinq2DbAdvanced:".
+
+
+### Trouble Shooting
+
+Sometimes you get weird error messages. Something about SQL and LINQ to SQL can't...
+
+Don't worry. LINQ to SQL tries to do a lot with SQL. Sometimes it easy doesn't add up. If you encounter such behavior: Force LINQ to work in memory.   
+
+    // Process in memory to avoid SQL Access (e.g. string.Join(", ", isn't supported by Access SQL)
+    var tempRead = read.ToList().AsEnumerable();                 //.Dump("Read in memory");
+    var tempWrite = write.ToList().AsEnumerable();               //.Dump("Write in memory");;
+    var combined = tempRead.Concat(tempWrite).AsEnumerable();    //.Dump("Combined in memory");
+
+It's simple. Just write your query to list by "**write.ToList().AsEnumerable();**". After that, you can work with the query, and you are sure that LINQ to SQL doesn't translate it into SQL.
+
+ 
 
 ### Summary
 
