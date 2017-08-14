@@ -57,7 +57,7 @@
   * [Add-In](addin) 
   * [Add-In ShapeScript](addinshapescript)
 * References
-  * [Add-In Development](Add-In) 
+  * [Add-In Development](addinn) 
   * [Add-In support, Shape Script](addin)
   * [AddInSimple](AddIn)
   * [Auto Generate Name/Alias](AutoNumber) 
