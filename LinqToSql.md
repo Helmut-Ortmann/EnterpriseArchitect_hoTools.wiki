@@ -1,7 +1,7 @@
 ## LINQ to SQL
 
 
-You find standard SQL somehow old, limited, difficult to learn and a lot of dialects? Then give LINQ to SQL a try. You have two possibilities:
+You find standard SQL somehow old, limited, difficult to learn and a lot of dialects? You think a Compiler can find a lot of your typos, Then give LINQ to SQL a try. You have two possibilities:
 
 - [LINPad](https://www.linqpad.net/#db) as an interactive query and debugging tool, database independent, C#, F#, VB
 - Develop your [Add-Ins](AddIn) with LINQ to SQL (C#, F#, VB), [see example](LinqToSql#add-in-with-linq-to-sql)
@@ -42,7 +42,9 @@ You can export the [LINPad](https://www.linqpad.net/#db) results to [Excel](expo
                              });
     query.Dump("EAExample JET, SqlServer, MySQL,..");
 
-Just for fun: Try it with SQL.
+![](images/LinqToSqlIntelliSense.png)
+
+Just for fun: Try it with SQL.  
 
 #### Export to Excel
 
@@ -52,6 +54,7 @@ Just for fun: Try it with SQL.
 
 - Write queries database independent
 - Combine queries like "query", "countReq",..
+- IntelliSence, Autocomplete, Compiler finds your typos
 - Arbitrary complex queries without the limitations of SQL and the different dialects
 - Use code (C#,VB, F#)
 - Same query independent of Database (all EA Databases supported)
@@ -66,12 +69,7 @@ Just for fun: Try it with SQL.
 
 ![LINQPad Connections](images/LinqPadConnection.png)
  
-### Summary
 
-LINQ to SQL is the solution for complex queries. As 
-
-- interactive query tool [LINPad](https://www.linqpad.net/#db)
-- in your [Add-In](AddIn) to easily handle complex queries database independent.
 
 ### Add-In with LINQ to SQL
 
@@ -193,6 +191,16 @@ Try it with [AddInSimple](AddIn) and the Example Database.
                     repository.RunModelSearch("", "", "", xml);
 
 You find everything in hoTools Project AddInSimple! Search for "case MenuShowRunLinq2DbAdvanced:".
+
+### Summary
+
+LINQ to SQL is the solution for complex queries: 
+
+- Interactive query tool [LINPad](https://www.linqpad.net/#db)
+- In your [Add-In](AddIn) to easily handle complex queries database independent
+- Database independent
+- IntelliSence and AutoComplete
+- Compiler verifies against EA Datbase 
 
 
 ### References
