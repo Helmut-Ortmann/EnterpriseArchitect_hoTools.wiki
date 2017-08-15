@@ -92,7 +92,7 @@
   * [Show Folder](ShowFile)
   * [Show Specifications](ShowSpecification)
   * [Sort Features](SortFeature)
-  * [SQL to LINQ](SqlToLinq)
+  * [SQL to LINQ](LinqToSql)
   * [SQL](SQL)
     * [External Editor](sqlExternalEdit)
     * [Export to Excel](Export)    

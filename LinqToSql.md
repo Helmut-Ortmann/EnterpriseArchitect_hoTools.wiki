@@ -219,13 +219,16 @@ LINQ to SQL is the solution for complex queries:
 - In your [Add-In](AddIn) to easily handle complex queries database independent
 - Database independent
 - IntelliSence and AutoComplete
-- Compiler verifies against EA Datbase 
+- Compiler verifies against EA Datbase (no typos)
+- Comprehensive debug features
 
 
 ### References
 
 - [AddInSimple](AddIn) to show the basics
 - [LINQPad for SQL](https://www.linqpad.net/#db)
+- [LINQPad for command line](https://www.linqpad.net/lprun.aspx), call from EA
+- [LINQPad predicate builder](http://www.albahari.com/nutshell/predicatebuilder.aspx)
 - [LINQPad Tips & Tricks by Dan Clarke](https://www.danclarke.com/linqpad-tips-and-tricks)
 - [LINQ to SQL driver](https://github.com/linq2db/linq2db/wiki)
 - [Tips&Tricks](Tips&Tricks)
