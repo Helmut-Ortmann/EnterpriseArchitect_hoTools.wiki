@@ -226,6 +226,7 @@ LINQ to SQL is the solution for complex queries:
 
 - [AddInSimple](AddIn) to show the basics
 - [LINQPad for SQL](https://www.linqpad.net/#db)
+- [LINQPad Tips & Tricks by Dan Clarke](https://www.danclarke.com/linqpad-tips-and-tricks)
 - [LINQ to SQL driver](https://github.com/linq2db/linq2db/wiki)
 - [Tips&Tricks](Tips&Tricks)
 - [Implementation](Implementation#Structure)
