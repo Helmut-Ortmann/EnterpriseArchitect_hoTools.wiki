@@ -1,5 +1,6 @@
-## LINQ to SQL
+## LINQPad 
 
+[LINPad](https://www.linqpad.net/#db), the off the shelf database independent query and debugging tool.
 
 You find standard SQL somehow old, limited, difficult to learn and a lot of dialects? You think a Compiler can find a lot of your typos, Then give LINQ to SQL a try. You have two possibilities:
 
@@ -10,7 +11,17 @@ You find standard SQL somehow old, limited, difficult to learn and a lot of dial
 The best: All the solutions are database independent, and you can explore them in hoTool, Project AddInSimple.
 
 
-### Example LINQPad
+### LINQPad
+
+The off the shelf interactive query and debugging tool for:
+
+-  LINQ to SQL (all the possible EA databases)
+-  LINQ to Object
+-  LINQ to XML
+-  C#, F#, VB, SQL (j 
+
+
+Let's see an example:
 
 Get the count of your Requirement types and a bit more... Try to implement it in SQL. 
 
@@ -67,134 +78,45 @@ Just for fun: Try it with SQL.
 
 #### Steps with LINQPad
 
-- Create a new connection to your EA Database
+- Create a new [connection](#connection) to your EA Database
 - Assign this connection to the query at hand
+- Enter the query and execute
 
 ![LINQPad Connections](images/LinqPadConnection.png)
  
 
+##### Connection
 
-### Add-In with LINQ to SQL
+On the left side of LINQPad you have to add possible connections to your EA Databases you want to query on:
 
-You find two examples to tinker with in [AddInSimple](Implementation). In essence:
+- Add Connection
+- Only once: Install wanted driver
+  - View more drivers
+  - Choose your driver (I have chosen LINQ to DB Driver (open source)
+  - DownLoad and install
+- Select driver
+- Enter connection string
+- Test
 
-- Determine Database and connection string
-- Run LINQ query to DataTable
-- Output DataTable to EA Model Search 
-- Enjoy
+Note: The dialogs to parametrize a connection to a LINQ SQL Provider may differ. I've tested it with the linq2db driver. The linq2db driver e.g does't supports ODBC DSN names like "DSN=MyLovelyEA;".
 
-#### The results
+![](images\LINQPadAddConnection.png)
 
-Try it with [AddInSimple](AddIn) and the Example Database.
+#### Access
 
-![](images/LinqToSqlExample2.png)
-![](images/LinqToSqlExample3.png)
+Provider=Microsoft.Jet.OLEDB.4.0;Data Source=c:\Program Files (x86)\Sparx Systems\EA\EAExample.eap;
 
+![](images/LINQPadAddConnectionAccess.png)
 
-#### Control code
+#### SQL Server
 
-                // Advanced LINQ to SQL example
-                case MenuShowRunLinq2DbAdvanced:
-                    // get connection string of repository
-                    connectionString = LinqUtil.GetConnectionString(repository, out provider);
+If you use only SQL Server you can also stick to the standard SQL Server driver from Microsoft.
 
-                    // Run LINQ query to dataTable
-                    dt = LinqUtil.RunLinq2DbAdvanced(provider, connectionString);
-                    // Make EA xml
-                    OrderedEnumerableRowCollection<DataRow> rowsAdvanced = from row in dt.AsEnumerable()
-                        orderby row.Field<string>(dt.Columns[0].Caption)
-                        select row;
-                    xml = Util.MakeXml(dt, rowsAdvanced);
+Server=localhost\SQLEXPRESS;Database=EAExample;Trusted_Connection=True;
 
-                    // Output to EA
-                    repository.RunModelSearch("", "", "", xml);
-                    break; 
+#### MySQL
 
-#### Query code
-
-- Query "countObjectTypes" for number of objects
-- Query "q" for all object_types, grouped with some results for each object_type
-- Query countReq for number of requirements
-- Query "q1" for all requireents, grouped by stereotype with some results for each requirement type
-- var sum = q.Concat(q1); // combine the two queries
-- // return as table to easily convert to EA xml by xml = Util.MakeXml(dt, rowsAdvanced);
-- return sum.ToDataTable(); 
-
-       public static DataTable RunLinq2DbAdvanced(IDataProvider provider, string connectionString)
-       {
-        using (var db = new DataModels.EaDataModel(provider, connectionString))
-        {
-            // Total amount of Object_Types
-            var countObjectTypes = db.t_object.Count();
-
-            // All object_types summary:
-            // - Type
-            // - Count
-            // - Percentage
-            // - Total count of object_types
-            var q =
-            (from c in db.t_object.AsEnumerable()
-                group c by c.Object_Type into g
-                orderby g.Key
-
-                select new
-                {
-                    Type = $"{g.Key}",
-                    Prozent = $"{ (float)g.Count() * 100 / countObjectTypes:00.00}%",
-                    Count = g.Count(),
-                    Total = countObjectTypes
-                });
-
-
-            // Requirement summary:
-            // - Type
-            // - Count
-            // - Percentage
-            // - Total count of requirements
-            var countReq = db.t_object.Where(e => e.Object_Type == "Requirement").Count();
-            var q1 =
-            (from c in db.t_object.AsEnumerable()
-                where c.Object_Type == "Requirement"
-                group c by c.Stereotype into g
-                orderby g.Key
-
-                select new
-                {
-                    Type = $"Req:<<{g.Key}>>",
-                    Prozent = $"{ (float)g.Count() * 100 / countReq:00.00}%",
-                    Count = g.Count(),
-                    Total = countReq
-                });
-
-            // Concatenate Object Types with Requirement Types
-            var sum = q.Concat(q1);
-
-            // return as DataTable
-            return sum.ToDataTable();
-
-        }
-      }
-
-#### Useful hoTools functions
-
-| Signature                                              | Description                               |
-|--------------------------------------------------------|-------------------------------------------|
-| string = GetConnectionString(repository, out provider) | Get provider and connection string from EA|
-| xml = Util.MakeXml(dt, rowsAdvanced)                   | Get EA XML from DataTable and the query rowsAdvanced |
-
-#### Get rowsAdvanced
-
-                    // Make EA xml from DataTable
-                    OrderedEnumerableRowCollection<DataRow> rowsAdvanced = from row in dt.AsEnumerable()
-                        orderby row.Field<string>(dt.Columns[0].Caption)
-                        select row;
-                    // Convert query into xml
-                    xml = Util.MakeXml(dt, rowsAdvanced);
-                    // Output to EA
-                    repository.RunModelSearch("", "", "", xml);
-
-You find everything in hoTools Project AddInSimple! Search for "case MenuShowRunLinq2DbAdvanced:".
-
+Server=localhost;Database=eaexamplemysql;Uid=;Pwd=;
 
 ### Trouble Shooting
 
@@ -225,6 +147,7 @@ LINQ to SQL is the solution for complex queries:
 
 ### References
 
+- [LINQ to SQL](LinqToSql)
 - [AddInSimple](AddIn) to show the basics
 - [LINQPad for SQL](https://www.linqpad.net/#db)
 - [LINQPad for command line](https://www.linqpad.net/lprun.aspx), call from EA
@@ -233,8 +156,6 @@ LINQ to SQL is the solution for complex queries:
 - [LINQ to SQL driver](https://github.com/linq2db/linq2db/wiki)
 - [Tips&Tricks](Tips&Tricks)
 - [Implementation](Implementation#Structure)
-
-
 
 
 
