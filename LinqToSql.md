@@ -3,7 +3,7 @@
 
 You find standard SQL somehow old, limited, difficult to learn and a lot of dialects? You think a Compiler can find a lot of your typos, Then give LINQ to SQL a try. You have two possibilities:
 
-- [LINPad](https://www.linqpad.net/#db) as an interactive query and debugging tool, database independent, C#, F#, VB
+- [LINQPad](LinqPad) as an interactive query and debugging tool, database independent, C#, F#, VB
 - Develop your [Add-Ins](AddIn) with LINQ to SQL (C#, F#, VB), [see example](LinqToSql#add-in-with-linq-to-sql)
 
 
