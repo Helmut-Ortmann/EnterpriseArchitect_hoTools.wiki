@@ -93,6 +93,7 @@
   * [Show Specifications](ShowSpecification)
   * [Sort Features](SortFeature)
   * [LINQ to SQL](LinqToSql)
+  * [LINQPad](LinqPad)
   * [SQL](SQL)
     * [External Editor](sqlExternalEdit)
     * [Export to Excel](Export)    
