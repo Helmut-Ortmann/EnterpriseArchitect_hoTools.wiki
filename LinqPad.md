@@ -1,24 +1,25 @@
 ## LINQPad 
 
-[LINPad](https://www.linqpad.net/#db), the off the shelf database independent query and debugging tool.
+[LINQPad](https://www.linqpad.net/#db), the off the shelf database independent query and debugging tool.
 
 You find standard SQL somehow old, limited, difficult to learn and a lot of dialects? You think a Compiler can find a lot of your typos, Then give LINQ to SQL a try. You have two possibilities:
 
-- [LINPad](https://www.linqpad.net/#db) as an interactive query and debugging tool, database independent, C#, F#, VB
+- [LINQPad](https://www.linqpad.net/#db) as an interactive query and debugging tool, database independent, C#, F#, VB
 - Develop your [Add-Ins](AddIn) with LINQ to SQL (C#, F#, VB), [see example](LinqToSql#add-in-with-linq-to-sql)
 
 
 The best: All the solutions are database independent, and you can explore them in hoTool, Project AddInSimple.
 
 
-### LINQPad
+### Overview LINQPad
 
 The off the shelf interactive query and debugging tool for:
 
 -  LINQ to SQL (all the possible EA databases)
 -  LINQ to Object
 -  LINQ to XML
--  C#, F#, VB, SQL (j 
+-  C#, F#, VB, SQL
+-  etc.
 
 
 Let's see an example:
@@ -27,7 +28,7 @@ Get the count of your Requirement types and a bit more... Try to implement it in
 
 ![](images/LinqToSqlExample1.png)
 
-You can export the [LINPad](https://www.linqpad.net/#db) results to [Excel](export-to-excel),
+You can export the [LINQPad](https://www.linqpad.net/#db) results to [Excel](export-to-excel),
 
 #### The LINQPad Query
 
@@ -72,7 +73,7 @@ Just for fun: Try it with SQL.
 - Arbitrary complex queries without the limitations of SQL and the different dialects
 - Use code (C#,VB, F#)
 - Same query independent of Database (all EA Databases supported)
-- [LINPad](https://www.linqpad.net/#db) as an interactive query and debugging tool
+- [LINQPad](https://www.linqpad.net/#db) as an interactive query and debugging tool
 - Interactive develop, debug and see your valuable EA data on the spot
 - Use it in your [Add-In](AddIn) (hoTools use LINQ to SQL, [AddInSimple](AddIn#AddInSimple) has to examples)
 
@@ -137,7 +138,7 @@ It's simple. Just write your query to list by "**write.ToList().AsEnumerable();*
 
 LINQ to SQL is the solution for complex queries: 
 
-- Interactive query tool [LINPad](https://www.linqpad.net/#db)
+- Interactive query tool [LINQPad](https://www.linqpad.net/#db)
 - In your [Add-In](AddIn) to easily handle complex queries database independent
 - Database independent
 - IntelliSence and AutoComplete
