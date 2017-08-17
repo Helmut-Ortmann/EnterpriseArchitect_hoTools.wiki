@@ -1,6 +1,6 @@
 ## LINQPad 
 
-[LINQPad](https://www.linqpad.net/#db), the off the shelf database independent query and debugging tool.
+[LINQPad](https://www.linqpad.net/#db), the off the shelf database independent query and debugging tool. Get the most out of your EA model without the SQL limitations.
 
 You find standard SQL somehow old, limited, difficult to learn and a lot of dialects? You think a Compiler can find a lot of your typos, Then give LINQ to SQL a try. You have two possibilities:
 
@@ -15,11 +15,16 @@ The best: All the solutions are database independent, and you can explore them i
 
 The off the shelf interactive query and debugging tool for:
 
+-  Find in EA - everything without SQL limitations
+-  Verify your EA models
+-  Make metrics of your EA models
 -  LINQ to SQL (all the possible EA databases)
 -  LINQ to Object
 -  LINQ to XML
 -  C#, F#, VB, SQL
 -  etc.
+
+Write it once and use it for all your EA databases - regardless of location or type. Just connect your query with the new Database.
 
 
 Let's see an example:
