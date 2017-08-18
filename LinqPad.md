@@ -28,6 +28,8 @@ The off-the-shelf interactive query and debugging tool:
   -  LINQ to Object
   -  LINQ to XML
   -  C#, F#, VB, SQL
+  -  Comprehensive Samples to see it working (learn LINQ, .net language like C#, VB, and more)
+  -  Tip: Load more free samples
   -  etc.
 
 Write it once and use it for all your EA databases - regardless of location or type. Just connect your query with the new Database.
