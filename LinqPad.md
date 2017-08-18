@@ -12,21 +12,28 @@ The main benefits are:
 
 ### Overview LINQPad
 
-The off the shelf interactive query and debugging tool for:
+The off-the-shelf interactive query and debugging tool:
 
--  Find in EA - everything without SQL limitations
--  Verify your EA models
--  Make metrics of your EA models
--  LINQ to SQL (all the possible EA databases)
--  LINQ to Object
--  LINQ to XML
--  C#, F#, VB, SQL
--  etc.
+-  EA query
+  -  Analyze without SQL limitations
+  -  Verify complex rules
+  -  Make metrics for your management
+- [LINQPad](https://www.linqpad.net/#db) abilities:
+  -  Interactive, let you help by
+     - Compiler
+     - Intellisense
+     - Autocomplete
+     - Debugging   
+  -  LINQ to SQL (all the possible EA databases)
+  -  LINQ to Object
+  -  LINQ to XML
+  -  C#, F#, VB, SQL
+  -  etc.
 
 Write it once and use it for all your EA databases - regardless of location or type. Just connect your query with the new Database.
 
 
-Let's see an example using SPARX EAExample.eap: **"Get the count of your Requirements ordered by requirement type"**
+Let's see an example using SPARX EAExample.eap: **"Get the count of your requirements ordered by requirement type"**
 
 
 ![](images/LinqToSqlExample1.png)
