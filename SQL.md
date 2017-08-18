@@ -111,3 +111,7 @@ see also: [Settings SQL](SettingsSqlAndScript)
 - [SQL](SQL)
 - [SQL Error](EaSqlError)
 - [Toolbar](SettingsForToolbarsAndServices)
+- Advanced
+  - [LINQPad](LINQPad), interactive analyze your model with LINQ to SQL and C#,VB,F#
+  - [LINQ to SQL](LinqToSql), the powerful alternative to SQL (write once use everywhere)
+  - [Hybrid Scripting](HybridScripting)

@@ -109,4 +109,11 @@ Have a look. It's worth the effort!
   * [LineStyle](Settings_Default_Linestyle)
   * [Toolbar](SettingsForToolbarsAndServices)
   * [Global Keys](Settings-Global-Keys)
-  * [SQL + Script ](SettingsSqlAndScript)  -
+  * [SQL + Script ](SettingsSqlAndScript) 
+- Advanced
+  - [LINQPad](LINQPad), interactive analyze your model with LINQ to SQL and C#,VB,F#
+  - [LINQ to SQL](LinqToSql), the powerful alternative to SQL (write once use everywhere)
+  - [Hybrid Scripting](HybridScripting)
+- Insides
+  -  [Installation](Installation)
+  -  [Implementation](Implementation)  

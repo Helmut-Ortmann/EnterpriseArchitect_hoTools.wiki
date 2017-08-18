@@ -92,8 +92,12 @@ You decide what you see and what you don't see. Configuration makes it possible!
   - [Menu Help](MenuHoToolsHelp)
   - [Menu VC](VcAndSvn)
   - [Auto Generate Name/Alias](AutoNumber)  
+- Advanced
+  - [LINQPad](LINQPad), interactive analyze your model with LINQ to SQL and C#,VB,F#
+  - [LINQ to SQL](LinqToSql), the powerful alternative to SQL (write once use everywhere)
+  - [Hybrid Scripting](HybridScripting)
+- Insides
+  -  [Installation](Installation)
+  -  [Implementation](Implementation)  
 
-
-#### Installation
-
--  [Installation](Installation)  
+ 
