@@ -1,14 +1,13 @@
 ## LINQPad 
 
-[LINQPad](https://www.linqpad.net/#db), the off the shelf database independent query and debugging tool. Get the most out of your EA model without the SQL limitations.
+If you want to analyze your EA model with SQL, you should consider using [LINQPad](https://www.linqpad.net/#db).  Write the query once and use the combination of SQL like syntax, modern .net languages like C#, VB and the compiler to find your typos.
 
-You find standard SQL somehow old, limited, difficult to learn and a lot of dialects? You think a Compiler can find a lot of your typos, Then give LINQ to SQL a try. You have two possibilities:
+The main benefits are:
 
-- [LINQPad](https://www.linqpad.net/#db) as an interactive query and debugging tool, database independent, C#, F#, VB
-- Develop your [Add-Ins](AddIn) with LINQ to SQL (C#, F#, VB), [see example](LinqToSql#add-in-with-linq-to-sql)
-
-
-The best: All the solutions are database independent, and you can explore them in hoTool, Project AddInSimple.
+- Combine SQL like query language with the power of C#, VB, or F#
+- Database independent
+- IntelliSense, AutoComplete
+- Let the compiler find your typos 
 
 
 ### Overview LINQPad
@@ -27,9 +26,8 @@ The off the shelf interactive query and debugging tool for:
 Write it once and use it for all your EA databases - regardless of location or type. Just connect your query with the new Database.
 
 
-Let's see an example:
+Let's see an example using SPARX EAExample.eap: **"Get the count of your Requirements ordered by requirement type"**
 
-Get the count of your Requirement types and a bit more... Try to implement it in SQL. 
 
 ![](images/LinqToSqlExample1.png)
 
