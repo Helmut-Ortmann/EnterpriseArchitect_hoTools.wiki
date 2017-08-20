@@ -3,14 +3,14 @@
 You find standard SQL somehow old, limited, difficult to learn and a lot of dialects? You think a Compiler can find a lot of your typos, Then give LINQ to SQL a try. You have two possibilities:
 
 - [LINQPad](LinqPad) as an interactive query and debugging tool, database independent, C#, F#, VB
-- Develop your [Add-Ins](AddIn) with LINQ to SQL (C#, F#, VB), [see example](LinqToSql#add-in-with-linq-to-sql)
+- Develop your [Add-Ins](AddIn) with LINQ to SQL,C#, F#, VB, see [AddInSimple](AddInSimple)
 
 
 The best: All the solutions are database independent, and you can explore them in hoTool, Project AddInSimple.
 
 ### Add-In with LINQ to SQL
 
-You find two examples to tinker with in [AddInSimple](Implementation). In essence:
+You find two examples to tinker with in [AddInSimple](AddInSimple). In essence:
 
 - Determine Database and connection string
 - Run LINQ query to DataTable
@@ -19,7 +19,7 @@ You find two examples to tinker with in [AddInSimple](Implementation). In essenc
 
 #### The results
 
-Try it with [AddInSimple](AddIn) and the Example Database.
+Try develop your [Add-In](AddIn) with the example [AddInSimple](AddInSimple) delivered with in hoTools and the Example Database.
 
 ![](images/LinqToSqlExample2.png)
 ![](images/LinqToSqlExample3.png)
@@ -159,7 +159,8 @@ LINQ to SQL is the solution for complex queries:
 
 ### References
 
-- [AddInSimple](AddIn) to show the basics
+- [AddInSimple](AddInSimple) the starting point and example solutions to work from
+- [Add-In](AddIn)
 - [LINQPad for SQL](https://www.linqpad.net/#db)
 - [LINQPad for command line](https://www.linqpad.net/lprun.aspx), call from EA
 - [LINQPad predicate builder](http://www.albahari.com/nutshell/predicatebuilder.aspx)

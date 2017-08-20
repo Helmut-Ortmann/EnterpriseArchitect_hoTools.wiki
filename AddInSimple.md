@@ -25,8 +25,12 @@ AddiÍnSimple is based on [Geert Bellekens Tutorial Your First AddIn in 10 Minut
 
 ### Implementation
 
+You find it as part of open source software hoTools.
+
 ![AddinSimple on GITHUB](images/AddInSimpleGITHub.png)
 
+
+See:
 - [AddinSimple on GITHUB](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools)
 - [Add-In](AddIn)
 
