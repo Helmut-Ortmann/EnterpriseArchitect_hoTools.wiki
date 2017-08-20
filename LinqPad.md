@@ -97,7 +97,12 @@ Just for fun: Try it with SQL.
 
 ![LINQPad Connections](images/LinqPadConnection.png)
  
+##### Providers
 
+In principle LINQ to SQL should be database independent. Different database providers may differ in e.g. name of the table (upper/lower cases). Therefore it's a good idea to try to use only one database provider to avoid such trouble.
+
+My tests with EA, the databases Access, SQL Server and MySQL together with linq2db database providers work fine. Once, I used the Microsoft SQL driver and found that the table names startet with 'T_' instead of 't_' in case of linq2db drivers.  
+ 
 ##### Connection
 
 On the left side of LINQPad you have to add possible connections to your EA Databases you want to query on:

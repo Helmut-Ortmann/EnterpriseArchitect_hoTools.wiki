@@ -111,8 +111,8 @@ Have a look. It's worth the effort!
   * [Global Keys](Settings-Global-Keys)
   * [SQL + Script ](SettingsSqlAndScript) 
 - Advanced
-  - [LINQPad](LINQPad), interactive analyze your model with LINQ to SQL and C#,VB,F#
-  - [LINQ to SQL](LinqToSql), the powerful alternative to SQL (write once use everywhere)
+  - [LINQPad, Interactive test your Code Snippet, LINQ to SQL](LINQPad), the powerful alternative to SQL (write once use everywhere)
+  - [LINQ to SQL](LinqToSql), the powerful alternative to SQL for your [Add-In](AddIn) (write once use everywhere)
   - [Hybrid Scripting](HybridScripting)
 - Insides
   -  [Installation](Installation)

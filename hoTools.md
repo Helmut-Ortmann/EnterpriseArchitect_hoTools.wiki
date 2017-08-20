@@ -55,7 +55,8 @@ You decide what you see and what you don't see. Configuration makes it possible!
 - [Add-In](AddIn), unleash the power of Add-Ins
 - [Tips&Tricks](Tips&Tricks)
 - [Hybrid Scripting](HybridScripting)
-- [LINQ to SQL](LinqToSql), Powerful!
+- [LINQ to SQL](LinqToSql), Powerful alternative to SQL
+- [LINQPad, test your Code Snippet, LINQ to SQL](LINQPad)
 
 #### hoTools
 
@@ -93,8 +94,8 @@ You decide what you see and what you don't see. Configuration makes it possible!
   - [Menu VC](VcAndSvn)
   - [Auto Generate Name/Alias](AutoNumber)  
 - Advanced
-  - [LINQPad](LINQPad), interactive analyze your model with LINQ to SQL and C#,VB,F#
-  - [LINQ to SQL](LinqToSql), the powerful alternative to SQL (write once use everywhere)
+  - [LINQPad, Interactive test your Code Snippet, LINQ to SQL](LINQPad), the powerful alternative to SQL (write once use everywhere)
+  - [LINQ to SQL](LinqToSql), the powerful alternative to SQL for your [Add-In](AddIn) (write once use everywhere)
   - [Hybrid Scripting](HybridScripting)
 - Insides
   -  [Installation](Installation)

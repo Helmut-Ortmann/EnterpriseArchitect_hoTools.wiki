@@ -26,7 +26,15 @@ Run SQL and output results in EA Model Search Window with [Macros](EaSqlMacros) 
 - [Export SQL results to Excel](Export)
 - [Export Clipboard csv to Excel](Export)
 
+### Alternatives
+
+If you like to combine the SQL like query language with the flexibility of a compiled .NET languange like C#, VB, F# you should concider:
+
+- [LINQPad, Interactive develop, test and run LINQ to SQL](LINQPad), the powerful alternative to SQL (write once use everywhere)
+- [LINQ to SQL](LinqToSql), write your [Add-Ins](Addin) with LINQ to SQL
+
 ## Features
+
 - SQL on file system, you may also use your beloved [SQL Editor](SqlExternalEdit) (*.sql files)
 - [Tab Editor](#tab-editing) / [Edit SQL with External Editor](SqlExternalEdit)
 - [SQL Macros](EaSqlMacros) (the well known + a lot more)
@@ -112,6 +120,6 @@ see also: [Settings SQL](SettingsSqlAndScript)
 - [SQL Error](EaSqlError)
 - [Toolbar](SettingsForToolbarsAndServices)
 - Advanced
-  - [LINQPad](LINQPad), interactive analyze your model with LINQ to SQL and C#,VB,F#
-  - [LINQ to SQL](LinqToSql), the powerful alternative to SQL (write once use everywhere)
+  - [LINQPad, Interactive test your Code Snippet, LINQ to SQL](LINQPad), the powerful alternative to SQL (write once use everywhere)
+  - [LINQ to SQL](LinqToSql), the powerful alternative to SQL for your [Add-In](AddIn) (write once use everywhere)
   - [Hybrid Scripting](HybridScripting)
