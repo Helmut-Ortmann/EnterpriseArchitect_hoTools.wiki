@@ -53,6 +53,7 @@ You decide what you see and what you don't see. Configuration makes it possible!
 ### References
 
 - [Add-In](AddIn), unleash the power of Add-Ins
+- [AddInSimple the show case to develop yout Add-In](AddinSimple)
 - [Tips&Tricks](Tips&Tricks)
 - [Hybrid Scripting](HybridScripting)
 - [LINQ to SQL](LinqToSql), Powerful alternative to SQL

@@ -8,10 +8,10 @@ With EA Add-Ins you can make marvelous things. Usually, you need some time to:
 
 ### AddInSimple
 
-AddInSimple is part of hoTools and shows basic features to develop your Add-Ins with:
+[AddInSimple](AddInSimple) is part of hoTools and shows basic features to develop your Add-Ins with:
 
 - Structure of a simple Add-In
-- Use [LINQ to SQL](LinqToSql) to get almost everything from EA
+- Example to use [LINQ to SQL](LinqToSql) to get almost everything from your EA models
 - Example to visualize information with [Shape Scripts](addinshapescript) and Add-In extensions
 - Example of an [Add-In Search](AddInModelSearch)
 - See how to distribute your Add-In with the WIX Toolset.
@@ -45,6 +45,7 @@ I use
 
 ### References
 
+- [AddInSimple the show case to develop yout Add-In](AddinSimple)
 - [AddInSimple: C# Example Addin with Shape Script extension](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/AddInSimple)
 - [AddinSimpleSetup: C#/WIX Example Installation Project for AddinSimple](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/AddInSimpleSetup)
 - [Tip&Tricks](tips&tricks)

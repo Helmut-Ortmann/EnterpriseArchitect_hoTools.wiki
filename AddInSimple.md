@@ -1,0 +1,55 @@
+## AddInSimple
+
+A simple ready to use [Add-In](AddIn) to show, learn how to develop and deploy your Add-In. Beside seeing a simple Add-In at work it show some running features:
+
+- Use [LINQ to SQL](LinqToSql) to get almost everything from EA models
+- Example to visualize information with [Shape Scripts](addinshapescript) and Add-In extensions
+- Example of an [Add-In Search](AddInModelSearch)
+
+
+
+### Features
+
+AddInSimple is part of hoTools and shows basic features to develop your Add-Ins with:
+
+- Structure of a simple Add-In
+- Use [LINQ to SQL](LinqToSql) to get almost everything from EA
+- Example to visualize information with [Shape Scripts](addinshapescript) and Add-In extensions
+- Example of an [Add-In Search](AddInModelSearch)
+- See how to distribute your Add-In with the WIX Toolset.
+
+AddiÍnSimple is based on [Geert Bellekens Tutorial Your First AddIn in 10 Minutes](https://bellekens.com/2011/01/29/tutorial-create-your-first-c-enterprise-architect-addin-in-10-minutes/)
+
+![Shape Script](images/ShapeScript.png)
+![AddInSimple](AddInSimpleLinqToSql.png)
+
+### Implementation
+
+![AddinSimple on GITHUB](AddInSimpleGITHub.png)
+
+- [AddinSimple on GITHUB](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools)
+- [Add-In](AddIn)
+
+
+
+
+### References
+
+- [AddInSimple: C# Example Addin with Shape Script extension](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/AddInSimple)
+- [AddinSimpleSetup: C#/WIX Example Installation Project for AddinSimple](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/AddInSimpleSetup)
+- [Tip&Tricks](tips&tricks)
+- [SPARX Tricks and Traps Add-In Deployment](http://sparxsystems.com/enterprise_architect_user_guide/13.5/automation/tricksandtraps.html)
+- [EA Installation Inspector V2, by Adrian](https://exploringea.com/2015/11/18/ea-installation-inspectorv2/)
+- [Non-admin installation of Add-Ins, by Adrian](https://exploringea.com/2016/05/26/non-admin-installation-of-addins/)
+- [Tutorial: C# Add-In in 10 minutes, by Geert Bellekens](https://bellekens.com/2011/01/29/tutorial-create-your-first-c-enterprise-architect-addin-in-10-minutes/)
+- [Implementation](Implementation#Structure)
+- [Installation](Installation)
+
+#### Books
+
+- [Fifty Enterprise Architect tricks, by Peter Doomen](https://leanpub.com/entarch)
+- [Scripting Enterprise Architect, by Thomas Kilian](https://leanpub.com/ScriptingEA)
+- [Inside Enterprise Architect, by Thomas Kilian](https://leanpub.com/InsideEA)
+- [Shape Script made easy, by Thomas Kilian](https://leanpub.com/shapescript)
+- [Domain Specific Profiles, by Thomas Kilian](https://leanpub.com/EA-MDG-Profiles)
+

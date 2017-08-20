@@ -9,6 +9,7 @@ The main benefits are:
 - IntelliSense, AutoComplete
 - Let the compiler find your typos 
 
+![LINQPad Connections](images/LinqPadConnection.png)
 
 ### Overview LINQPad
 
@@ -166,7 +167,8 @@ LINQ to SQL is the solution for complex queries:
 ### References
 
 - [LINQ to SQL](LinqToSql)
-- [AddInSimple](AddIn) to show the basics
+- [AddIn development](AddIn) to show the basics
+- [AddInSimple the show case to develop yout Add-In](AddinSimple)
 - [LINQPad for SQL](https://www.linqpad.net/#db)
 - [LINQPad for command line](https://www.linqpad.net/lprun.aspx), call from EA
 - [LINQPad predicate builder](http://www.albahari.com/nutshell/predicatebuilder.aspx)

@@ -113,6 +113,7 @@ Have a look. It's worth the effort!
 - Advanced
   - [LINQPad, Interactive test your Code Snippet, LINQ to SQL](LINQPad), the powerful alternative to SQL (write once use everywhere)
   - [LINQ to SQL](LinqToSql), the powerful alternative to SQL for your [Add-In](AddIn) (write once use everywhere)
+  - [AddInSimple the show case to develop yout Add-In](AddinSimple)
   - [Hybrid Scripting](HybridScripting)
 - Insides
   -  [Installation](Installation)
