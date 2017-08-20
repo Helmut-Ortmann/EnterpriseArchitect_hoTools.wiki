@@ -79,6 +79,12 @@ Just for fun: Try it with SQL.
 
 ![Export to Excel](images/LinqToSqlExportToExcel.png)
 
+#### Explore EA, Quick Query
+
+You want to explore the EA database. See what tables and columns exists. Peek into some details with just a few clicks, without any SQL or LINQ to SQL knowledge.
+
+![](images/LINQPadQuickQuery.png)
+
 #### Look inside
 
 - Write queries database independent
