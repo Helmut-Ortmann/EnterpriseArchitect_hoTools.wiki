@@ -21,7 +21,7 @@ AddInSimple is part of hoTools and shows basic features to develop your Add-Ins 
 AddiÍnSimple is based on [Geert Bellekens Tutorial Your First AddIn in 10 Minutes](https://bellekens.com/2011/01/29/tutorial-create-your-first-c-enterprise-architect-addin-in-10-minutes/)
 
 ![Shape Script](images/ShapeScript.png)
-![AddInSimple](AddInSimpleLinqToSql.png)
+![AddInSimple](images/AddInSimpleLinqToSql.png)
 
 ### Implementation
 

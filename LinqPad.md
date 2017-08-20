@@ -1,6 +1,6 @@
 ## LINQPad 
 
-If you want to analyze your EA model with SQL, you should consider using [LINQPad](https://www.linqpad.net/#db).  Write the query once and use the combination of SQL like syntax, modern .net languages like C#, VB and the compiler to find your typos.
+If you want to analyze your EA model with SQL, you should consider using [LINQPad](https://www.linqpad.net/#db).  Write the query once for all your database types. Use the combination of SQL like syntax, modern .net languages like C#, VB and the compiler to find your typos.
 
 The main benefits are:
 
@@ -8,6 +8,7 @@ The main benefits are:
 - Database independent
 - IntelliSense, AutoComplete
 - Let the compiler find your typos 
+- Debug and powerful outputs
 
 ![LINQPad Connections](images/LinqPadConnection.png)
 
