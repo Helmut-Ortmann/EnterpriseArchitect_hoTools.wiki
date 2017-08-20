@@ -57,6 +57,7 @@
   * [Add-In](addin) 
   * [Add-In ShapeScript](addinshapescript)
 * References
+  * [AddInSimple](AddInSimple) 
   * [Add-In Development](AddIn) 
   * [Add-In support, Shape Script](addin)
   * [AddInSimple](AddIn)

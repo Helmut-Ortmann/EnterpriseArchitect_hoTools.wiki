@@ -95,6 +95,7 @@ You decide what you see and what you don't see. Configuration makes it possible!
   - [Menu VC](VcAndSvn)
   - [Auto Generate Name/Alias](AutoNumber)  
 - Advanced
+  - [AddInSimple the show case to develop yout Add-In](AddinSimple) 
   - [LINQPad, Interactive test your Code Snippet, LINQ to SQL](LINQPad), the powerful alternative to SQL (write once use everywhere)
   - [LINQ to SQL](LinqToSql), the powerful alternative to SQL for your [Add-In](AddIn) (write once use everywhere)
   - [Hybrid Scripting](HybridScripting)
