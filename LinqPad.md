@@ -1,16 +1,29 @@
 ## LINQPad 
 
-If you want to analyze your EA model with SQL, you should consider using [LINQPad](https://www.linqpad.net/#db).  Write the query once for all your database types. Use the combination of SQL like syntax, modern .net languages like C#, VB and the compiler to find your typos.
+If you want to analyze your EA model with SQL, you should consider using [LINQPad](https://www.linqpad.net/#db).  Write the query once for all your database types. Use the combination of SQL like syntax, modern .net languages like C#, VB and the compiler to find your typos. 
 
 The main benefits are:
 
+
+- Test your [code](https://www.linqpad.net/) and or query (SQL,XML,) interactive
 - Combine SQL like query language with the power of C#, VB, or F#
+- LINQ to have a common foundation for query of SQL, XML, Lists,
 - Database independent
 - IntelliSense, AutoComplete
 - Let the compiler find your typos 
 - Debug and powerful outputs
+- Run query per batch or [command](http://www.linqpad.net/lprun.aspx)
 
 ![LINQPad Connections](images/LinqPadConnection.png)
+
+### Integration hoTools
+
+- hoTools:  Class LINQPad to encapsulate running LINQPad from your AddIn
+- [AddInSimple](AddInSimple): Example to run a LINQPad query from your AddIn
+- [AddInSimple](AddInSimple): Example SQL Query to get the requirent types of the EAExample.eap
+- [AddInSimple](AddInSimple): Example XML Query to get your EA Searches from XML
+
+
 
 ### Overview LINQPad
 

@@ -16,6 +16,8 @@ AddInSimple is part of hoTools and shows basic features to develop your Add-Ins 
 - Use [LINQ to SQL](LinqToSql) to get almost everything from EA
 - Example to visualize information with [Shape Scripts](addinshapescript) and Add-In extensions
 - Example of an [Add-In Search](AddInModelSearch)
+- Example LINQ to XML (Show all your EA searches in the EA Model Search Window
+- Example how to run a LINPad query from your AddIn via the [LINQPad Command Interface](http://www.linqpad.net/lprun.aspx)
 - See how to distribute your Add-In with the WIX Toolset.
 
 AddiÍnSimple is based on [Geert Bellekens Tutorial Your First AddIn in 10 Minutes](https://bellekens.com/2011/01/29/tutorial-create-your-first-c-enterprise-architect-addin-in-10-minutes/)
