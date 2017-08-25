@@ -37,6 +37,7 @@ I use NuGet packages. To build the *.msi with WIX Setup Project I use paths to t
 |---------------------------|---------------------------|--------------------------------------|-------------------|
 | ClosedXML                 | ClosedXML.0.81            | XML access for Excel                 | ClosedXML.dll     |
 | DocumentFormat.OpenXml    | DocumentFormat.OpenXml.2.5| XML library                          | DocumentFormat.OpenXml.dll|
+| HtmlAgilityPack           | HtmlAgilityPack           | Easy Access HTML, LINQ support       | HtmlAgilityPack.dll |
 | Interop.EA.dll            | no                        | EA DLL to connect .NET to COM (SPARX). Use from your EA Installation (not delivered!)|Interop.EA.dll  |         
 | Json.NET                  | Newtonsoft.Json.10        | JSON framework for .NET              |Newtonsoft.Json.dll|
 | KBCsv                     | KBCsv.5.0.0               | CSV import                           |KBCsv.dll       |
