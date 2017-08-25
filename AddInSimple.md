@@ -21,16 +21,20 @@ AddInSimple is part of hoTools and shows basic features to develop your Add-Ins 
 - [LINQPad Command Interface](http://www.linqpad.net/lprun.aspx): Example how to run a LINPad query from your AddIn via the [LINQPad Command Interface](http://www.linqpad.net/lprun.aspx)
 - [EaBasicQuery.linq](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/AddInSimple): Example LINQPad query to get the Requirement types from EAExample.eap into HTML, csv and text
 - See how to distribute your Add-In with the WIX Toolset.
+- [Useful functions to axcelerate your Add-Ins development](LinqToSql#useful-hotools-functions)
 
 AddiÍnSimple is based on [Geert Bellekens Tutorial Your First AddIn in 10 Minutes](https://bellekens.com/2011/01/29/tutorial-create-your-first-c-enterprise-architect-addin-in-10-minutes/)
 
 ![Shape Script](images/ShapeScript.png)
-![AddInSimple](images/AddInSimpleLinqToSql.png)
+![AddInSimple LINQ to SQL into EA Search Windows](images/AddInSimpleLinqToSql.png)
+![AddinSimple LINQPad to HTML](images/LinqToSqlExample4.png)
+
 
 ### Implementation
 
 You find it as part of open source software hoTools.
 
+![AddinSimple on GITHUB](images/AddInSimpleGITHub.png)
 ![AddinSimple on GITHUB](images/AddInSimpleGITHub.png)
 
 

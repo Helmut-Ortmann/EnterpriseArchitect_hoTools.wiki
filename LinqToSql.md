@@ -111,10 +111,15 @@ Try develop your [Add-In](AddIn) with the example [AddInSimple](AddInSimple) del
 
 #### Useful hoTools functions
 
-| Signature                                              | Description                               |
-|--------------------------------------------------------|-------------------------------------------|
-| string = GetConnectionString(repository, out provider) | Get provider and connection string from EA|
-| xml = Util.MakeXml(dt, rowsAdvanced)                   | Get EA XML from DataTable and the query rowsAdvanced |
+The functions and classes are located inn project: 'hoLinqToSql'
+
+| Signature                                              | Description                                    |
+|--------------------------------------------------------|------------------------------------------------|
+| DataModelEA1.generated.cs                              | DataModel of EA for LINQ to SQL ([from linq2db](https://github.com/linq2db/linq2db)) |
+| string = GetConnectionString(repository, out provider) | Get provider and connection string from EA     |
+| xml = Util.MakeXmlFromDataTable(dt)                    | Get EA XML from DataTable                      |
+| xml = Util.MakeXml(dt, rowsAdvanced)                   | Get EA XML from DataTable and the query rowsAdvanced (only for advanced usages, use  Util.MakeXmlFromDataTable(dt)) |
+| Class: LinqPad                                         | Abstracts access to LINQPad (needs LINQPad license) |
 
 #### Get rowsAdvanced
 
