@@ -3,8 +3,9 @@
 A simple ready to use [Add-In](AddIn) to show, learn how to develop and deploy your Add-In. Beside seeing a simple Add-In at work it show some running features:
 
 - Use [LINQ to SQL](LinqToSql) to get almost everything from EA models
-- Example to visualize information with [Shape Scripts](addinshapescript) and Add-In extensions
-- Example of an [Add-In Search](AddInModelSearch)
+- [Shape Scripts](addinshapescript): Example to visualize information with [Shape Scripts](addinshapescript) and Add-In extensions
+- [Add-In Search](AddInModelSearch): Example of an [Add-In Search](AddInModelSearch)
+- [LINQPad](LinqPad): Example how to run [LINQPad](LinqPad) queries from your Add-In
 
 
 
@@ -13,11 +14,12 @@ A simple ready to use [Add-In](AddIn) to show, learn how to develop and deploy y
 AddInSimple is part of hoTools and shows basic features to develop your Add-Ins with:
 
 - Structure of a simple Add-In
-- Use [LINQ to SQL](LinqToSql) to get almost everything from EA
-- Example to visualize information with [Shape Scripts](addinshapescript) and Add-In extensions
-- Example of an [Add-In Search](AddInModelSearch)
+- [LINQ to SQL](LinqToSql): Use [LINQ to SQL](LinqToSql) to get almost everything from EA
+- [Shape Scripts](addinshapescript): Example to visualize information with [Shape Scripts](addinshapescript) and Add-In extensions
+- [Add-In Search](AddInModelSearch): Example of an [Add-In Search](AddInModelSearch)
 - Example LINQ to XML (Show all your EA searches in the EA Model Search Window
-- Example how to run a LINPad query from your AddIn via the [LINQPad Command Interface](http://www.linqpad.net/lprun.aspx)
+- [LINQPad Command Interface](http://www.linqpad.net/lprun.aspx): Example how to run a LINPad query from your AddIn via the [LINQPad Command Interface](http://www.linqpad.net/lprun.aspx)
+- [EaBasicQuery.linq](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/AddInSimple): Example LINQPad query to get the Requirement types from EAExample.eap.
 - See how to distribute your Add-In with the WIX Toolset.
 
 AddiÍnSimple is based on [Geert Bellekens Tutorial Your First AddIn in 10 Minutes](https://bellekens.com/2011/01/29/tutorial-create-your-first-c-enterprise-architect-addin-in-10-minutes/)
