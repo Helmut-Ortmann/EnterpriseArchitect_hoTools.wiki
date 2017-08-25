@@ -35,7 +35,7 @@ AddiÍnSimple is based on [Geert Bellekens Tutorial Your First AddIn in 10 Minut
 You find it as part of open source software hoTools.
 
 ![AddinSimple on GITHUB](images/AddInSimpleGITHub.png)
-![AddinSimple on GITHUB](images/AddInSimpleGITHub.png)
+![AddinSimple on GITHUB](images/DependenciesGraph.png)
 
 
 See:

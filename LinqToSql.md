@@ -111,7 +111,9 @@ Try develop your [Add-In](AddIn) with the example [AddInSimple](AddInSimple) del
 
 #### Useful hoTools functions
 
-The functions and classes are located inn project: 'hoLinqToSql'
+The functions and classes are located in project: 'hoLinqToSql'
+
+You can see them running in [AddInSimpl](AddInSimple).
 
 | Signature                                              | Description                                    |
 |--------------------------------------------------------|------------------------------------------------|
@@ -122,6 +124,8 @@ The functions and classes are located inn project: 'hoLinqToSql'
 | Class: LinqPad                                         | Abstracts access to LINQPad (needs LINQPad license) |
 
 #### Get rowsAdvanced
+
+Usually you create a DataTable and converts it via 'xml = Util.MakeXmlFromDataTable(dt)' to EA xml. Here you may do some additional finishing. 
 
                     // Make EA xml from DataTable
                     OrderedEnumerableRowCollection<DataRow> rowsAdvanced = from row in dt.AsEnumerable()
