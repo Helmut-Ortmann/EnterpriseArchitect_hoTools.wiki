@@ -28,20 +28,27 @@ AddiÍnSimple is based on [Geert Bellekens Tutorial Your First AddIn in 10 Minut
 ![Shape Script](images/ShapeScript.png)
 ![AddInSimple LINQ to SQL into EA Search Windows](images/AddInSimpleLinqToSql.png)
 ![AddinSimple LINQPad to HTML](images/LinqToSqlExample4.png)
+![](images/LINQPadExample1.png)
 
 #### LINQPad
 
 AddInSimple show you the following LINQPad features:
 
 - DemoRunLinqPadQueryToHtmlCsvText
-  - Run LQNQPad query with output HTLM (Requirement Types)
+  - Run [LinqPad query](LinqPad) with output HTLM (Requirement Types)
   - Reads the first table of HTML and output this in EA Model Search Window
   - Show HTML
-  - Run LQNQPad query with output csv
+  - Run [LinqPad query](LinqPad) with output csv
   - Show csv with your default csv application (usually Excel)
-  - Run LQNQPad query with output text
+  - Run [LinqPad query](LinqPad) with output text
   - Show text with your default csv application (usually Excel)
+- DemoRunLinqPadAndShowEaContextInformation
+  - LinqPad.GetArg(repository, mySearchString); collects EA context information
+  - Run [LinqPad](linqPad) and pass EA context to LinqPad query
+  - Query may use the information
+  - Output the results in EA Model Window 
  
+See also: [Useful hoTools function](LinqToSql#useful-hotools-functions)
 
 ### Implementation
 

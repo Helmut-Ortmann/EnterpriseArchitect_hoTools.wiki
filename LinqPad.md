@@ -80,6 +80,12 @@ You can export the [LINQPad](https://www.linqpad.net/#db) results to [Excel](exp
                              });
     query.Dump("EAExample JET, SqlServer, MySQL,..");
 
+#### Use EA Context
+
+You may use the EA Context. hoTools contains the function LinqPad.GetArg() to collect the context. [AddInSimple](AddInSimple) shows it as running example..
+
+![](images/LINQPadExample1.png)
+
 #### IntelliSense, Autocomplete
 
 Let the Compiler find your typos.
@@ -97,6 +103,10 @@ Just for fun: Try it with SQL.
 You want to explore the EA database. See what tables and columns exists. Peek into some details with just a few clicks, without any SQL or LINQ to SQL knowledge.
 
 ![](images/LINQPadQuickQuery.png)
+
+### Support by LinqToSql
+
+hoTools:[LinqToSql](LinqToSql) provides some [useful helper functions](LinqToSql#useful-hotools-functions).
 
 #### Look inside
 

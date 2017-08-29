@@ -122,6 +122,7 @@ You can see them running in [AddInSimpl](AddInSimple).
 | xml = Util.MakeXmlFromDataTable(dt)                    | Get EA XML from DataTable                      |
 | xml = Util.MakeXml(dt, rowsAdvanced)                   | Get EA XML from DataTable and the query rowsAdvanced (only for advanced usages, use  Util.MakeXmlFromDataTable(dt)) |
 | Class: LinqPad                                         | Abstracts access to LINQPad (needs LINQPad license)   |
+| Class: LinqPad                                         | Collect the [EA context](LinqPad#use-ea-context) and pass it to [LinQPad](LinqPad) (Context, Element, Selelected, Tree Selected |
 | Class: LinqPad.Run                                     | Run LINQPad for a query and formats it as html, csv or text. |
 | Class: LinqPad.ReadHtml                                | Reads table 't1' from html and returns a DataTable (ready to output in EA Model Search Window)   |
 
