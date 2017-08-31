@@ -6,7 +6,7 @@ With 'Quick Search' you have EA Searches and hoTools [SQL](SQL) Searches at your
 - [Quick Search](#quick-search) with default Search Name defined in [Configuration](#configure) 
 - [Autocomplete](#autocomplete)Type the Search Name (Autocomplete)
 - [Fuzzy Find Search](#find-search) by typing a part of the Search Name with Blank to see all matching Searches
-- [Just type Blank](#find-search) to see all Searches. 
+- [Just type Blank](#find-search) to see all Searches (EA, [SQL](SQL), [LINQPad](LinqPad)). 
 
 The results you see in the EA Model Search Window, as usual.
 
@@ -29,6 +29,7 @@ At run time you may change the:
 - [SQL](SQL) Query file name ('mySql.sql') which is in the defined path (see: [Settings SQL ](SettingsSqlAndScript) )
   - mySearch.sql (see SQL Paths)
   - c:\..\..\mySearch.sql (absolute path)
+- [LINQPad](LinqPad) Query file (*.LINQ), LINQPad isn't part of hoTools
 
 ### Boost your Reviews
 
@@ -102,6 +103,7 @@ You can define a default 'Search Name' for a Quick Search. You may overwrite the
 - [Export csv from Clipboard to Excel](Export)
 - [Find Search](FindSearch)
 - [hoTools](hoTools)
+- [LINQPad](LinqPad)
 - [SQL](SQL)
 - [MdgBasic: Basic Searches and more](MdgBasic)
 - [MdgCompilation: Advanced Searches and more](MdgCompilation)

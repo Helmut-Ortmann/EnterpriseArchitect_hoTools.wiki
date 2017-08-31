@@ -7,7 +7,7 @@ Define what you see of:
 Here you define (see also Tooltips):
 
 - Show Addins
-  - [hoTools](hoTools) (Line style and mor)
+  - [hoTools](hoTools) (Line style and more)
   - [Find&Replace](FindAndReplace) 
   - As
     - Addin Tab in the Addin Window
@@ -33,9 +33,25 @@ Define the Search name for [Quick Search](QuickSearch):
 - absolute SQL file like c:\..\..\mySearch.sql
 
 ### SQL Paths
+
 Define the paths hoTools shall search for SQL. It is a semicolon separated list. You can always use the complete paths.
 
+
+### LINQPad
+
+[LINQPad](LinqPad) is an interactive Scratchpad for SQL, C#, VB, F#. It's not part of hoTools!
+
+To run complex SQL queries from EA just like other queries hoTools has this LinqPad interface:
+
+- LINQPadSupport
+- LINQPad path
+  - A semicolon separated list of folders hoTools can find your [LINQPad](LinqPad) query files (*.LINQ)
+- LPRun.exe path (in LINQPad installation folder)
+- Temp folder
+
+
 ### Load MDG during startup
+
 You may load the hoTools example MDGs
 - [hoToolsBasic.xml](MdgBasic)
 - [MdgCompilation.xml](MdgCompilation) 
@@ -61,6 +77,8 @@ Remember, you can define what you see!
 
 ## References
 
+- [Add-In simple](AddInSimple), supports [LinqToSql](LinqToSql)
+- [LINQPad](LinqPad)
 - [Auto Generate Name/Alias](AutoNumber) 
 - [Composite switch](Composite)
 - [Conveyed items](ConveyedItems)

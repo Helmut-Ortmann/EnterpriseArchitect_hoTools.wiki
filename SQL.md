@@ -1,6 +1,8 @@
 ## SQL
 
-Run an SQL script file like 'myScript.sql' or 'c:\mySearches\myScript.sql'.
+Run an SQL script file like 'myScript.sql' or 'c:\mySearches\myScript.sql'. 
+
+Note: hoTools also supports [LINQPad (not part of hoTools)](LinqPad) and [LINQ to SQL](LinqToSql).
 
 ![](http://i.imgur.com/X5k9J44.png)
 
@@ -114,6 +116,8 @@ see also: [Settings SQL](SettingsSqlAndScript)
 - [Find Search](FindSearch)
 - [Global Keys](Settings-Global-Keys)
 - [hoTools](hoTools)
+- [LINQPad (not part of hoTools)](LinqPad)
+- [LINQ to SQL)](LinqToSql)
 - [Settings SQL](SettingsSqlAndScript)
 - [SQL Macros](EaSqlMacros)
 - [SQL](SQL)

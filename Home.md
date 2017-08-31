@@ -36,6 +36,7 @@ The main features are:
   - [Macros](EaSqlMacro) like #TreeSelectedGUIDS#
   - [Templates](EaSqlTemplates) like insert 'SQL Branch Template'
 - [Scripts](Scripts)  Run a Script on SQL results
+- [LINQPad support](LinqPad)
 - [Hybrid Scripting](HybridScripting)
 - [Add-In support, ShapScript & more](addin)
 - [Overview](Overview)  Overview with all features
