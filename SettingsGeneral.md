@@ -44,11 +44,18 @@ Define the paths hoTools shall search for SQL. It is a semicolon separated list.
 To run complex SQL queries from EA just like other queries hoTools has this LinqPad interface:
 
 - LINQPadSupport
+- UseLINQPad connection  
+  - If selected hoTools doesn't tries to tell LINQPad which connection to use
+  - If not selected hoTools tells LINQPad which connection to us
+  - hoTools uses the LINQPad connection file to tell LINQPad which connection to use for the query 
 - LINQPad path
   - A semicolon separated list of folders hoTools can find your [LINQPad](LinqPad) query files (*.LINQ)
 - LPRun.exe path (in LINQPad installation folder)
-- Temp folder
+- LINQPad connection xml file The *.xml file where LINQPad stores the connections
+  - Help, Show LINQPad connections shows all defined LINQPad connections and there major properties 
+- Temp folder (folder for temp results)
 
+Note: [LINQPad](LinqPad) isn't part of hoTools but a great tool I love.
 
 ### Load MDG during startup
 

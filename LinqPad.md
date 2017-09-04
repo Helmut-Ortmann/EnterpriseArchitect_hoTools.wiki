@@ -13,6 +13,8 @@ The main benefits are:
 - Let the compiler find your typos 
 - Debug and powerful outputs
 - Run query per batch or [command](http://www.linqpad.net/lprun.aspx)
+- Tight integration in hoTools
+  - hoTools uses the fitting LINQPad connection
 
 ![LINQPad Connections](images/LinqPadConnection.png)
 
@@ -22,6 +24,7 @@ The main benefits are:
 - [AddInSimple](AddInSimple): Example to run a LINQPad query from your AddIn
 - [AddInSimple](AddInSimple): Example SQL Query to get the requirent types of the EAExample.eap
 - [AddInSimple](AddInSimple): Example XML Query to get your EA Searches from XML
+- [AddInSimple](AddInSimple): XML Query to output the availabel Database connections
 
 
 
@@ -204,6 +207,7 @@ LINQ to SQL is the solution for complex queries:
 - [LINQPad predicate builder](http://www.albahari.com/nutshell/predicatebuilder.aspx)
 - [LINQPad Tips & Tricks by Dan Clarke](https://www.danclarke.com/linqpad-tips-and-tricks)
 - [LINQ to SQL driver](https://github.com/linq2db/linq2db/wiki)
+- [Settings](SettingsGeneral#LINQPad)
 - [Tips&Tricks](Tips&Tricks)
 - Insides
   -  [Installation](Installation)
