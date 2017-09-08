@@ -183,7 +183,12 @@ Don't worry. LINQ to SQL tries to do a lot with SQL. Sometimes it easy doesn't a
 
 It's simple. Just write your query to list by "**write.ToList().AsEnumerable();**". After that, you can work with the query, and you are sure that LINQ to SQL doesn't translate it into SQL.
 
- 
+### Limitations
+
+hoTools shows the first table named 't1' as grid in the EA Model Search window. hoTools doesn't support:
+
+- LINQPad Hierachical views 
+- More than one table (hoTools shows only the first table/view) 
 
 ### Summary
 
