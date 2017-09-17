@@ -85,8 +85,8 @@ If Visual Studion can't find your code:
 
 ### References
 
--  [Add-In](AddIn.md)
--  [VS for Add-In](AddIn.md)
+-  [Add-In](AddIn)
+-  [VS for Add-In](AddIn)
 -  [EA Forum](http://www.sparxsystems.com.au/forums/smf/)
 
 #### Books
