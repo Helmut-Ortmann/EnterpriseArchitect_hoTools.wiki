@@ -46,7 +46,11 @@ I use
 In case of installation issues like can't load Add-In:
 - If you change an assembly version of a COM object of your Add-In (Root+every Window) you have to update the file information (collect by WIX or simply update the version)
 
+### Visual Studio
 
+![](images/VsBuild.png)
+![](images/VsAssembly.png)
+![](images/VsDebug.png)
 
 
 
