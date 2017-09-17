@@ -80,7 +80,12 @@ If you experience strange error messages during debugging (out of memory,..):
 
 - Select Enable native code debugging
 
+If Visual Studion can't find your code:
+- see [#ea-can't regiter-the-add-in]
+
 ### References
+
+- [EA Forum](http://www.sparxsystems.com.au/forums/smf/)
 
 #### Books
 
