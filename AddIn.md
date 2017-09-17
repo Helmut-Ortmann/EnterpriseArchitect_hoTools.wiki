@@ -43,6 +43,10 @@ I use
 
 
 ![Check installation witn EA Installation Inspector V2](images/EaInstallationInspectorV2.png)
+
+Visual Studio clean solution often helps!
+
+![Check installation witn EA Installation Inspector V2, error](images/EaInstallationInspectorV2error.png)
 In case of installation issues like can't load Add-In:
 - If you change an assembly version of a COM object of your Add-In (Root+every Window) you have to update the file information (collect by WIX or simply update the version)
 
