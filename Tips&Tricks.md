@@ -51,6 +51,23 @@ Most errors are simple, and sometimes it looks as if they suddenly (hopefully) d
 - If you use WIX Installer ensure thar the File entry is updated (harvest it and update file entry)
 - Be careful in COM constructors (Exceptions don't show up, your dll isn't loaded and you have no clue why)
 
+#### EA can't register the Add-In
+
+![]EaInstallationInspectorV2.png
+
+This may also happen when you DEBUG and use your Add-In. You are sure you have done everything right:
+
+-  [Run Inspector V2, by Adrian](https://exploringea.com/2015/11/18/ea-installation-inspectorv2/)
+-  If your Add-In is red: 
+  - Take the GUID of the Add-In dll and delete all occurences in your registry
+    -  Run regedit
+    -  F3
+    -  Search for GUID from your Add-In shown in Inspector
+    -  Delete Key(s), all, or until Inspector V2 can't find your Add-In dll
+  -  Install your Add-In or start debugging by building your application and     
+
+
+
 #### COM Objects
 
 The root dll of your Add-In and every window you want to register by EA/COM is a dll and have to be registered as COM object. Usually every dll is in a Project. If you change the Assembly version you have to update the register information.
