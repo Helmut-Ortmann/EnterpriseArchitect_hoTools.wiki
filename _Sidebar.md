@@ -108,5 +108,6 @@
 * [SQL to Clipboard](EaSqlError)
 * [Installation](Installation) 
 * [Implementation](Implementation) 
+* [Tips & Tricks](tips&tricks)
 * [Update Hyperlinks in Notes](UpdateHyperlinksInNotes)
 * [Update Activity Parameter](UpdateParameter)

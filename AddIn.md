@@ -5,6 +5,7 @@ With EA Add-Ins you can make marvelous things. Usually, you need some time to:
 - grasp the possibilities
 - avoid typical pitfalls
 - cope with the nuts and bolts
+- handle deployment
 
 ### AddInSimple
 
@@ -41,6 +42,12 @@ I use
 - [LinqToSql](LinqToSql) to develop complex and database independent queries
 
 
+![Check installation witn EA Installation Inspector V2](images/EaInstallationInspectorV2.png)
+In case of installation issues like can't load Add-In:
+- If you change an assembly version of a COM object of your Add-In (Root+every Window) you have to update the file information (collect by WIX or simply update the version)
+
+
+
 
 
 ### References
@@ -54,6 +61,7 @@ I use
 - [Non-admin installation of Add-Ins, by Adrian](https://exploringea.com/2016/05/26/non-admin-installation-of-addins/)
 - [Tutorial: C# Add-In in 10 minutes, by Geert Bellekens](https://bellekens.com/2011/01/29/tutorial-create-your-first-c-enterprise-architect-addin-in-10-minutes/)
 - [Implementation](Implementation#Structure)
+- [Tips & Tricks](tips&tricks)
 
 #### Books
 

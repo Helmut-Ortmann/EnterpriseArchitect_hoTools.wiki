@@ -53,7 +53,7 @@ Most errors are simple, and sometimes it looks as if they suddenly (hopefully) d
 
 #### EA can't register the Add-In
 
-![]EaInstallationInspectorV2.png
+![Check installation witn EA Installation Inspector V2](images/EaInstallationInspectorV2.png)
 
 This may also happen when you DEBUG and use your Add-In. You are sure you have done everything right:
 
