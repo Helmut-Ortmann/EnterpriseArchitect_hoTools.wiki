@@ -81,7 +81,7 @@ If you experience strange error messages during debugging (out of memory,..):
 - Select Enable native code debugging
 
 If Visual Studion can't find your code:
-- see [EA can't register the Add-In](tips&tricks#ea-can't register-the-add-in)
+- see [EA can't register the Add-In](Tips&Tricks#ea-can't-register-the-add-in)
 
 ### References
 
