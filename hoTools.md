@@ -58,6 +58,7 @@ You decide what you see and what you don't see. Configuration makes it possible!
 - [Hybrid Scripting](HybridScripting)
 - [LINQ to SQL](LinqToSql), Powerful alternative to SQL
 - [LINQPad, test your Code Snippet, LINQ to SQL](LINQPad)
+- [Move usage](MoveUsage)
 
 #### hoTools
 
@@ -77,6 +78,7 @@ You decide what you see and what you don't see. Configuration makes it possible!
 - [Find Usage](FindUsage)
 - [Locate Type](LocateType)
 - [Composite](Composite)
+- [Move usage](MoveUsage)
 - [Update Hyperlinks in Notes](UpdateHyperlinksInNotes)
 - Note / Constraint
   - [Add Note with Feature 'Note'](AddNoteOrConstraint)

@@ -13,6 +13,7 @@ hoTools supports additional useful features via the hoTools Menu entry "Do". Not
 | [Export SQL results to Excel](Export)          | Exports the SQL results of the current &lt;Search Name&gt; to Excel. No Excel is required. |
 | [Export CSV of Clipboard to Excel](Export)     | Export csv of Clipboard to Excel. No Excel is required.|
 | [Create Activity for Operation](CreateActivityForOperation)        | Create Activity from Operation    |
+| [Move usage of element to target element](MoveUsage)| Moves all usages like type, visualized in diagram to the scecond selected element in the diagram |
 | [Show Folder (Package if VC, Code)](ShowFolder) |  Show Folder for Version Control or Code)                                           |
 | [SQL to Clipboard](SqlToClipboard) |  Copy SQL for selected item to Clipboard                                           |
 | [Change Author Package (standard)](SqlToClipboard)                         | Select something on the Diagram. hoTools copies SQL and more to Cliboard                                          |
@@ -40,6 +41,10 @@ You can configure [Services](Services) for:
 - [Export SQL to Excel](Export)
 - [Export csv of Clipboard to Excel](Export)
 - [Create Activity from Operation](CreateActivityForOperation)
+- [Move usage of element to target element](MoveUsage)
 - [Services](Services)
+- [Set Diagram Style](DiagramGeneralStyles)
 - [Show Folder](ShowFolder)
+- [SQL to Clipboard](SqlToClipboard)
 - [Update Activity Parameter](UpdateParameter)
+- [Update Hyperlinks in Notes](UpdateHyperlinksInNotes)
