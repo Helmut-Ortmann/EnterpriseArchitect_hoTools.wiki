@@ -35,7 +35,7 @@ Example:
 ### References
 
 -  [Port handling](Port)
--  [Port move](hoTools#hoTools-full)
+-  [Port move](hoTools#hotools-full)
 -  [General Settings](SettingsGeneral)
 
 #### Books
