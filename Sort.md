@@ -1,6 +1,6 @@
 ## Sort
 
-Sort EA elements. Currently it supports:
+Sort EA elements. Currently, it supports:
 - Alphabetic sorting (vertical or horizontal)
 - Space elements
 
@@ -25,12 +25,12 @@ Sort EA elements. Currently it supports:
 
 ### Tip
 
-Select a a lot and deselect the not needed elements. Escpecially in case of ports this boosts selecting the wanted ports.
+Select a lot and deselect the not needed elements. Especially in case of ports, this boosts selecting the wanted ports.
 
 Example:
 
 1. Select whole class with all its Ports
-2. Deselect Class to only handle the Ports
+2. Deselect Class only handle the Ports
 
 
 
