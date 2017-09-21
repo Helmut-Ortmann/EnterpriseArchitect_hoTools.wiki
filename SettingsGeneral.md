@@ -97,7 +97,7 @@ Remember, you can define what you see!
 - [Locate Type](LocateType)
 - [Port](Port)
   - [Port synchronization](PortSynchronization)
-  - [Port sort][Sort]
+  - [Port sort](Sort)
 - [Quick Search](QuickSearch)
 - [Reverse direction of diagram link](Port)
 - [Update Parameter](UpdateParameter)         
