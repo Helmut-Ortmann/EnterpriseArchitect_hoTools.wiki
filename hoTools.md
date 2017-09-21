@@ -54,11 +54,16 @@ You decide what you see and what you don't see. Configuration makes it possible!
 
 - [Add-In](AddIn), unleash the power of Add-Ins
 - [AddInSimple the show case to develop yout Add-In](AddinSimple)
-- [Tips&Tricks](Tips&Tricks)
+- [General Settings](SettingsGeneral)
 - [Hybrid Scripting](HybridScripting)
 - [LINQ to SQL](LinqToSql), Powerful alternative to SQL
 - [LINQPad, test your Code Snippet, LINQ to SQL](LINQPad)
 - [Move usage](MoveUsage)
+- [Port handling](Port)
+- [Port move](hoTools#hoTools-full)
+- [Sort](Sort)
+- [Tips&Tricks](Tips&Tricks)
+
 
 #### hoTools
 
@@ -79,6 +84,7 @@ You decide what you see and what you don't see. Configuration makes it possible!
 - [Locate Type](LocateType)
 - [Composite](Composite)
 - [Move usage](MoveUsage)
+- [Sort](Sort)
 - [Update Hyperlinks in Notes](UpdateHyperlinksInNotes)
 - Note / Constraint
   - [Add Note with Feature 'Note'](AddNoteOrConstraint)
@@ -102,6 +108,7 @@ You decide what you see and what you don't see. Configuration makes it possible!
   - [LINQ to SQL](LinqToSql), the powerful alternative to SQL for your [Add-In](AddIn) (write once use everywhere)
   - [Hybrid Scripting](HybridScripting)
 - Insides
+  -  [Add-In](AddIn) 
   -  [Installation](Installation)
   -  [Implementation](Implementation)  
 
