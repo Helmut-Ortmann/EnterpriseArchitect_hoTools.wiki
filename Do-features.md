@@ -33,7 +33,7 @@ hoTools supports additional useful features via the hoTools Menu entry "Do". Not
 
 - [Settings General](SettingGeneral)
 
-You can configure [Services](Services) for:
+Most of the features are also available as [One Click Service](Services). You can configure [Services](Services) for:
 
 - [Keys](Toolbar)
 - [Toolbar](GlobalKeys)
