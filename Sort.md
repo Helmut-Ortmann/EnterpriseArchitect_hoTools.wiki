@@ -16,10 +16,8 @@ Sort EA elements. Currently, it supports:
 ### From
 ![](images/SortAlphabeticStart.png)
 
-### To
-![](images/MoveUsage2.png)
 
-### Do Dialog
+### To
 
 ![](images/SortAlphabeticResult.png)
 
@@ -36,9 +34,9 @@ Example:
 
 ### References
 
-[Port handling](Port)
-[Port move](hoTools#hoTools-full)
-[General Settings](SettingsGeneral)
+-  [Port handling](Port)
+-  [Port move](hoTools#hoTools-full)
+-  [General Settings](SettingsGeneral)
 
 #### Books
 
