@@ -50,9 +50,32 @@ AddInSimple show you the following LINQPad features:
  
 See also: [Useful hoTools function](LinqToSql#useful-hotools-functions)
 
+### Deployment
+
+Deployment is done with [WIX Toolset](http://wixtoolset.org/). The WIX Setup project 'AddInSimple_Setup' generates a *.msi file.
+
+The major files are:
+
+| Name                  | Description                                                                             |
+|-----------------------|-----------------------------------------------------------------------------------------|
+| Collect\              | Batch file to get the Component definitions of COM objects to include in Files.wxs      |
+| Script\               | Script files to change the AddInSimple.msi filename to e.g. 'AddinSimple 1.0.7.msi'     |
+| Product.wxs           | The Product definition with version & more                                              |
+| Files.wxs             | The files to include                                                                    |
+| Directory.wxs         | The directories                                                                         |
+
+#### Deployment Project
+
+![](images/AddInSimpleDeploymentInstaller.png)
+![](images/AddInSimpleDeploymentBuildEvents.png)
+
+You may check if the COM objects / dll's are correctly registered with [EA Installtion Inspector](https://community.sparxsystems.com/community-resources/772-ea-installation-inspector) by: 
+
+![Check installation witn EA Installation Inspector V2](images/EaInstallationInspectorV2.png)
+
 ### Implementation
 
-You find it as part of open source software hoTools.
+You find it as part of the open source software hoTools.
 
 ![AddinSimple on GITHUB](images/AddInSimpleGITHub.png)
 ![AddinSimple on GITHUB](images/DependenciesGraph.png)
@@ -62,7 +85,11 @@ See:
 - [AddinSimple on GITHUB](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools)
 - [Add-In](AddIn)
 
+### VS 2017
 
+![](images/VsBuild.png)
+![](images/VsAssembly.png)
+![](images/VsDebug.png)
 
 
 ### References
@@ -71,11 +98,12 @@ See:
 - [AddinSimpleSetup: C#/WIX Example Installation Project for AddinSimple](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/AddInSimpleSetup)
 - [Tip&Tricks](tips&tricks)
 - [SPARX Tricks and Traps Add-In Deployment](http://sparxsystems.com/enterprise_architect_user_guide/13.5/automation/tricksandtraps.html)
-- [EA Installation Inspector V2, by Adrian](https://exploringea.com/2015/11/18/ea-installation-inspectorv2/)
+- [EA Installtion Inspector](https://community.sparxsystems.com/community-resources/772-ea-installation-inspector)
 - [Non-admin installation of Add-Ins, by Adrian](https://exploringea.com/2016/05/26/non-admin-installation-of-addins/)
 - [Tutorial: C# Add-In in 10 minutes, by Geert Bellekens](https://bellekens.com/2011/01/29/tutorial-create-your-first-c-enterprise-architect-addin-in-10-minutes/)
 - [Implementation](Implementation#Structure)
 - [Installation](Installation)
+- [WIX](http://wixtoolset.org/)
 
 #### Books
 
