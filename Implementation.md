@@ -95,10 +95,11 @@ I use WIX to generate the *.msi file. The structure is:
 
 hoTools does communication with EA via [Windows COM](https://en.wikipedia.org/wiki/Component_Object_Model). 
 
-Check your registration with: [EA Installation Inspector V4](https://community.sparxsystems.com/community-resources/772-ea-installation-inspector)
+Check your registration with [EA Installation Inspector V4](https://community.sparxsystems.com/community-resources/772-ea-installation-inspector)
 
 What you need to know:
 
+- Without proper COM objects, EA won't load you Add-In (the error message is almost meaningless for most people)
 - COM Objects 
   - hoToolsRoot (Add-In root)
   - hoToolsGui (hoToolsGui)
@@ -110,7 +111,7 @@ What you need to know:
   - You have to include COM objects with their registration in your Files.wxs
     - run the Collect batch to extract registration information from *.dll
     - insert in your files.wxs component 
-  - If you change the Assembly version of a COM object you have to adapt the registration information in Files.wxs component. You can do it by [WIX](http://wixtoolset.org/) or simply by updating the version. 
+  - If you change the Assembly version of a COM object, you have to adapt the registration information in Files.wxs component. You can do it by [WIX](http://wixtoolset.org/) or simply by updating the version. 
 - Check with [EA Installation Inspector V4](https://community.sparxsystems.com/community-resources/772-ea-installation-inspector)
 
 ##### Registration in Code
