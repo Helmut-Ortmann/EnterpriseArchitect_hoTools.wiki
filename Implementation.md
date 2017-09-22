@@ -82,15 +82,58 @@ The files are also accessible via hoTools, Help menu.
 * %APPDATA%\Sparx Systems\EA\hoTools_LastSql.txt (The SQL string send to database)
 * %APPDATA%\Sparx Systems\EA\hoTools_SqlTemplatesAndMacros.txt (hoTools Macros and templates, after first SQL execution)
 
+### Deployment
+
+I use WIX to generate the *.msi file. The structure is:
+
+- Project Properties for general things like name of *.msi file
+- Product.wxs (general information of the product)
+- Files.wxs (Which files to include)
+- Directories (Usually no need to change)
+
+#### COM Objects
+
+hoTools does communication with EA via [Windows COM](https://en.wikipedia.org/wiki/Component_Object_Model). 
+
+Check your registration with: [EA Installation Inspector V4](https://community.sparxsystems.com/community-resources/772-ea-installation-inspector)
+
+What you need to know:
+
+- COM Objects 
+  - hoToolsRoot (Add-In root)
+  - hoToolsGui (hoToolsGui)
+  - hoSqlGui (SQL GUI)
+  - hoFindAndReplaceGui (Find and replace GUI)
+- Register COM objects
+  - You have to register COM objects
+  - You have to say Visual Studio what a COM object is
+  - You have to include COM objects with their registration in your Files.wxs
+    - run the Collect batch to extract registration information from *.dll
+    - insert in your files.wxs component 
+  - If you change the Assembly version of a COM object you have to adapt the registration information in Files.wxs component. You can do it by [WIX](http://wixtoolset.org/) or simply by updating the version. 
+- Check with [EA Installation Inspector V4](https://community.sparxsystems.com/community-resources/772-ea-installation-inspector)
+
+##### Registration in Code
+
+The easiest way is to control registration via [Attributes] in code.
+
+    [ComVisible(true)]
+    [ClassInterface(ClassInterfaceType.None)]
+    [Guid("82A06E9C-7568-4E4B-8D2C-A53B8D9A7272")]
+    [ProgId("hoTools.hoToolsGui")]
+    [ComDefaultInterface(typeof(IHoToolsGui))]
+
 ### References
 
 - [Add-In](AddIn)
+- [EA Installation Inspector V4](https://community.sparxsystems.com/community-resources/772-ea-installation-inspector)
 - [Set Diagram Style](DiagramGeneralStyles) / [Diagram completeness marker](DiagramNodeIncompleteLinks)
 - [Hybrid Scripting](HybridScripting)
 - [Hybrid Scripting in SPARX Community](http://community.sparxsystems.com/community-resources/1065-use-c-java-for-your-vb-script)
 - [hoTools](hoTools)
 - [SQL](SQL)
 - [Find&Replace](FindAndReplace)
+- [WIX](http://wixtoolset.org/)
 - Settings
   * [General](SettingsGeneral)
   * [LineStyle](Settings_Default_Linestyle)
