@@ -42,13 +42,16 @@ I use
 - [LinqToSql](LinqToSql) to develop complex and database independent queries
 
 
-![Check installation witn EA Installation Inspector V2](images/EaInstallationInspectorV2.png)
+![Check installation with EA Installation Inspector V4](images/EaInstallationInspectorV2.png)
 
 Visual Studio clean solution often helps!
 
 ![Check installation witn EA Installation Inspector V2, error](images/EaInstallationInspectorV2error.png)
+
 In case of installation issues like can't load Add-In:
+
 - If you change an assembly version of a COM object of your Add-In (Root+every Window) you have to update the file information (collect by WIX or simply update the version)
+- [EA Installation Inspector](https://community.sparxsystems.com/community-resources/772-ea-installation-inspector)
 
 ### Visual Studio
 
@@ -60,12 +63,13 @@ In case of installation issues like can't load Add-In:
 
 ### References
 
+- [Implementation COM Objects](Implementation#deployment)
 - [AddInSimple the show case to develop yout Add-In](AddinSimple)
 - [AddInSimple: C# Example Addin with Shape Script extension](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/AddInSimple)
 - [AddinSimpleSetup: C#/WIX Example Installation Project for AddinSimple](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/AddInSimpleSetup)
 - [Tip&Tricks](tips&tricks)
 - [SPARX Tricks and Traps Add-In Deployment](http://sparxsystems.com/enterprise_architect_user_guide/13.5/automation/tricksandtraps.html)
-- [EA Installation Inspector V2, by Adrian](https://exploringea.com/2015/11/18/ea-installation-inspectorv2/)
+- [EA Installation Inspector V4, by Adrian](https://community.sparxsystems.com/community-resources/772-ea-installation-inspector)
 - [Non-admin installation of Add-Ins, by Adrian](https://exploringea.com/2016/05/26/non-admin-installation-of-addins/)
 - [Tutorial: C# Add-In in 10 minutes, by Geert Bellekens](https://bellekens.com/2011/01/29/tutorial-create-your-first-c-enterprise-architect-addin-in-10-minutes/)
 - [Implementation](Implementation#Structure)

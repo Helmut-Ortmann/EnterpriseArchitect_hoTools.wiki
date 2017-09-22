@@ -126,6 +126,7 @@ The easiest way is to control registration via [Attributes] in code.
 
 ### References
 
+- [Add-In simple](AddInSimple)
 - [Add-In](AddIn)
 - [EA Installation Inspector V4](https://community.sparxsystems.com/community-resources/772-ea-installation-inspector)
 - [Set Diagram Style](DiagramGeneralStyles) / [Diagram completeness marker](DiagramNodeIncompleteLinks)

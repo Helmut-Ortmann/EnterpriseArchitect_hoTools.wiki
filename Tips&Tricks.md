@@ -23,8 +23,9 @@ There are lot more great references and people who share their knowledge. Thanks
 Most EA developer fear it: EA can't find your precious Add-In and gives a meaningless error code. 
 My ways are: Use a good example, run it, change it. For me a great help was:
 
+- [Deployment](Implementation#deployment)
 - [Add-In example](AddIn)
-- [EA Installation Inspector V2, by Adrian](https://exploringea.com/2015/11/18/ea-installation-inspectorv2/)
+- [EA Installation Inspector, by Adrian](https://community.sparxsystems.com/community-resources/772-ea-installation-inspector)
 - [Non-admin installation of Add-Ins](https://exploringea.com/2016/05/26/non-admin-installation-of-addins/)
 - [Tutorial: C# Add-In in 10 minutes, by Geert Bellekens](https://bellekens.com/2011/01/29/tutorial-create-your-first-c-enterprise-architect-addin-in-10-minutes/)
 - Do everything once more, step by step (boring, I know, but sometimes it helps)
@@ -85,9 +86,14 @@ If Visual Studion can't find your code:
 
 ### References
 
+
 -  [Add-In](AddIn)
--  [Visual Studio for Add-In](AddIn#visual-studio)
+-  [Add-In simple](AddInSimple)
+-  [Deployment](Implementation#deployment)
 -  [EA Forum](http://www.sparxsystems.com.au/forums/smf/)
+-  [EA Installtion Inspector](https://community.sparxsystems.com/community-resources/772-ea-installation-inspector)
+-  [Visual Studio for Add-In](AddIn#visual-studio)
+
 
 #### Books
 
