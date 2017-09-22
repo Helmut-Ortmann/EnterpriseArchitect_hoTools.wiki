@@ -130,6 +130,13 @@ hoTools:[LinqToSql](LinqToSql) provides some [useful helper functions](LinqToSql
 - Enter the query and execute
 
 ![LINQPad Connections](images/LinqPadConnection.png)
+
+#### Just a few clicks
+
+With the LINQPad templates you can quickly explore your repository.
+
+![](images\LinqPadSimpleQuery.png)
+![](images\LinqPadEasyWhere.png)
  
 ##### Providers
 
