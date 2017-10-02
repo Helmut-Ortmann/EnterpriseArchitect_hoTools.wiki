@@ -37,6 +37,7 @@ The file is structered in the following Chapters:
 - [DiagramObject Styles](DiagramObjectStyles)
 - [DiagramLinkStyle](DiagramLinkStyles)
 - [Auto Counter Name/Alias](AutoNumber), [You have to enable it.](SettingsGeneral)
+- [Port Labels](PortLabel)
 
 ### Examples
 

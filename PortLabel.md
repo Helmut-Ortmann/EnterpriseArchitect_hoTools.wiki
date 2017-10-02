@@ -7,6 +7,11 @@ You want the Labels of
 
 aligned with two Clicks?
 
+You want to:
+
+- ['RL' Rotate Label](RotateLabel)
+- ['<L' Move Label right, left, up and down](MoveLabel)
+
 ## Procedure
 
 1. Select all in Diagram (CTRL+A)
@@ -26,7 +31,7 @@ aligned with two Clicks?
 
 ## Configuration
 
-In Settings.json you can set the values for 'AL' (default label 1) and 'AL2' (default label 2). With 'File, Settings, Settings JSON' you can change the settings.
+In [Settings.json](SettingsJason) you can set the values for 'AL' (default label 1) and 'AL2' (default label 2). With 'File, Settings, Settings JSON' you can change the settings.
 
     "PortAlignment":
     [
