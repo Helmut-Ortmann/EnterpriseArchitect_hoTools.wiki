@@ -29,7 +29,7 @@ hoTools support the following features:
 ## Procedure
 
 1. Select Classifiers (Activity, Action, Class, Block,..)
-2. Click 'SP'=Show Port, 'HP'=Hide Port, 'SPL'=Show Port Label, 'HPL'=Hide Port Label, 'HP'=Hide Port, 'SPT'=Show Port Type, 'HPT'=Hide Port Type
+2. Click 'SP'=Show Port, 'HP'=Hide Port, 'SPL'=Show Port Label, 'HPL'=Hide Port Label, 'SPT'=Show Port Type, 'HPT'=Hide Port Type
 
 ## Description
 
