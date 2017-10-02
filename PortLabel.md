@@ -14,9 +14,9 @@ hoTools support the following features:
 
 - [Port summary](Port)
 - [Show and Hide Port ('SP', 'HP', 'SPL', 'HPL', 'HPT')](PortShow)
-- [rotate Port Label ('RL')](RotateLabel)
+- [Rotate Port Label ('RL')](RotateLabel)
 - [Default Port Label layout ('AL', 'AL2')](PortLabel)
-- [Move Port ('<L','>L', '/\L','\/L')](PortMove)
+- [Move Port ('<','>', '/\','\/')](PortMove)
 - [Move Port Label ('<L','>L', '/\L','\/L')](MoveLabel)
 - [Locate Part or Port Type](LocateType)
 
