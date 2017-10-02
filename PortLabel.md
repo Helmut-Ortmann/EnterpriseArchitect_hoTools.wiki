@@ -7,10 +7,18 @@ You want the Labels of
 
 aligned with two Clicks?
 
-You want to:
 
-- ['RL' Rotate Label](RotateLabel)
-- ['<L' Move Label right, left, up and down](MoveLabel)
+## Features
+
+hoTools support the following features:
+
+- [Port summary](Port)
+- [Show and Hide Port ('SP', 'HP', 'SPL', 'HPL', 'HPT')](PortShow)
+- [rotate Port Label ('RL')](RotateLabel)
+- [Default Port Label layout ('AL', 'AL2')](PortLabel)
+- [Move Port ('<L','>L', '/\L','\/L')](PortMove)
+- [Move Port Label ('<L','>L', '/\L','\/L')](MoveLabel)
+- [Locate Part or Port Type](LocateType)
 
 ## Procedure
 
@@ -20,10 +28,12 @@ You want to:
 ### Select 
 
 ![](images/PortLabel1.png)
+![](images/PortLabel4.png)
 
 ### Default 1
 
 ![](images/PortLabel2.png)
+![](images/PortLabel5.png)
 
 ### Default 2
 

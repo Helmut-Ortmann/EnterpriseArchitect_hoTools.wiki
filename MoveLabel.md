@@ -5,121 +5,39 @@ You want to move Labels of
 - Port
 - Required and Provided Interface
 
+## Features
 
-You want to:
+hoTools support the following features:
 
-- ['RL' Rotate Label](RotateLabel)
-- ['AL' Set Labels to default 1](PortLabel)
-- ['AL2' Set Labels to default 2](PortLabel)
+- [Port summary](Port)
+- [Show and Hide Port ('SP', 'HP', 'SPL', 'HPL', 'HPT')](PortShow)
+- [rotate Port Label ('RL')](RotateLabel)
+- [Default Port Label layout ('AL', 'AL2')](PortLabel)
+- [Move Port ('<L','>L', '/\L','\/L')](PortMove)
+- [Move Port Label ('<L','>L', '/\L','\/L')](MoveLabel)
+- [Locate Part or Port Type](LocateType)
 
 ## Procedure
 
-1. Select 
-2. Click on RL (Rotate Label) 
+1. Select Port or Required Interface or Provided Interface
+2. Click on 
 
-### Select 
 
-![](images/PortLabel1.png)
+## Move Label 
 
-### Default 1
+### Port Label (Name:Type)
+![](images/MoveLabel.png)
 
-![](images/PortLabel2.png)
+### Rqeuired and Provided Interface
 
-### Default 2
+![](images/MoveLabel2.png)
 
-![](images/PortLabel3.png)
 
 ## Configuration
 
-In [Settings.json](SettingsJason) you can set the values for 'AL' (default label 1) and 'AL2' (default label 2). With 'File, Settings, Settings JSON' you can change the settings.
+See: [Settings General](SettingsGeneral)
 
-    "PortAlignment":
-    [
-    // Port alignment settings. Two sets consistent of:
-    // - Port
-    // - Interface (RequiredInterface, ProvidedInterface)
-    // Alignment of Port and RequiredInterface, ProvidedInterface
-    // Alignment of labels to set the label position
-    // Alignment: 0=left, 1=center, 2=right
-    // Rotation: 0=none, 1=clockwise, -1=anti clockwise
-    { 
-      "Type":  "Port",
-      "XLeft":  "-80",
-      "YLeft":  "0",
-      "AlignmentLeft": "0",
-      "RotationLeft": "0",
-      "XRight":  "20",
-      "YRight":  "0",
-      "AlignmentRight": "0",
-      "RotationRight": "0",
-      "XTop":  "0",
-      "YTop":  "-90",
-      "AlignmentTop": "0",
-      "RotationTop": "1",
-      "XBottom":  "0",
-      "YBottom":  "50",
-      "AlignmentBottom": "0",
-      "RotationBottom": "1"
-    },
-    { 
-      "Type":  "Interface",
-      "XLeft":  "-80",
-      "YLeft":  "0",
-      "AlignmentLeft": "0",
-      "RotationLeft": "0",
-      "XRight":  "50",
-      "YRight":  "0",
-      "AlignmentRight": "0",
-      "RotationRight": "0",
-      "XTop":  "0",
-      "YTop":  "-80",
-      "AlignmentTop": "0",
-      "RotationTop": "1",
-      "XBottom":  "0",
-      "YBottom":  "70",
-      "AlignmentBottom": "0",
-      "RotationBottom": "1"
-    }, // second set of default values, usually inside/outside parent classifier
-    { 
-      "Type":  "Port1",
-      "XLeft":  "25",
-      "YLeft":  "0",
-      "AlignmentLeft": "0",
-      "RotationLeft": "0",
-      "XRight":  "-140",
-      "YRight":  "0",
-      "AlignmentRight": "0",
-      "RotationRight": "0",
-      "XTop":  "0",
-      "YTop":  "30",
-      "AlignmentTop": "0",
-      "RotationTop": "1",
-      "XBottom":  "0",
-      "YBottom":  "-105",
-      "AlignmentBottom": "0",
-      "RotationBottom": "1"
-    },
-    { 
-      "Type":  "Interface1",
-      "XLeft":  "60",
-      "YLeft":  "0",
-      "AlignmentLeft": "0",
-      "RotationLeft": "0",
-      "XRight":  "-100",
-      "YRight":  "0",
-      "AlignmentRight": "0",
-      "RotationRight": "0",
-      "XTop":  "0",
-      "YTop":  "65",
-      "AlignmentTop": "0",
-      "RotationTop": "1",
-      "XBottom":  "0",
-      "YBottom":  "-120",
-      "AlignmentBottom": "0",
-      "RotationBottom": "1"
-    }
-    ]
-
+![](images/SettingsPortParameterPin.png)
 
 ## References
 - [Locate Type](LocateType)

@@ -1,0 +1,40 @@
+# Port Move
+
+You want to move a Port:
+
+- Around the edge
+- From one edge to another
+
+
+## Features
+
+hoTools support the following features:
+
+- [Port summary](Port)
+- [Show and Hide Port ('SP', 'HP', 'SPL', 'HPL', 'HPT')](PortShow)
+- [rotate Port Label ('RL')](RotateLabel)
+- [Default Port Label layout ('AL', 'AL2')](PortLabel)
+- [Move Port ('<L','>L', '/\L','\/L')](PortMove)
+- [Move Port Label ('<L','>L', '/\L','\/L')](MoveLabel)
+- [Locate Part or Port Type](LocateType)
+
+## Picture Move Port
+
+![](images/PortMove1.png)
+
+
+
+## Configure
+
+See: [Settings General](SettingsGeneral)
+
+![](images/SettingsPortParameterPin.png)
+
+
+## References
+- [Locate Type](LocateType)
+- [Port Synchronization](PortSynchronization)
+- [Settings General](SettingsGeneral)
+- [Port handling](Port)
+- [Port move](hoTools#hoTools-full)
+- [General Settings](SettingsGeneral)
