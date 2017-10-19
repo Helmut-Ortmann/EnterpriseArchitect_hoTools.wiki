@@ -5,9 +5,12 @@
 Run your *.sql file and output it to Excel. Just enter the SQL name. You may use [Autocomplete](FindSearch#autocomplete) or [Fuzzy](FindSearch#find-search) to find your SQL Search.
 
 1. Enter SQL name ([Find Search](FindSearch))
+2. Run SQL Search
 3. Do, Run and export SQL results to Excel
 
 ![](images/SqlToExcel.png)
+
+![](images/SqlPath.png)
 
 ## Clipboard to Excel
 
