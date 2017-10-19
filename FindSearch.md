@@ -33,9 +33,9 @@ Type the starting characters of your search. Autocomplete shows you the search.
 
 ### Find Search 
 
-Type Blank in the Empty "Quick Search" field and get all available Searches.
+Type 'Tab' or 'ALT' or 'Blank' in the Empty "Quick Search" field and get all available Searches.
 
-Type some characters and then Blank. hoTools find matching searches. See:
+Type some characters and then 'Tab' or 'ALT' or 'Blank'. hoTools find matching searches. See:
 
 ![](images/QuickSearchFind.png)
 
