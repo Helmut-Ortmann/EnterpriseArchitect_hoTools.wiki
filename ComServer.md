@@ -17,7 +17,7 @@ See also the example Script: [hoDemoRunSql.vb](hoDemoRunSql)
 	rep.EnsureOutputVisible("Script") 
 	' Run the SQL
 	' par 1: EA Search-name, SQL relative file (SQL Paths in Settings) or absolute file
-    ' par 2: <Search Term>, supports wild cards ('%','*','_','?'), see Wiki on GitHub
+    ' par 2: &lt;Search Term>, supports wild cards ('%','*','_','?'), see Wiki on GitHub
 	m.SearchRun "d:\temp\sql\Branch.sql", ""
 ~~~
 

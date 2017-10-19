@@ -9,7 +9,7 @@ Sometimes the Composite Diagram of an Element is hard to find.
 
 
 1. Select Element in Browser or Diagram
-2. Click on Composite <=>
+2. Click on Composite &lt;=>
 3. hoTools selects the associated Composite Diagram in the Browser
 
 ### From Composite Diagram to Element

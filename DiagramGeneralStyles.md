@@ -165,8 +165,8 @@ Example for Diagram Objects/Nodes:
 
 You find the configuration:
 
-  - c:\users\<user>\AppData\Local\Apps\hoTools\Settings.json   Delivery settings
-  - c:\users\<user>\AppData\Roaming\ho\hoTools\Settings.json   Current settings
+  - c:\users\&lt;user>\AppData\Local\Apps\hoTools\Settings.json   Delivery settings
+  - c:\users\&lt;user>\AppData\Roaming\ho\hoTools\Settings.json   Current settings
 
 ### General
 
