@@ -1,27 +1,39 @@
-## Export Excel & co
+# Export Excel & co
 
-**You have run a query with EA or hoTools:**
+## SQL to Excel
 
-- EA: Copy result to Clipboard (CTRL+A, CTRL+C)
+Run your *.sql file and output it to Excel.Just enter the query/SQL name. You may use Autocomplete.
+
+![](images/SqlToExcel.png)
+
+## Clipboard to Excel
+
+- Run your Query (EA, or hoTools)
+  - e.g.: [Quick Search](QuickSearch) 
+- EA shows the results in the Model Search Window
+- Select all or the needed rows
+  -  You may use the EA  
+- Copy result to Clipboard (CTRL+A, CTRL+C)
 - hoTools: [Do](Do-features), Export csv of Clipboard to Excel (you don't need Excel)
 
-Note: csv has some limitations. Notes, special characters may cause issues.
+Note: csv has some limitations. Notes, special characters may cause issues. If you experience trouble, do hide the Notes column or use the SQL to Excel functionality.
+
+### Menu Do 
+![](images/DoExport.png)
+
+## Results in Excel
 
 ![](images/ExportResultsToExcel.png)
 
 
-**You want your hoTools SQL query in Excel with Clipboard and so:**
-
-- hoTools: Choose your hoTools SQL Search (e.g. in [Quick Search](QuickSearch)
-- hoTools: [Do](Do-features), Export SQL to Excel (you don't need Excel)
 
 
-![](images/DoExport.png)
 
+## Menu Do
 
 Note that these Menu entries may be dependent on your [General Settings](SettingsGeneral) and you may not see all.
 
-## Menu Do
+
 
 Besides Export from *.csv or hoTools [SQL](Sql) the Menu Do contains some further useful features:
 
@@ -41,14 +53,14 @@ Besides Export from *.csv or hoTools [SQL](Sql) the Menu Do contains some furthe
 ### Menu Do in SQL and Script
 ![](images/MenuSqlDo.png)
 
-##Configuration
+## Configuration
 
 see: [Setting SQL + Script](SettingsSqlAndScript)
 
 ![](images/SettingsSqlAndScript)
 
 
-##References
+## References
 
 - [Menu Do](Do-features)
 - [Execute Search](ExecuteSearch)
