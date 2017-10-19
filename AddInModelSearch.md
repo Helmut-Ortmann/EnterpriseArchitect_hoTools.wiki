@@ -54,7 +54,7 @@ The simple query make with EA Query or SQL. For the complex queries concider Add
    CTRL+F, New Search
 5. Store your Search
 6. You find the defined Search in the Category 'My Searches'
-7. EA stores all your Searches in c:\Users\&lt;user>\AppData\Roaming\Sparx Systems\EA\Search Data\EA_Search.xml
+7. EA stores all your Searches in c:\Users\\&lt;user>\AppData\Roaming\Sparx Systems\EA\Search Data\EA_Search.xml
 
 ### Example
 

@@ -58,10 +58,10 @@ The SQL Path is defined in [Settings SQL and Scripts](SettingsSqlAndScript). It 
 
 The default EA-Searches are shipped with hoTools together with the dlls in:
 
-- users\\&lt;userName>\AppData\Local\Apps\hoTools\
+- users\\\&lt;userName>\AppData\Local\Apps\hoTools\
  - EaStandardSearches.json
  - UserSearches.json Example to specify user Searches, copy into:
-   - users\\&lt;userName>\Roaming\ho\hoTools\ 
+   - users\\\&lt;userName>\Roaming\ho\hoTools\ 
 
 See also:
 - [Installation](Installation.md).
