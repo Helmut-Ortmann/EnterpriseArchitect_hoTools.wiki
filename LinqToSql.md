@@ -35,8 +35,8 @@ Try develop your [Add-In](AddIn) with the example [AddInSimple](AddInSimple) del
                     // Run LINQ query to dataTable
                     dt = LinqUtil.RunLinq2DbAdvanced(provider, connectionString);
                     // Make EA xml
-                    OrderedEnumerableRowCollection<DataRow> rowsAdvanced = from row in dt.AsEnumerable()
-                        orderby row.Field<string>(dt.Columns[0].Caption)
+                    OrderedEnumerableRowCollection&lt;DataRow> rowsAdvanced = from row in dt.AsEnumerable()
+                        orderby row.Field&lt;string>(dt.Columns[0].Caption)
                         select row;
                     xml = Util.MakeXml(dt, rowsAdvanced);
 
@@ -94,7 +94,7 @@ Try develop your [Add-In](AddIn) with the example [AddInSimple](AddInSimple) del
 
                 select new
                 {
-                    Type = $"Req:<<{g.Key}>>",
+                    Type = $"Req:&lt;&lt;{g.Key}>>",
                     Prozent = $"{ (float)g.Count() * 100 / countReq:00.00}%",
                     Count = g.Count(),
                     Total = countReq
@@ -131,8 +131,8 @@ You can see them running in [AddInSimpl](AddInSimple).
 Usually you create a DataTable and converts it via 'xml = Util.MakeXmlFromDataTable(dt)' to EA xml. Here you may do some additional finishing. 
 
                     // Make EA xml from DataTable
-                    OrderedEnumerableRowCollection<DataRow> rowsAdvanced = from row in dt.AsEnumerable()
-                        orderby row.Field<string>(dt.Columns[0].Caption)
+                    OrderedEnumerableRowCollection&lt;DataRow> rowsAdvanced = from row in dt.AsEnumerable()
+                        orderby row.Field&lt;string>(dt.Columns[0].Caption)
                         select row;
                     // Convert query into xml
                     xml = Util.MakeXml(dt, rowsAdvanced);
