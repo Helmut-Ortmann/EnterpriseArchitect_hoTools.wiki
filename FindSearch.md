@@ -1,6 +1,6 @@
 ## Find an execute Search
 
-To find and execute your Search you type in the <Search Name> field:
+To find and execute your Search you type in the &lt;Search Name> field:
 
 - [Autocomplete](#autocomplete) Type the Search Name (Autocomplete)
 - [Fuzzy Find Search](#find-search) by typing a part of the Search Name with Blank to see all matching Searches
