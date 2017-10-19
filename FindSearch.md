@@ -4,7 +4,7 @@ To find and execute your Search you type in the <Search Name> field:
 
 - [Autocomplete](#autocomplete) Type the Search Name (Autocomplete)
 - [Fuzzy Find Search](#find-search) by typing a part of the Search Name with Blank to see all matching Searches
-- [Just type Blank](#find-search) to see all Searches. 
+- [Just type Tabulator, ALT, Cursor up/down, Blank](#find-search) to see matching Searches. 
 
 Another approach is to organize Searches as MDG. The benefits are:
 

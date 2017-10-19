@@ -2,7 +2,10 @@
 
 ## SQL to Excel
 
-Run your *.sql file and output it to Excel.Just enter the query/SQL name. You may use Autocomplete.
+Run your *.sql file and output it to Excel. Just enter the SQL name. You may use [Autocomplete or Fuzzy](FindSearch) to find your SQL Search.
+
+1. Enter SQL name (you may use Autocomplete or Fuzzy Search to find your SQL Search)
+3. Do, Run and export SQL results to Excel
 
 ![](images/SqlToExcel.png)
 
