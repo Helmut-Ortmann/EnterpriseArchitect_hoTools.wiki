@@ -13,6 +13,7 @@ hoTools supports additional useful features via the hoTools Menu entry "Do". Not
 | [Settings 'Diagram Styles & more' (delivery)](DiagramGeneralStyles) | Opens Settings.json with the Editor associated with '*.json'. You can edit your Diagram Styles for change Diagram Styles/Themes for Diagram, Diagram Nodes/Objects and Diagram Links/Connectors |
 | [Update Searches, Scripts, Diagram Styles](UpdateSearchesScripts)            | Reload EA Searches, Scripts, Diagram Styles after you have changed them |
 | Reset file factory settings       | Resets the settings to hoTools delivery state. You have to restart EA |
+| [Update Glossary from *.csv file](Import)       |  |
 
 ### Menu File in hoTools
 
