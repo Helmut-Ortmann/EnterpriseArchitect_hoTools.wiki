@@ -98,6 +98,7 @@ Have a look. It's worth the effort!
   - [Set Diagram Style](DiagramGeneralStyles) / [Diagram completeness marker](DiagramNodeIncompleteLinks)
   - [Auto Generate Name/Alias](AutoNumber)
   - [Update Hyperlinks in Notes](UpdateHyperlinksInNotes)
+  - [Port](Port)
 - [LINQ to SQL](LinqToSql), Powerful!
 - [SQL](SQL)
 - [Scripts](Scripts)
@@ -105,6 +106,10 @@ Have a look. It's worth the effort!
 - [Installation](Installation)
 - [Add-In support, ShapScript & more](addin)
 - [Hybrid Scripting](HybridScripting)
+- Import and Export
+  - [Export SQL results to Excel](Export#sql-to-excel)
+  - [Export EA *.csv from Clipboard to Excel](Export#clipboard-to-excel)
+  - [Update Glossary from *.csv](Import)
 - Settings
   * [General](SettingsGeneral)
   * [LineStyle](Settings_Default_Linestyle)
