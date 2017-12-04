@@ -46,6 +46,7 @@ The main features are:
 ## Installation
 
 - [Installation](Installation)
+- [WIX installer to install without admin privileges](AddinWithoutAdmin)
 
 ## Implementation
 
