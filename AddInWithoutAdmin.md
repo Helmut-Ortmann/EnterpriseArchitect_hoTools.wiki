@@ -8,8 +8,8 @@ Many people are thinking:
 
 If you use WIX 3. for creating your *.msi file you can:
 
--  [Modify your running WIX installation with just a few modifications](#Modify-your-WIX-installation)
--  [Make your WIX Installation with GUI where you can choose per-user or per -machine (called Single Package Authoring)](#Single-Package-Authoring)
+-  [Modify your running WIX installation with just a few modifications](#modify-your-wix-installation)
+-  [Make your WIX Installation with GUI where you can choose per-user or per -machine (called Single Package Authoring)](#single-package-authoring)
 
 to get a per-user install working without admin privileges. 
 
