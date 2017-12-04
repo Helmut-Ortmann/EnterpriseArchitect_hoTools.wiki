@@ -16,7 +16,7 @@ to get a per-user install working without admin privileges.
 
 
 
-### Background
+## Background
 
 The [Microsoft Installer]((https://msdn.microsoft.com/en-gb/library/dd408068.aspx?f=255&MSPPError=-2147217396)) can install per-user without admin privileges. No admin install is no backdoor procedure and needs some precautions:
 
@@ -28,9 +28,9 @@ The [Microsoft Installer]((https://msdn.microsoft.com/en-gb/library/dd408068.asp
   - InstallPrivileges='limited' 
  
 
-### Solutions
+## Solutions
 
-#### Modify your WIX installation
+### Modify your WIX installation
 
 The simplest way is to modify your running WIX installation to install per-user without admin privileges.
 
@@ -41,20 +41,20 @@ My organization is:
 - [Files.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/AddinSimpleNoAdminSetup/Wxs/Files.wxs) Files, Registry-Entries
 - [Directories.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/AddinSimpleNoAdminSetup/Wxs/Product.wxs) The Directory, usuallaly 'APPLICATIONFOLDER'
 
-##### Say: per-user, no admin
+#### Say: per-user, no admin
 
 ![](images/InstallWithoutAdmin1.png)
 
-##### Say: Install in LocalAppDataFolder
+#### Say: Install in LocalAppDataFolder
 
 ![](images/InstallWithoutAdmin2.png)
 
-##### Say: Installer must choose the right registry location
+#### Say: Installer must choose the right registry location
 
-###### EA registration
+##### EA registration
 ![](images/InstallWithoutAdmin3.png)
 
-###### COM DLL - registration
+##### COM DLL - registration
 
 You have to register the COM-dlls with:
 
@@ -65,11 +65,11 @@ If you use Heat to collect the registry information you don't have to change any
 I put the collection of the COM-DLL registry information in a batch file:
 ![](images/InstallWithoutAdmin4.png)
 
-##### Note
+#### Note
 
 The first installation may need administration privileges because it has to deinstall.
 
-#### Single Package Authoring
+### Single Package Authoring
 
 With WIX and the UI Advanced, you can make a Single Package Authoring. The principles and parts of the WIX implementation you find in [WIX: GUI for per-user and per-machine installation](http://uvinw.com/per-machine-and-per-user-without-UAC-in-WiX/). 
 
@@ -102,7 +102,7 @@ The major steps are:
 
 ![](images/NoAdminInstall4.png)
 
-#### Tips
+## Tips
 
 Make sure the Component definition in File.Wxs:
 - Version = Assembly version of Properties\AssemblyInfo.cs
@@ -111,7 +111,7 @@ Make sure the Component definition in File.Wxs:
 ![](images/NoAdminInstall3.png)
 
 
-### References
+## References
 
 -  [Microsoft: Single Package Authoring](https://msdn.microsoft.com/en-gb/library/dd408068.aspx?f=255&MSPPError=-2147217396)
 -  [WIX: GUI for per-user and per-machine installation](http://uvinw.com/per-machine-and-per-user-without-UAC-in-WiX/)
