@@ -15,7 +15,10 @@ With EA Add-Ins you can make marvelous things. Usually, you need some time to:
 - Example to use [LINQ to SQL](LinqToSql) to get almost everything from your EA models
 - Example to visualize information with [Shape Scripts](addinshapescript) and Add-In extensions
 - Example of an [Add-In Search](AddInModelSearch)
-- See how to distribute your Add-In with the WIX Toolset.
+- See how to distribute your Add-In with the WIX Toolset 
+  - per-machine with admin privileges
+  - [per-user without admin privileges](AddinWithoutAdmin)
+
 
 AddiÍnSimple is based on [Geert Bellekens Tutorial Your First AddIn in 10 Minutes](https://bellekens.com/2011/01/29/tutorial-create-your-first-c-enterprise-architect-addin-in-10-minutes/)
 
@@ -29,10 +32,6 @@ AddiÍnSimple is based on [Geert Bellekens Tutorial Your First AddIn in 10 Minut
 
 ![Shape Script](images/ShapeScript.png)
 ![hoTools compact](images/OverviewHoTools.png)
-
-### Cons
-
-To install Add-Ins the user needs local administration rights. You may look to [Non-admin installation of Add-Ins](https://exploringea.com/2016/05/26/non-admin-installation-of-addins/) to find a way around.
 
 ### Tips
 
@@ -63,6 +62,7 @@ In case of installation issues like can't load Add-In:
 
 ### References
 
+- [WIX installer to install without admin privileges](AddinWithoutAdmin)
 - [Implementation COM Objects](Implementation#deployment)
 - [AddInSimple the show case to develop yout Add-In](AddinSimple)
 - [AddInSimple: C# Example Addin with Shape Script extension](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/AddInSimple)

@@ -11,6 +11,8 @@ If you use WIX 3. for creating your *.msi file you can:
 -  Modify your running WIX installation with just a few modifications
 -  Make your WIX Installation with GUI where you can choose per-user or per -machine (called Single Package Authoring)
 
+to get a per-user install working without admin privileges. 
+
 
 
 
@@ -49,24 +51,62 @@ My organization is:
 
 ##### Say: Installer must choose the right registry location
 
+###### EA registration
 ![](images/InstallWithoutAdmin3.png)
 
-You have to register the COM dlls with '<RegistryValue Root="HKCR"..'
-If you use Heat to collect the registry information you don#t have to change anything.
+###### COM DLL - registration
+
+You have to register the COM-dlls with:
+
+    '<RegistryValue Root="HKCR"..'
+
+If you use Heat to collect the registry information you don't have to change anything.
 
 I put the collection of the COM-DLL registry information in a batch file:
 ![](images/InstallWithoutAdmin4.png)
 
+##### Note
+
+The first installation may need administration privileges because it has to deinstall.
 
 #### Single Package Authoring
 
+With WIX und the UI Advanced you can make a Single Package Authoring. 
 
+#### In Action
+
+- Customizable texts in WIX GUI
+- Install per-user without admin privileges
+- Install per-machine with admin privileges
+
+##### Choose Advanced
+![](images/NoAdminInstall1.png)
+
+##### Choose install kind
+![](images/NoAdminInstall2.png)
+
+#### Building blocks
+
+- Product.wxs
+- Dictionary.wxs
+- Files.wxs
+- Collect.bat (get the COM-Component registry informations)
+
+
+#### Tips
+
+Make sure in Component definition in File.Wxs:
+- Version = Assembly version of Properties\AssemblyInfo.cs
+- File
+
+![](images/NoAdminInstall3.png)
 
 
 ### References
 
 -  [Microsoft: Single Package Authoring](https://msdn.microsoft.com/en-gb/library/dd408068.aspx?f=255&MSPPError=-2147217396)
 -  [WIX: GUI for per-user and per-machine installation](http://uvinw.com/per-machine-and-per-user-without-UAC-in-WiX/)
+-  [Tutorial, Geert Bellekens: Addin in 10 Minutes](https://bellekens.com/2011/01/29/tutorial-create-your-first-c-enterprise-architect-addin-in-10-minutes/)
 
 
 
