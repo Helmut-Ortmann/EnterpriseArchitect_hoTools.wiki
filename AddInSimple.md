@@ -94,6 +94,7 @@ See:
 
 ### References
 
+- [WIX installer to install without admin privileges](AddinWithoutAdmin)
 - [AddInSimple: C# Example Addin with Shape Script extension](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/AddInSimple)
 - [AddinSimpleSetup: C#/WIX Example Installation Project for AddinSimple](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/AddInSimpleSetup)
 - [Tip&Tricks](tips&tricks)
