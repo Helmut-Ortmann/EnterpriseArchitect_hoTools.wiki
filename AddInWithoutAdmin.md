@@ -2,6 +2,11 @@
 
 Do you want to install your EA Add-Ins without admin privileges? This article shows you how to make a [WIX](http://wixtoolset.org/) installer which supports a non-admin installation of your EA Add-In. If you already have a WIX installer, you see how to make just a few changes to install your EA-Addin without admin rights.
 
+All here described you can see in hoTools projects:
+
+-  [AddInSimpleNoAdminSetup](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/AddinSimpleNoAdminSetup)
+-  [Setup](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/Setup)
+
 With [WIX](http://wixtoolset.org/) for creating your *.msi installer file you can make:
 
 -  [Simple non-admin installer](#per-user-installation), per-user installation
@@ -179,7 +184,7 @@ Steps:
 -  [Identify the DDLs to register](#com-objects-in-add-ins), I use one DLL for each COM Object
 -  [Adapt the Heat collect batch file](#adapt-the-heat-collect-batch-file)
 -  [Insert the Component entry in your WIX installation file](#insert-the-component-entry) (e.g files.wxs)
--  [Adapt Component entry](#adapt#component#entry)
+-  [Adapt Component entry](#adapt-component-entry)
 
 #### Adapt the Heat collect batch file
 
@@ -209,11 +214,13 @@ Add a comment before the component entry like, update your dll-name of course:
 
 #### Adapt Component entry
 
-# Tips
+Once you have inserted the component information you may only change the Assembly Version after changing '[assembly: AssemblyVersion("2.1.4")]' in Properties. 
 
 Make sure the Component definition in File.Wxs:
 - Version = Assembly version of Properties\AssemblyInfo.cs
+   -   '[assembly: AssemblyVersion("2.1.4")]'  
 - File name and source
+   -   Name="hoToolsRoot.dll" Source="$(var.hoToolsRoot.TargetPath)" /> 
 
 ![](images/NoAdminInstall3.png)
 
