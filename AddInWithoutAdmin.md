@@ -36,12 +36,21 @@ The [Microsoft Installer](https://msdn.microsoft.com/en-gb/library/dd408068.aspx
 
 -  Install in 'LocalAppDataFolder'
 -  Register Add-In in 'HKMU'
--  Register the DLLs in '
--  '
+-  Register the DLLs in 'HKCR'
 -  Say the installer you want per-user with limited privileges
    -  InstallScope='perUser'
    -  InstallPrivileges='limited' 
  
+## Make it easy
+
+Here you find a lot of explanations. Usually you:
+-  Adapt Product.wxs with a few information
+-  Add your components/ files to your [file.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Wxs/Files.wxs)
+-  Add your folder to [directories.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Wxs/Directories.wxs)
+-  Don't touch (just takeover or don't use)
+   -    [GUI in WixUI_Advanced.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Wxs/WixUI_Advanced.wxs)
+   -    [Localization.wxl](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Wxs/Localization.wxl)
+
 
 # Installations
 
