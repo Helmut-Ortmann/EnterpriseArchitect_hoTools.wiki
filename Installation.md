@@ -7,8 +7,16 @@
 - Local administration rights for installation
 
 ### Install
-- Uninstall a previous release
+
+You can choose a per-user installation to install without admin provileges.
+
 - Click on hoTools.msi and follow the instructions
+- Advanced to choose a per-user installation to install without admin rights
+
+If you chosse advanced you can decide wheter to install per-user (no admin privileges required) or per-machine.
+
+![](images/NoAdminInstall1.png)
+![](images/NoAdminInstall0.png)
 
 #### SPARX EA
 - [SPARX: Import MDG Technology to Model](http://sparxsystems.com/enterprise_architect_user_guide/13.0/modeling_tools/importmdgtechnologies.html)
@@ -93,7 +101,7 @@ The files are also accessable via hoTools, Help menu.
 - [MdgBasic: Basic Searches and more](MdgBasic)
 - [MdgCompilation: Advanced Searches and more](MdgCompilation)
 - [Manage Add-Ins](http://www.sparxsystems.com/enterprise_architect_user_guide/13.0/automation/addinmanager.html)
-
+- [Develop an EA Add-In installer with WIX](AddInWithoutAdmin)
 - MDG
   - [SPARX: Import MDG Technology to Model](http://sparxsystems.com/enterprise_architect_user_guide/13.0/modeling_tools/importmdgtechnologies.html)
   - [SPARX: Manage MDG Technologies](http://sparxsystems.com/enterprise_architect_user_guide/13.0/modeling_tools/manage_mdg_technologies.html)

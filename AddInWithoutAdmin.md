@@ -147,7 +147,7 @@ Heat is a little program which makes a Component Entry for the WIX installation.
 
 Steps:
 
--  [Identify the DDLs to register (I use one DLL for each COM Object)](#COM Objects in Add-Ins)
+-  [Identify the DDLs to register](#COM Objects in Add-Ins), I use one DLL for each COM Object
 -  [Adapt the Heat collect batch file](#adapt-the-eat-collect-batch-file)
 -  [Insert the Component entry in your WIX installation file](#insert-the-component-entry) (e.g files.wxs)
 -  [Adapt Component entry](#adapt#component#entry)
