@@ -8,18 +8,18 @@ With [WIX](http://wixtoolset.org/) for creating your *.msi installer file you ca
    -  Modify your WIX installation with just a few modifications
    -  No admin privileges required
    -  No dialog, just click and eberything runs almost invisible
--  [GUI for per-user or per-machine installer](#single-package-authoring), Single Package Authoring
+-  [GUI](#single-package-authoring) for per-user or per-machine installer, Single Package Authoring
    -  Make your WIX Installation with GUI where you can choose
       - per-user or 
       - per-machine 
 
 ## Example GUI
 
-If you use [GUI for per-user or per-machine installer](#single-package-authoring), Single Package Authoring:
+If you use [GUI](#single-package-authoring) for per-user or per-machine installer, Single Package Authoring:
 
 ![](images/NoAdminInstall0.png)
 
-If you use [Simple non-admin installer](#per-user-installation) you see nothing.
+If you use [Simple non-admin installer](#per-user-installation), per-user installation, you see nothing.
 
 
 
@@ -27,14 +27,14 @@ If you use [Simple non-admin installer](#per-user-installation) you see nothing.
 
 A per-user installation doesn't need any admin privileges. If you want to install your EA Add-In as per-machine installation this is only possible with local admin privileges.
 
-The [Microsoft Installer](https://msdn.microsoft.com/en-gb/library/dd408068.aspx?f=255&MSPPError=-2147217396) can install per-user without admin privileges. No admin install is no backdoor procedure and needs some precautions:
+The [Microsoft Installer](https://msdn.microsoft.com/en-gb/library/dd408068.aspx?f=255&MSPPError=-2147217396), Single Package Authoring, can install per-user without admin privileges. No admin install needs some precautions:
 
 -  Install in 'LocalAppDataFolder'
 -  Register Add-In in 'HKMU'
 -  Register the DLLs in 'HKCR'
 -  Say the installer you want per-user with limited privileges
-  - InstallScope='perUser'
-  - InstallPrivileges='limited' 
+   -  InstallScope='perUser'
+   -  InstallPrivileges='limited' 
  
 
 # Installations
