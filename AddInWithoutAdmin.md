@@ -1,16 +1,20 @@
 # Add-In without Admin privileges
 
-Do you want to install your EA Add-Ins without admin priveleges? This article shows you how to make a WIX installer which supports a non admin installation of your EA Add-In. If you already have a WIX installer you see how to make just a few changes to install your EA-Addin without admin rights.
+Do you want to install your EA Add-Ins without admin privileges? This article shows you how to make a [WIX](http://wixtoolset.org/) installer which supports a non-admin installation of your EA Add-In. If you already have a WIX installer, you see how to make just a few changes to install your EA-Addin without admin rights.
 
-If you use WIX for creating your *.msi file you can:
+If you use [WIX](http://wixtoolset.org/) for creating your *.msi file you can:
 
--  [Simple non admin installer](#per-user-installation)
+-  [Simple non-admin installer](#per-user-installation)
    -  Modify your WIX installation with just a few modifications
+   -  No admin privileges required
 -  [GUI for per-user or per-machine installer](#single-package-authoring)
-   -  Make your WIX Installation with GUI where you can choose per-user or per -machine (called Single Package Authoring)]
+   -  Make your WIX Installation with GUI where you can choose
+      - per-user or 
+      - per -machine (called Single Package Authoring)]
 
-to get a per-user install working without admin privileges. 
+## Example GUI
 
+![](images/NoAdminInstall0.png)
 
 
 
@@ -30,12 +34,12 @@ The [Microsoft Installer]((https://msdn.microsoft.com/en-gb/library/dd408068.asp
 
 # Solutions
 
--  [Per-user installation](per-user-installation)
+-  [Per-user installation](#per-user-installation)
 -  [GUI for per-user or per-machine installer](#single-package-authoring)
 
 ## Per-user installation
 
-The simplest way is to modify your running WIX installation to install per-user without admin privileges. Just click on the *.msi file, no dialog and everything runs smooth.
+The simplest way is to modify your running [WIX](http://wixtoolset.org/) installation to install per-user without admin privileges. Just click on the *.msi file, no dialog and everything runs smooth.
 
 Have a look in [AddinSimpleNoAdminSetup](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/AddinSimpleNoAdminSetup/Wxs).
 
@@ -114,7 +118,34 @@ The major steps are:
 
 ![](images/NoAdminInstall4.png)
 
-## Tips
+
+# COM Objects in Add-Ins
+
+You need Microsoft COM Objects for:
+-  The root of your Add-In
+-  For every Window/Tab you want to integrate in EA 
+   -  Repository.AddTab(string TabName, string ProgID)
+   -  Repository.AddWindow(string WindowName, string ProgID)
+
+Every COM object your EA Add-In installer has to register. 
+
+For all other dlls there is no need to register COM objecects.
+
+## Register COM objects
+
+You can register your COM objects by:
+
+-  WIX: Collect register information with WIX Heat
+-  WIX: Register by yourself
+-  During install, dynamic register the COM Cobjects
+
+Each approach has its own pro and cons. I use the solution with WIX Heat because I hope that Heat will abstract me from changes and I haven't to care about details.
+
+### Register with WIX Heat
+
+Heat is a little program which makes a Component Entry for the WIX installation. It is part of [WIX](http://wixtoolset.org/).
+
+# Tips
 
 Make sure the Component definition in File.Wxs:
 - Version = Assembly version of Properties\AssemblyInfo.cs
@@ -123,11 +154,14 @@ Make sure the Component definition in File.Wxs:
 ![](images/NoAdminInstall3.png)
 
 
-## References
+# References
 
 -  [Microsoft: Single Package Authoring](https://msdn.microsoft.com/en-gb/library/dd408068.aspx?f=255&MSPPError=-2147217396)
 -  [WIX: GUI for per-user and per-machine installation](http://uvinw.com/per-machine-and-per-user-without-UAC-in-WiX/)
 -  [Tutorial, Geert Bellekens: Addin in 10 Minutes](https://bellekens.com/2011/01/29/tutorial-create-your-first-c-enterprise-architect-addin-in-10-minutes/)
-
+-  [EA Forum: Distributing Add-Ins with no admin privileges](http://www.sparxsystems.com/forums/smf/index.php?topic=30809.0)
+-  [WIX](http://wixtoolset.org/)
+-  [DLL registration](http://www.sparxsystems.com/forums/smf/index.php/topic,30809.msg241338.html#msg241338)
+-  [DLL registration by code](http://www.sparxsystems.com/forums/smf/index.php/topic,30809.msg241183.html#msg241183)
 
 
