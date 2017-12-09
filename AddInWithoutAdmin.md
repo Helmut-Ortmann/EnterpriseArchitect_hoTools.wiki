@@ -184,7 +184,7 @@ There are a lot of traps to fall into and I also fall into them. Usualy I copy a
 
 A COM object is identified by its ['ProgId'](https://msdn.microsoft.com/en-us/library/windows/desktop/dd542719(v=vs.85).aspx). There are a lot of possibilities to do it. A suggestion is to use 'Namespace.ClassName'. 
 
-I explicitly specify the needed information like (see [AddInSimple.cs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/AddInSimple/AddinSimple.cs):
+I explicitly specify the needed information like (see [AddInSimple.cs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/AddInSimple/AddinSimple.cs)):
 
     // Make sure Project Properties for Release has the Entry: 'Register for COM interop'
     // You may check registration with: https://community.sparxsystems.com/community-resources/772-ea-installation-inspector
@@ -264,10 +264,34 @@ Make sure the Component definition in File.Wxs:
 
 ![](images/NoAdminInstall3.png)
 
+# Tips
+
+## Check Installation
+
+I use [EA Installation Inspector V4](https://community.sparxsystems.com/community-resources/772-ea-installation-inspector) to check the installation. It ships with a valuable description.
+
+![Check installation with EA Installation Inspector V4](images/EaInstallationInspectorV2.png)
+
+Visual Studio clean solution often helps!
+
+![Check installation witn EA Installation Inspector V2, error](images/EaInstallationInspectorV2error.png)
+
+In case of installation issues like can't load Add-In:
+
+- If you change an assembly version of a COM object of your Add-In (Root+every Window) you have to update the file information (collect by WIX or simply update the version)
+- [EA Installation Inspector](https://community.sparxsystems.com/community-resources/772-ea-installation-inspector)
+
+## Visual Studio
+
+![](images/VsBuild.png)
+![](images/VsAssembly.png)
+![](images/VsDebug.png)
+
 
 # References
 
--  [Add-Ins](AddIn#tips)
+-  [Add-Ins tips](AddIn#tips)
+-  [Add-In simple](AddInSimple)
 -  [Microsoft: Single Package Authoring](https://msdn.microsoft.com/en-gb/library/dd408068.aspx?f=255&MSPPError=-2147217396)
 -  [WIX: GUI for per-user and per-machine installation](http://uvinw.com/per-machine-and-per-user-without-UAC-in-WiX/)
 -  [Tutorial, Geert Bellekens: Addin in 10 Minutes](https://bellekens.com/2011/01/29/tutorial-create-your-first-c-enterprise-architect-addin-in-10-minutes/)
