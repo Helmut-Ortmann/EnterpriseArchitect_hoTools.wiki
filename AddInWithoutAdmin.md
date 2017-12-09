@@ -108,7 +108,7 @@ With WIX and the UI Advanced, you can make a Single Package Authoring. The princ
 
 The major steps are:
 - Embed and configure WIX UI Advanced ([Product.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Wxs/Product.wxs), [WixUI_Advanced.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Wxs/WixUI_Advanced.wxs))
-- Make your texts to help the user installing, [Localization.wxl](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Wxs/Localization.wxl)
+- Make your texts to help the user to install the Add-In, [Localization.wxl](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Wxs/Localization.wxl)
 
 ### In Action
 
@@ -212,8 +212,7 @@ Heat is a little program which makes a Component Entry for the WIX installation.
 
 Steps:
 
--  [Identify the DDLs to register](#
--  com-objects-in-add-ins), I use one DLL for each COM Object
+-  [Identify the DDLs to register](#com-objects-in-add-ins), I use one DLL for each COM Object
 -  [Adapt the Heat collect batch file](#adapt-the-heat-collect-batch-file)
 -  [Insert the Component entry in your WIX installation file](#insert-the-component-entry) (e.g files.wxs)
 -  [Adapt Component entry](#adapt-component-entry)
