@@ -1,4 +1,4 @@
-# Add-In without Admin privileges
+# Install Add-In without Admin privileges
 
 Do you want to install your EA Add-Ins without admin privileges? This article shows you how to make a [WIX](http://wixtoolset.org/) installer which supports a non-admin installation of your EA Add-In. If you already have a WIX installer, you see how to make just a few changes to install your EA-Addin without admin rights.
 
@@ -12,7 +12,7 @@ With [WIX](http://wixtoolset.org/) for creating your *.msi installer file you ca
 -  [Simple non-admin installer](#per-user-installation), per-user installation
    -  Modify your WIX installation with just a few modifications
    -  No admin privileges required
-   -  No dialog, just click and eberything runs almost invisible
+   -  No dialogue, just click and eberything runs almost invisible
 -  [GUI](#single-package-authoring) for per-user or per-machine installer, Single Package Authoring
    -  Make your WIX Installation with GUI where you can choose
       - per-user or 
@@ -44,7 +44,7 @@ The [Microsoft Installer](https://msdn.microsoft.com/en-gb/library/dd408068.aspx
 ## Make it easy
 
 Here you find a lot of explanations. Usually you:
--  Adapt Product.wxs with a few information
+-  Adapt [Product.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/AddinSimpleNoAdminSetup/Wxs/Product.wxs) with a few information
 -  Add your components/ files to your [file.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Wxs/Files.wxs)
 -  Add your default install folder to [directories.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Wxs/Directories.wxs)
 -  Don't touch (just takeover or don't use, only used for GUI solution, Single Authoring Package)
