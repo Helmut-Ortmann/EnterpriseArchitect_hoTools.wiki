@@ -44,7 +44,7 @@ The [Microsoft Installer](https://msdn.microsoft.com/en-gb/library/dd408068.aspx
 
 ## Per-user installation
 
-The simplest way is to modify your running [WIX](http://wixtoolset.org/) installation to install per-user without admin privileges. Just click on the *.msi file, no dialogue and everything runs smooth.
+The simplest way is to modify your running [WIX](http://wixtoolset.org/) installation to install per-user without admin privileges. Just click on the *.msi file, no dialogue and everything runs smoothly.
 
 Have a look at the *.wxs files of [AddinSimpleNoAdminSetup](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/AddinSimpleNoAdminSetup/Wxs).
 
@@ -61,7 +61,7 @@ In [Product.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/b
 
 ### Say: Install in LocalAppDataFolder
 
-In [Directories.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/AddinSimpleNoAdminSetup/Wxs/Product.wxs):
+In [Directories.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Wxs/Directories.wxs):
 ![](images/InstallWithoutAdmin2.png)
 
 ### Say: Installer must choose the right registry location
