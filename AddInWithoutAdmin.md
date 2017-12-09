@@ -71,7 +71,7 @@ In [Files.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blo
 If you use the registration keys:
 
 - HKMU (register your Add-In by EA)
-- HKCR (If you use Heat/[Collect.bat](adapt-the-heat-collect-batch-file) heat takes care of it)
+- HKCR (If you use Heat/[Collect.bat](#adapt-the-heat-collect-batch-file) heat takes care of it)
 
 the installer will put the registry enters into the correct registry location, per-user or per-machine.
 
