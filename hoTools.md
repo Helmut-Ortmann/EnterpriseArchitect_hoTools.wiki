@@ -109,7 +109,9 @@ You decide what you see and what you don't see. Configuration makes it possible!
   - [Hybrid Scripting](HybridScripting)
 - Insides
   -  [Add-In](AddIn) 
+  -  [Install Add-In without admin priveleges](AddinWithoutAdmin)
   -  [Installation](Installation)
-  -  [Implementation](Implementation)  
-
+  -  [Implementation](Implementation) 
+- KnowHow 
+  - [Install Add-In without admin priveleges](AddinWithoutAdmin)
  

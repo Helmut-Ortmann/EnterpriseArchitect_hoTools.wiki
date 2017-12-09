@@ -5,9 +5,9 @@ Do you want to install your EA Add-Ins without admin priveleges? This article sh
 If you use WIX for creating your *.msi file you can:
 
 -  [Simple non admin installer](#per-user-installation)
-  -  Modify your WIX installation with just a few modifications
+   -  Modify your WIX installation with just a few modifications
 -  [GUI for per-user or per-machine installer](#single-package-authoring)
-  -  Make your WIX Installation with GUI where you can choose per-user or per -machine (called Single Package Authoring)]
+   -  Make your WIX Installation with GUI where you can choose per-user or per -machine (called Single Package Authoring)]
 
 to get a per-user install working without admin privileges. 
 
