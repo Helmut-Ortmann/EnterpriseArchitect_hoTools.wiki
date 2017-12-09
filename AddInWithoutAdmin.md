@@ -87,7 +87,7 @@ the installer will put the registry enters into the correct registry location, p
 
 ### COM DLL - registration
 
-You have to register the [COM-dlls](#com-objects-ina-dd-ins) with:
+You have to register the [COM-dlls](#com-objects-in-add-ins) with:
 
     '<RegistryValue Root="HKCR"..'
 
@@ -212,7 +212,8 @@ Heat is a little program which makes a Component Entry for the WIX installation.
 
 Steps:
 
--  [Identify the DDLs to register](#com-objects-in-add-ins), I use one DLL for each COM Object
+-  [Identify the DDLs to register](#
+-  com-objects-in-add-ins), I use one DLL for each COM Object
 -  [Adapt the Heat collect batch file](#adapt-the-heat-collect-batch-file)
 -  [Insert the Component entry in your WIX installation file](#insert-the-component-entry) (e.g files.wxs)
 -  [Adapt Component entry](#adapt-component-entry)
