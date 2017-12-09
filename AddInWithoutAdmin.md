@@ -164,7 +164,7 @@ For all other dlls there is no need to register COM objects.
 
 You can register your COM objects by:
 
--  [WIX: Collect register information with WIX Heat](#Register-with-WIX-Heat)
+-  [WIX: Collect register information with WIX Heat](#register-with-wix-heat)
 -  WIX: Register by yourself
 -  During install, dynamic register the COM Cobjects
 
@@ -176,7 +176,7 @@ Heat is a little program which makes a Component Entry for the WIX installation.
 
 Steps:
 
--  [Identify the DDLs to register](#COM Objects in Add-Ins), I use one DLL for each COM Object
+-  [Identify the DDLs to register](#com-ojects-in-add-ins), I use one DLL for each COM Object
 -  [Adapt the Heat collect batch file](#adapt-the-eat-collect-batch-file)
 -  [Insert the Component entry in your WIX installation file](#insert-the-component-entry) (e.g files.wxs)
 -  [Adapt Component entry](#adapt#component#entry)
