@@ -7,20 +7,26 @@ With [WIX](http://wixtoolset.org/) for creating your *.msi installer file you ca
 -  [Simple non-admin installer](#per-user-installation), per-user installation
    -  Modify your WIX installation with just a few modifications
    -  No admin privileges required
--  [GUI for per-user or per-machine installer](#single-package-authoring), Single Package Authoring
+   -  No dialog, just click and eberything runs almost invisible
+-  [GUI for per-user or per-machine installer](#single-package-aut
+-  horing), Single Package Authoring
    -  Make your WIX Installation with GUI where you can choose
       - per-user or 
       - per-machine 
 
 ## Example GUI
 
+If you use [GUI for per-user or per-machine installer](#single-package-authoring), Single Package Authoring:
+
 ![](images/NoAdminInstall0.png)
+
+If you use [Simple non-admin installer](#per-user-installation) you see nothing.
 
 
 
 # Background
 
-A per-user installation doesn't need any admin privileges. If you want to install your EA Add-In as per-machine installation it is only possible with local admin privileges.
+A per-user installation doesn't need any admin privileges. If you want to install your EA Add-In as per-machine installation this is only possible with local admin privileges.
 
 The [Microsoft Installer](https://msdn.microsoft.com/en-gb/library/dd408068.aspx?f=255&MSPPError=-2147217396) can install per-user without admin privileges. No admin install is no backdoor procedure and needs some precautions:
 
@@ -45,27 +51,33 @@ Have a look at the *.wxs files of [AddinSimpleNoAdminSetup](https://github.com/H
 
 My organization is:
 - [Product.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/AddinSimpleNoAdminSetup/Wxs/Product.wxs) General settings
-- [Files.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/AddinSimpleNoAdminSetup/Wxs/Files.wxs) Files, Registry-Entries
+- [Files.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/AddinSimpleNoAdminSetup/Wxs/Files.wxs) Files, Registry-Entries, dll registration
 - [Directories.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/AddinSimpleNoAdminSetup/Wxs/Product.wxs) The Directory, usually 'APPLICATIONFOLDER'
 
 ### Say: per-user, no admin
+
+In [Product.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/AddinSimpleNoAdminSetup/Wxs/Product.wxs):
 
 ![](images/InstallWithoutAdmin1.png)
 
 ### Say: Install in LocalAppDataFolder
 
+In [Directories.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/AddinSimpleNoAdminSetup/Wxs/Product.wxs):
 ![](images/InstallWithoutAdmin2.png)
 
 ### Say: Installer must choose the right registry location
 
+In [Files.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/AddinSimpleNoAdminSetup/Wxs/Files.wxs)
+
 If you use the registration keys:
 
-- HKMU
-- HKCR
+- HKMU (register your Add-In by EA)
+- HKCR (If you use Heat/[Collect.bat](adapt-the-heat-collect-batch-file) heat takes care of it)
 
-the installer will put the registry enters in the correct registry location, per-user or per-machine.
+the installer will put the registry enters into the correct registry location, per-user or per-machine.
 
 ### EA registration
+
 ![](images/InstallWithoutAdmin3.png)
 
 ### COM DLL - registration
@@ -74,7 +86,7 @@ You have to register the COM-dlls with:
 
     '<RegistryValue Root="HKCR"..'
 
-If you use Heat to collect the registry information you don't have to change anything.
+If you use Heat to [collect](adapt-the-heat-collect-batch-file) the registry information you don't have to change anything.
 
 I put the collection of the COM-DLL registry information with Heat in a batch file:
 ![](images/InstallWithoutAdmin4.png)
@@ -116,6 +128,17 @@ The major steps are:
 
 ### Embed WIX GUI
 
+See: [WixUI_Advanced.wxs (GUI definition)](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Wxs/WixUI_Advanced.wxs)
+
+Make sure the following properties are set in [Product.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Wxs/Product.wxs), (defining the installation location):
+
+-    <?define Manufacturer="ho" ?>
+-    <?define ProductName="hoTools" ?>
+
+results in folder: 
+
+- ho\hoTools\..
+
 ![](images/NoAdminInstall4.png)
 
 
@@ -124,10 +147,10 @@ The major steps are:
 You need Microsoft COM Objects for:
 -  The root of your Add-In
 -  For every Window/Tab you want to integrate in EA 
-   -  Repository.AddTab(string TabName, string ProgID)
-   -  Repository.AddWindow(string WindowName, string ProgID)
+   -  Repository.AddTab(string TabName, string ProgID), [see Repository Methods](http://sparxsystems.com/enterprise_architect_user_guide/13.0/automation/repository3.html)
+   -  Repository.AddWindow(string WindowName, string ProgID), [see Repository Methods](http://sparxsystems.com/enterprise_architect_user_guide/13.0/automation/repository3.html)
 
-Every COM object your EA Add-In installer has to register. 
+You have to register every COM object with your EA Add-In installer. 
 
 For all other dlls there is no need to register COM objecects.
 
@@ -165,16 +188,16 @@ Insert the collected Component entry
 - From <Component>
 - To </Component>
 
-Add a comment before the component entry like:
+Add a comment before the component entry like, update your dll-name of course:
 
     <!--
       Update the following line with File Id=: 
       <File Id="filCA8A52E7876A339B3756985923353460" KeyPath="yes"  Name="hoToolsRoot.dll" Source="$(var.hoToolsRoot.TargetPath)" /> 
       by 
       Name="hoToolsRoot.dll" Source="$(var.hoToolsRoot.TargetPath)" />
-      Update if Assembly, Visual Studio Version changed
+
       If you changed assembly version: '[assembly: AssemblyVersion("2.1.4")]' 
-      Change all occurences of the version manually in the dll registration
+      Change all occurences of the version manually in this dll registration
     -->
 
 
@@ -198,5 +221,6 @@ Make sure the Component definition in File.Wxs:
 -  [WIX](http://wixtoolset.org/)
 -  [DLL registration by yourself](http://www.sparxsystems.com/forums/smf/index.php/topic,30809.msg241338.html#msg241338)
 -  [DLL registration by code](http://www.sparxsystems.com/forums/smf/index.php/topic,30809.msg241183.html#msg241183)
+-  [Microsoft Component Object Model, COM](https://msdn.microsoft.com/en-us/library/windows/desktop/ms694363(v=vs.85).aspx)
 
 
