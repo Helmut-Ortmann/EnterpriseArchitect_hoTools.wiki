@@ -11,7 +11,7 @@
 You can choose a per-user installation to install without admin provileges.
 
 - Click on hoTools.msi and follow the instructions
-- Advanced to choose a per-user installation to install without admin rights
+- Advanced, to choose a per-user installation to install without admin rights
 
 If you chosse advanced you can decide wheter to install per-user (no admin privileges required) or per-machine.
 

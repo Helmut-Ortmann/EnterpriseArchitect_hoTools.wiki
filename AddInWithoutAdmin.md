@@ -2,15 +2,15 @@
 
 Do you want to install your EA Add-Ins without admin privileges? This article shows you how to make a [WIX](http://wixtoolset.org/) installer which supports a non-admin installation of your EA Add-In. If you already have a WIX installer, you see how to make just a few changes to install your EA-Addin without admin rights.
 
-If you use [WIX](http://wixtoolset.org/) for creating your *.msi file you can:
+With [WIX](http://wixtoolset.org/) for creating your *.msi installer file you can make:
 
--  [Simple non-admin installer](#per-user-installation)
+-  [Simple non-admin installer](#per-user-installation), per-user installation
    -  Modify your WIX installation with just a few modifications
    -  No admin privileges required
--  [GUI for per-user or per-machine installer](#single-package-authoring)
+-  [GUI for per-user or per-machine installer](#single-package-authoring), Single Package Authoring
    -  Make your WIX Installation with GUI where you can choose
       - per-user or 
-      - per -machine (called Single Package Authoring)]
+      - per-machine 
 
 ## Example GUI
 
@@ -20,9 +20,9 @@ If you use [WIX](http://wixtoolset.org/) for creating your *.msi file you can:
 
 # Background
 
-A per-user installation doesn't need any admin privileges. If you want to install your EA Add-In per machine installtion is only possible with local administration rights.
+A per-user installation doesn't need any admin privileges. If you want to install your EA Add-In as per-machine installation it is only possible with local admin privileges.
 
-The [Microsoft Installer]((https://msdn.microsoft.com/en-gb/library/dd408068.aspx?f=255&MSPPError=-2147217396)) can install per-user without admin privileges. No admin install is no backdoor procedure and needs some precautions:
+The [Microsoft Installer](https://msdn.microsoft.com/en-gb/library/dd408068.aspx?f=255&MSPPError=-2147217396) can install per-user without admin privileges. No admin install is no backdoor procedure and needs some precautions:
 
 -  Install in 'LocalAppDataFolder'
 -  Register Add-In in 'HKMU'
@@ -32,21 +32,21 @@ The [Microsoft Installer]((https://msdn.microsoft.com/en-gb/library/dd408068.asp
   - InstallPrivileges='limited' 
  
 
-# Solutions
+# Installations
 
 -  [Per-user installation](#per-user-installation)
 -  [GUI for per-user or per-machine installer](#single-package-authoring)
 
 ## Per-user installation
 
-The simplest way is to modify your running [WIX](http://wixtoolset.org/) installation to install per-user without admin privileges. Just click on the *.msi file, no dialog and everything runs smooth.
+The simplest way is to modify your running [WIX](http://wixtoolset.org/) installation to install per-user without admin privileges. Just click on the *.msi file, no dialogue and everything runs smooth.
 
-Have a look in [AddinSimpleNoAdminSetup](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/AddinSimpleNoAdminSetup/Wxs).
+Have a look at the *.wxs files of [AddinSimpleNoAdminSetup](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/AddinSimpleNoAdminSetup/Wxs).
 
 My organization is:
 - [Product.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/AddinSimpleNoAdminSetup/Wxs/Product.wxs) General settings
 - [Files.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/AddinSimpleNoAdminSetup/Wxs/Files.wxs) Files, Registry-Entries
-- [Directories.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/AddinSimpleNoAdminSetup/Wxs/Product.wxs) The Directory, usuallaly 'APPLICATIONFOLDER'
+- [Directories.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/AddinSimpleNoAdminSetup/Wxs/Product.wxs) The Directory, usually 'APPLICATIONFOLDER'
 
 ### Say: per-user, no admin
 
@@ -110,7 +110,7 @@ The major steps are:
 - [Product.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Wxs/Product.wxs)
 - [Dictionary.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Wxs/Directories.wxs)
 - [Files.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Wxs/Files.wxs)
-- [Collect.bat (get the COM-Component registry informations)](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Collect/Collect.bat)
+- [Collect.bat (get the COM-Component registry information)](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Collect/Collect.bat)
 - [WixUI_Advanced.wxs (GUI definition)](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Wxs/WixUI_Advanced.wxs)
 - [Localization.wxl (the changed texts in GUI)](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Wxs/Localization.wxl)
 
@@ -154,7 +154,10 @@ Steps:
 
 #### Adapt the Heat collect batch file
 
-see: (Collect.bat(https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Collect/Collect.bat)
+I use the Heat [Collect.bat](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Collect/Collect.bat) to collect all COM object registration information. Each *.wxs file is the component definition to put in the [Files.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Wxs/Files.wxs) file.
+
+Remember: I put one COM object into one dll-file, one WIX component definition for each COM-object.
+
 
 #### Insert the Component entry
 
