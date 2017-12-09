@@ -127,7 +127,12 @@ The major steps are:
 
 ### Embed WIX GUI
 
-See: [WixUI_Advanced.wxs (GUI definition)](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Wxs/WixUI_Advanced.wxs)
+Usually you just have to link this file from [Product.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Wxs/Product.wxs).
+
+See [WixUI_Advanced.wxs (GUI definition)](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Wxs/WixUI_Advanced.wxs)
+
+#### Integrate GUI via Product.wxs
+
 
 Make sure the following properties are set in [Product.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Wxs/Product.wxs), (defining the installation location):
 
@@ -137,6 +142,8 @@ Make sure the following properties are set in [Product.wxs](https://github.com/H
 results in folder: 
 
 - ho\hoTools\..
+
+**Integration of GUI:**
 
 ![](images/NoAdminInstall4.png)
 
@@ -151,13 +158,13 @@ You need Microsoft COM Objects for:
 
 You have to register every COM object with your EA Add-In installer. 
 
-For all other dlls there is no need to register COM objecects.
+For all other dlls there is no need to register COM objects.
 
 ## Register COM objects
 
 You can register your COM objects by:
 
--  [WIX: Collect register information with WIX Heat](Register with WIX Heat)
+-  [WIX: Collect register information with WIX Heat](#Register-with-WIX-Heat)
 -  WIX: Register by yourself
 -  During install, dynamic register the COM Cobjects
 
@@ -165,7 +172,7 @@ Each approach has its own pro and cons. I use the solution with WIX Heat because
 
 ### Register with WIX Heat
 
-Heat is a little program which makes a Component Entry for the WIX installation. It is part of [WIX](http://wixtoolset.org/).
+Heat is a little program which makes a Component Entry for the WIX installation. It is part of [WIX Toolset](http://wixtoolset.org/).
 
 Steps:
 
