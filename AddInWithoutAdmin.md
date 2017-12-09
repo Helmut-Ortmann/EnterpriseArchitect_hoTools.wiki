@@ -39,8 +39,8 @@ The [Microsoft Installer](https://msdn.microsoft.com/en-gb/library/dd408068.aspx
 
 # Installations
 
--  [Per-user installation](#per-user-installation)
--  [GUI for per-user or per-machine installer](#single-package-authoring)
+-  [Per-user installation](#per-user-installation), just click, and your Add-In installs smoothly
+-  [GUI for per-user or per-machine installer](#single-package-authoring), Single Package Authoring
 
 ## Per-user installation
 
