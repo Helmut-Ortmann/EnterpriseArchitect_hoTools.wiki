@@ -135,7 +135,7 @@ For all other dlls there is no need to register COM objecects.
 
 You can register your COM objects by:
 
--  WIX: Collect register information with WIX Heat
+-  [WIX: Collect register information with WIX Heat](Register with WIX Heat)
 -  WIX: Register by yourself
 -  During install, dynamic register the COM Cobjects
 
@@ -144,6 +144,38 @@ Each approach has its own pro and cons. I use the solution with WIX Heat because
 ### Register with WIX Heat
 
 Heat is a little program which makes a Component Entry for the WIX installation. It is part of [WIX](http://wixtoolset.org/).
+
+Steps:
+
+-  [Identify the DDLs to register (I use one DLL for each COM Object)](#COM Objects in Add-Ins)
+-  [Adapt the Heat collect batch file](#adapt-the-eat-collect-batch-file)
+-  [Insert the Component entry in your WIX installation file](#insert-the-component-entry) (e.g files.wxs)
+-  [Adapt Component entry](#adapt#component#entry)
+
+#### Adapt the Heat collect batch file
+
+see: (Collect.bat(https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Collect/Collect.bat)
+
+#### Insert the Component entry
+
+Insert the collected Component entry 
+- From <Component>
+- To </Component>
+
+Add a comment before the component entry like:
+
+    <!--
+      Update the following line with File Id=: 
+      <File Id="filCA8A52E7876A339B3756985923353460" KeyPath="yes"  Name="hoToolsRoot.dll" Source="$(var.hoToolsRoot.TargetPath)" /> 
+      by 
+      Name="hoToolsRoot.dll" Source="$(var.hoToolsRoot.TargetPath)" />
+      Update if Assembly, Visual Studio Version changed
+      If you changed assembly version: '[assembly: AssemblyVersion("2.1.4")]' 
+      Change all occurences of the version manually in the dll registration
+    -->
+
+
+#### Adapt Component entry
 
 # Tips
 
@@ -161,7 +193,7 @@ Make sure the Component definition in File.Wxs:
 -  [Tutorial, Geert Bellekens: Addin in 10 Minutes](https://bellekens.com/2011/01/29/tutorial-create-your-first-c-enterprise-architect-addin-in-10-minutes/)
 -  [EA Forum: Distributing Add-Ins with no admin privileges](http://www.sparxsystems.com/forums/smf/index.php?topic=30809.0)
 -  [WIX](http://wixtoolset.org/)
--  [DLL registration](http://www.sparxsystems.com/forums/smf/index.php/topic,30809.msg241338.html#msg241338)
+-  [DLL registration by yourself](http://www.sparxsystems.com/forums/smf/index.php/topic,30809.msg241338.html#msg241338)
 -  [DLL registration by code](http://www.sparxsystems.com/forums/smf/index.php/topic,30809.msg241183.html#msg241183)
 
 
