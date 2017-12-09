@@ -101,12 +101,12 @@ Choose during installation with a GUI whether you want to install per-user witho
 With WIX and the UI Advanced, you can make a Single Package Authoring. The principles and parts of the WIX implementation you find in [WIX: GUI for per-user and per-machine installation](http://uvinw.com/per-machine-and-per-user-without-UAC-in-WiX/). 
 
 The major steps are:
-- Embed and configure WIX UI Advanced ([Product.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Wxs/Product.wxs), [WixUI_Advanced.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Wxs/WixUI_Advanced.wxs)
-- Make your texts to help the user installing, [Localization.wxl]((https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Wxs/Localization.wxl))
+- Embed and configure WIX UI Advanced ([Product.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Wxs/Product.wxs), [WixUI_Advanced.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Wxs/WixUI_Advanced.wxs))
+- Make your texts to help the user installing, [Localization.wxl](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Wxs/Localization.wxl)
 
 ### In Action
 
-- Customizable texts in WIX GUI
+- Customizable texts in WIX GUI via [Localization.wxl](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Wxs/Localization.wxl)
 - Install per-user without admin privileges
 - Install per-machine with admin privileges
 
@@ -131,8 +131,8 @@ See: [WixUI_Advanced.wxs (GUI definition)](https://github.com/Helmut-Ortmann/Ent
 
 Make sure the following properties are set in [Product.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Wxs/Product.wxs), (defining the installation location):
 
--    <?define Manufacturer="ho" ?>
--    <?define ProductName="hoTools" ?>
+-    &lt;?define Manufacturer="ho" ?>
+-    &lt;?define ProductName="hoTools" ?>
 
 results in folder: 
 
