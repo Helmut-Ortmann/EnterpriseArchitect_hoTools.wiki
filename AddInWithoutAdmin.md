@@ -166,6 +166,36 @@ You have to register every COM object with your EA Add-In installer.
 
 For all other dlls there is no need to register COM objects.
 
+There are a lot of traps to fall into and I also fall into them. Usualy I copy an existing solution like [AddInSimple](AddInSimple) or hoTools and change it. You find further information:
+
+-  [Add-Ins tips](AddIn#tips)
+-  [AddInSimple](AddInSimple)
+
+## Identifying COM objects
+
+A COM object is identified by its ['ProgId'](https://msdn.microsoft.com/en-us/library/windows/desktop/dd542719(v=vs.85).aspx). There are a lot of possibilities to do it. A suggestion is to use 'Namespace.ClassName'. 
+
+I explicitly specify the needed information like (see [AddInSimple.cs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/AddInSimple/AddinSimple.cs):
+
+    // Make sure Project Properties for Release has the Entry: 'Register for COM interop'
+    // You may check registration with: https://community.sparxsystems.com/community-resources/772-ea-installation-inspector
+    [ComVisible(true)]
+    [ClassInterface(ClassInterfaceType.None)]
+    [Guid("58E7B70F-16C4-4538-A4E8-AF4EAC27519B")]
+    // ProgID is the same as the string to register for EA in 'Sparx Systems:EAAddins:AddInSimple:Default'
+    // In description: 'Namespace.ClassName'
+    // EA uses always the ProId.
+    [ProgId("AddInSimple.AddInSimpleClass")]
+    public sealed class AddInSimpleClass : EaAddInBase
+
+
+
+
+
+
+
+
+
 ## Register COM objects
 
 You can register your COM objects by:
@@ -228,6 +258,7 @@ Make sure the Component definition in File.Wxs:
 
 # References
 
+-  [Add-Ins](AddIn#tips)
 -  [Microsoft: Single Package Authoring](https://msdn.microsoft.com/en-gb/library/dd408068.aspx?f=255&MSPPError=-2147217396)
 -  [WIX: GUI for per-user and per-machine installation](http://uvinw.com/per-machine-and-per-user-without-UAC-in-WiX/)
 -  [Tutorial, Geert Bellekens: Addin in 10 Minutes](https://bellekens.com/2011/01/29/tutorial-create-your-first-c-enterprise-architect-addin-in-10-minutes/)
@@ -236,5 +267,6 @@ Make sure the Component definition in File.Wxs:
 -  [DLL registration by yourself](http://www.sparxsystems.com/forums/smf/index.php/topic,30809.msg241338.html#msg241338)
 -  [DLL registration by code](http://www.sparxsystems.com/forums/smf/index.php/topic,30809.msg241183.html#msg241183)
 -  [Microsoft Component Object Model, COM](https://msdn.microsoft.com/en-us/library/windows/desktop/ms694363(v=vs.85).aspx)
+-  [Sparx Tricks and Traps](http://sparxsystems.com/enterprise_architect_user_guide/13.5/automation/tricksandtraps.html)
 
 
