@@ -46,8 +46,8 @@ The [Microsoft Installer](https://msdn.microsoft.com/en-gb/library/dd408068.aspx
 Here you find a lot of explanations. Usually you:
 -  Adapt Product.wxs with a few information
 -  Add your components/ files to your [file.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Wxs/Files.wxs)
--  Add your folder to [directories.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Wxs/Directories.wxs)
--  Don't touch (just takeover or don't use)
+-  Add your default install folder to [directories.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Wxs/Directories.wxs)
+-  Don't touch (just takeover or don't use, only used for GUI solution, Single Authoring Package)
    -    [GUI in WixUI_Advanced.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Wxs/WixUI_Advanced.wxs)
    -    [Localization.wxl](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Wxs/Localization.wxl)
 
