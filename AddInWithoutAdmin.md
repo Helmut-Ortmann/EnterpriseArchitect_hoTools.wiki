@@ -8,8 +8,7 @@ With [WIX](http://wixtoolset.org/) for creating your *.msi installer file you ca
    -  Modify your WIX installation with just a few modifications
    -  No admin privileges required
    -  No dialog, just click and eberything runs almost invisible
--  [GUI for per-user or per-machine installer](#single-package-aut
--  horing), Single Package Authoring
+-  [GUI for per-user or per-machine installer](#single-package-authoring), Single Package Authoring
    -  Make your WIX Installation with GUI where you can choose
       - per-user or 
       - per-machine 
