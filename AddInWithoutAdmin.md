@@ -76,8 +76,8 @@ In [Files.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blo
 
 If you use the registration keys:
 
-- HKMU: Register your Add-In by EA)
-- HKCR: Register your COM Objects (If you use Heat/[Collect.bat](#adapt-the-heat-collect-batch-file) Heat takes care of it)
+- HKMU: Register your Add-In by EA
+- HKCR: Register your COM Objects, if you use Heat/[Collect.bat](#adapt-the-heat-collect-batch-file) Heat takes care of it
 
 the installer will put the registry enters into the correct registry location, per-user or per-machine.
 
@@ -87,11 +87,11 @@ the installer will put the registry enters into the correct registry location, p
 
 ### COM DLL - registration
 
-You have to register the COM-dlls with:
+You have to register the [COM-dlls](#com-objects-ina-dd-ins) with:
 
     '<RegistryValue Root="HKCR"..'
 
-If you use Heat to [collect](adapt-the-heat-collect-batch-file) the registry information you don't have to change anything.
+If you use Heat to [collect](#adapt-the-heat-collect-batch-file) the registry information you don't have to change anything.
 
 I put the collection of the COM-DLL registry information with Heat in a batch file:
 ![](images/InstallWithoutAdmin4.png)
