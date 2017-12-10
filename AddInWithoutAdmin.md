@@ -2,6 +2,8 @@
 
 Do you want to install your EA Add-Ins without admin privileges? This article shows you how to make a [WIX](http://wixtoolset.org/) installer which supports a non-admin installation of your EA Add-In. If you already have a WIX installer, you see how to make just a few changes to install your EA-Addin without admin rights.
 
+You may also check [EXPloring EA, Non-admin installation of AddIns](https://exploringea.com/2016/05/26/non-admin-installation-of-addins/) and [Tutorial, Geert Bellekens: Addin in 10 Minutes](https://bellekens.com/2011/01/29/tutorial-create-your-first-c-enterprise-architect-addin-in-10-minutes/).
+
 All here described you can see in hoTools projects:
 
 -  [AddInSimpleNoAdminSetup](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/AddinSimpleNoAdminSetup)
@@ -230,7 +232,7 @@ Steps:
 
 I use the Heat [Collect.bat](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Collect/Collect.bat) to collect all COM object registration information. Each *.wxs file is the component definition to put in the [Files.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Wxs/Files.wxs) file.
 
-Remember: I put one COM object into one dll-file, one WIX component definition for each COM-object.
+Remember: I put one COM object into one dll-file, one WIX '&lt;<Component>..&lt;/Component> definition for each COM-object.
 
 
 #### Insert the Component entry
@@ -252,9 +254,9 @@ Add a comment before the component entry like, update your dll-name of course:
     -->
 
 
-#### Adapt Component entry
+#### Adapt Component Entry
 
-Once you have inserted the component information you may only change the Assembly Version after changing '[assembly: AssemblyVersion("2.1.4")]' in Properties. 
+Once you have inserted the component information into [Files.wxs](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/blob/master/Setup/Wxs/Files.wxs) you need to change the Assembly Version after changing '[assembly: AssemblyVersion("2.1.4")]' in Properties of your VS Code project. 
 
 Make sure the Component definition in File.Wxs:
 - Version = Assembly version of Properties\AssemblyInfo.cs
@@ -278,8 +280,8 @@ Visual Studio clean solution often helps!
 
 In case of installation issues like can't load Add-In:
 
-- If you change an assembly version of a COM object of your Add-In (Root+every Window) you have to update the file information (collect by WIX or simply update the version)
-- [EA Installation Inspector](https://community.sparxsystems.com/community-resources/772-ea-installation-inspector)
+- If you change an assembly version ('[assembly: AssemblyVersion("2.1.4")]') of a dll with a COM object of your Add-In (Root + every Window) you have to update the [Component/File](#adapt-component-entry) information (collect by WIX or simply update the version in the Component definition)
+- Use [EA Installation Inspector](https://community.sparxsystems.com/community-resources/772-ea-installation-inspector)
 
 ## Visual Studio
 
@@ -292,6 +294,7 @@ In case of installation issues like can't load Add-In:
 
 -  [Add-Ins tips](AddIn#tips)
 -  [Add-In simple](AddInSimple)
+-  [Exploring EA, Non-admin installation of AddIns](https://exploringea.com/2016/05/26/non-admin-installation-of-addins/)
 -  [Microsoft: Single Package Authoring](https://msdn.microsoft.com/en-gb/library/dd408068.aspx?f=255&MSPPError=-2147217396)
 -  [WIX: GUI for per-user and per-machine installation](http://uvinw.com/per-machine-and-per-user-without-UAC-in-WiX/)
 -  [Tutorial, Geert Bellekens: Addin in 10 Minutes](https://bellekens.com/2011/01/29/tutorial-create-your-first-c-enterprise-architect-addin-in-10-minutes/)
