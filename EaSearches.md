@@ -16,6 +16,7 @@ Find searches and execute it from hoTools with minimum effort:
 You can define Searches by:
 
 - [EA Search](http://sparxsystems.com/enterprise_architect_user_guide/13.0/model_navigation/search_view.html) 
+- [LINQPad](LinqToSql)
 - [SQL Search](SQL) hoTools SQL development environment
 
 All SQL Searches and the &lt;Search Term> allow to use [wild card](WildCards). hoTools automatically transforms the wild card into the one supported by your DB (database).
@@ -60,6 +61,7 @@ For a Search you can define in the context of [Toolbar](Toolbar) or [Global Keys
 ### Find a SQL Search
 
 You can define the SQL file by:
+
 - SQL file name with 'mySearch.sql' (set the SQL Path in Settings) 
 - SQL file name with path like 'c:\..\..\mySearch.sql'
 
@@ -71,8 +73,15 @@ You can define the SQL file by:
 # References
 
 - [Autocomplete find Search](Autocomplete)
+- [Edit SQL Search](SqlExternalEdit)
+- [Execute Search](ExecuteSearch)
+- [Export SQL results to Excel](Export)
+- [Export csv from Clipboard to Excel](Export)
 - [Find Search](FindSearch)
 - [Fuzzy find Search](FindSearch#find-search)
+- [LinqPad](LinqToSql)
+- [MdgBasic: Basic Searches and more](MdgBasic)
+- [MdgCompilation: Advanced Searches and more](MdgCompilation)
 - [Quick Search](QuickSearch)
 - [Settings SQL](SettingsSqlAndScript)
 - [SQL Search](SQL)

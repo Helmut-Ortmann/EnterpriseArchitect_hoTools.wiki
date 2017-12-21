@@ -173,15 +173,19 @@ LINQ to SQL is the solution for complex queries:
 
 - [AddInSimple](AddInSimple) the starting point and example solutions to work from
 - [Add-In](AddIn)
+- [Find Search](FindSearch)
 - [LINQPad for SQL](https://www.linqpad.net/#db)
 - [LINQPad for command line](https://www.linqpad.net/lprun.aspx), call from EA
 - [LINQPad predicate builder](http://www.albahari.com/nutshell/predicatebuilder.aspx)
 - [LINQPad Tips & Tricks by Dan Clarke](https://www.danclarke.com/linqpad-tips-and-tricks)
 - [LINQ to SQL driver](https://github.com/linq2db/linq2db/wiki)
 - [Tips&Tricks](Tips&Tricks)
+- [Toolbar](Toolbar)
 - Insides
   -  [Installation](Installation)
   -  [Implementation](Implementation)  
+
+
 
 
 

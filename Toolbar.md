@@ -1,11 +1,9 @@
 ## Toolbar 
 
-
-
 Quick access with hoTools Toolbar buttons to 
 
-- 5 [Searches](EaSearches)
-- 5 [Services](Services) or [Scripts](Scripts)
+- 10 [Searches](EaSearches) (EA, hoTools, [LINQPad](LinqToSql)
+- 10 [Services](Services) or [Scripts](Scripts)
 
 ![](images/ToolbarWithService.png)
 
@@ -98,14 +96,26 @@ To define the SQL search path for your SQL Scripts define it by a semicolon sepe
 
 ### References
 
-- [Searches](EaSearches)
-- [Services](Services)
+
+- [Autocomplete find Search](Autocomplete)
+- [Edit SQL Search](SqlExternalEdit)
+- [Execute Search](ExecuteSearch)
+- [Export SQL results to Excel](Export)
+- [Export csv from Clipboard to Excel](Export)
+- [Find Search](FindSearch)
+- [Fuzzy find Search](FindSearch#find-search)
+- [LinqPad](LinqToSql)
+- [MdgBasic: Basic Searches and more](MdgBasic)
+- [MdgCompilation: Advanced Searches and more](MdgCompilation)
+- [Quick Search](QuickSearch)
 - [Scripts](Services)
-- [Export csv of Clipboard to Excel](Export)
-- [Export result of hoTools SQL](Export)
-- Settings
+- [Services](Services)
+- [Settings SQL](SettingsSqlAndScript)
   - [File, Settings Toolbar](SettingsForToolbarsAndServices)
   - [File, Setting General](SettingsGeneral)
+- [SQL Search](SQL)
+- [Toolbar](Toolbar)
+- [Searches](EaSearches)
 
 
 
