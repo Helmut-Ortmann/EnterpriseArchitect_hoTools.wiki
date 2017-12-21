@@ -10,6 +10,7 @@ Find searches and execute it from hoTools with minimum effort:
 - Enter Search Name, [Fuzzy find Search](FindSearch#find-search)
 - Enter Search Term and Enter
 - Double Click in Search Term to enter Clipboard Content and run the Search 
+- Export Result to [Excel](Export), [csv](Export)
 
 ### Define Searches
 
