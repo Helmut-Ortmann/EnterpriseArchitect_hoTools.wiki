@@ -1,6 +1,20 @@
 ## Searches
+
+Find searches and execute it from hoTools with minimum effort:
+
+![](images/ToolbarSearch1.png)
+
+
+- [Toolbar](#run-searches-example)
+- Enter Search Name, [Autocomplete](Autocomplete)
+- Enter Search Name, [Fuzzy find Search](FindSearch#find-search)
+- Enter Search Term and Enter
+- Double Click in Search Term to enter Clipboard Content and run the Search 
+
 ### Define Searches
+
 You can define Searches by:
+
 - [EA Search](http://sparxsystems.com/enterprise_architect_user_guide/13.0/model_navigation/search_view.html) 
 - [SQL Search](SQL) hoTools SQL development environment
 
@@ -9,8 +23,19 @@ All SQL Searches and the &lt;Search Term> allow to use [wild card](WildCards). h
  
 ### Run Searches
 You can run Searches by Button in [Toolbar](Toolbar) and [Global Keys](GlobalKeys):
+
 - EA Searches
 - hoTools [SQL](SQL) queries (in fact a *.sql file which is in the SQL path (see [Settings SQL](SettingsSqlAndScript)) )
+
+### Run Searches Example
+
+![](images/ToolbarSearch1.png)
+
+
+-  One Click on F, Q, or S runs the Search with the Search Term 'myFunction'
+-  Enter in Quick Search runs the Search 'Quick Search'
+-  Enter in myFunction runs the Search 'Quick Search'
+-  Left Double Click in myFunction inserts the Clipboard and runs the Search 'Quick Search'
 
 ### Quick Search
 
@@ -18,6 +43,7 @@ With [Quick Search](QuickSearch) you can insert your string to search and just p
 
 ### Define Search
 For a Search you can define in the context of [Toolbar](Toolbar) or [Global Keys](GlobalKeys):
+
 - Caption of Button to show in [Toolbar](Toolbar)
 - Tooltip to show in [Toolbar](Toolbar)
 - Search
@@ -41,3 +67,13 @@ You can define the SQL file by:
 ### Define a global Key
 
 ![](images/SettingsGlobalKeys.png)
+
+# References
+
+- [Autocomplete find Search](Autocomplete)
+- [Find Search](FindSearch)
+- [Fuzzy find Search](FindSearch#find-search)
+- [Quick Search](QuickSearch)
+- [Settings SQL](SettingsSqlAndScript)
+- [SQL Search](SQL)
+- [Toolbar](Toolbar)

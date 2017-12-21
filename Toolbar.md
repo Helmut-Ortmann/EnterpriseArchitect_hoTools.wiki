@@ -2,12 +2,19 @@
 
 
 
-Quick access with Toolbar buttons to 
+Quick access with hoTools Toolbar buttons to 
 
 - 5 [Searches](EaSearches)
 - 5 [Services](Services) or [Scripts](Scripts)
 
 ![](images/ToolbarWithService.png)
+
+
+Quickly run different Searches for the &lt;Search Term> 'myFunction'. In [Settings](#settings-toolbar-my-choice) use:
+
+- &lt;Search Term> as Search Term, see [Settings](#settings-toolbar-my-choice)
+
+![](images/ToolbarSearch1.png)
 
 Configure an Action for your Toolbar button:
 
@@ -22,9 +29,16 @@ Then later just press the named Button and hoTools performs the stored Action. T
 
 ### Search
 
+In the field &lt;Search Term> you can enter:
+
+- Fix Search Term to use in Query
+- &lt;Search Term> to use the value from GUI
+
+With '&lt;Search Term>' you can quickly run different Searches with the same '&lt;Search Term>'.
+
 Enter your Button and run the stored Search.
 
-| Type      | &lt;Search Name> | &lt;Seach Term> |  Description                             | 
+| Type      | &lt;Search Name> | &lt;Search Term> |  Description                             | 
 |-----------|------------------|-----------------|------------------------------------------|
 | [EA Search](http://sparxsystems.com/enterprise_architect_user_guide/13.0/model_navigation/search_view.html) | Simple           | my              |  Search with EA Search 'Simple' for 'my' |
 | [SQL](Scripts)| myScript.sql | mySearchTerm* | Run the hoTools SQL script file|
@@ -58,6 +72,21 @@ Press your Button and run the stored [Service](Services) or [Script](Scripts).
 [File, Settings Toolbar](SettingsForToolbarsAndServices)
 
 ![](images/SettingsToolbar.png)
+
+#### Settings Toolbar my choice
+
+Settings toolbar with:
+
+ - Service
+    - GUID Copy GUID to Clipboard 
+    - Names  Copy and sort selected names to Clipboard (Diagram, Element, Package,..)
+    - Review Out an identification of the selected item (Name, Type, GUID) to Clipboard 
+ - Find (fast switch between different Searches)
+    - F Search with <Search Term> in GUI
+    - Q Search Quick Search 
+    - S Search Simple
+
+![](images/SettingsToolbar1.png)
 
 #### Setting General
 
