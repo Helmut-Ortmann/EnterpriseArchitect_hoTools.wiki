@@ -44,7 +44,7 @@ Type some characters and then 'Tab' or 'ALT' or 'Blank'. hoTools find matching s
 
 The supported Fuzzy algorithmn are:
 
-- [Levenstein](https://en.wikipedia.org/wiki/Levenshtein_distance)
+- [Levenshtein distance](https://en.wikipedia.org/wiki/Levenshtein_distance)
 - [Phrase Similarity](https://www.codeproject.com/Articles/638280/An-algorithm-of-phrases-similarity-calculation-and)
 
 To optimal use the Phrase Algorithm split the Phrases by Blank, Comma, CamelCase notation.
