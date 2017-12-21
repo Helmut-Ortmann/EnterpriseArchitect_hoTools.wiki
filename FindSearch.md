@@ -1,5 +1,8 @@
 ## Find an execute Search
 
+
+![](images/ToolbarSearch1.png)
+
 To find and execute your Search you type in the &lt;Search Name> field:
 
 - [Autocomplete](#autocomplete) Type the Search Name (Autocomplete)

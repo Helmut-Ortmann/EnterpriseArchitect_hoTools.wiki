@@ -1,8 +1,10 @@
 ## Quick Search
 
-With 'Quick Search' you have EA Searches and hoTools [SQL](SQL) Searches at your finger tip:
+![](images/ToolbarSearch1.png)
 
+With 'Quick Search' you have EA Searches and hoTools [SQL](SQL), [LINQPad](LinqToSql) Searches at your finger tip:
 
+- [Toolbar](#run-searches-example), define a Button as Quick Search
 - [Quick Search](#quick-search) with default Search Name defined in [Configuration](#configure) 
 - [Autocomplete](#autocomplete)Type the Search Name (Autocomplete)
 - [Fuzzy Find Search](#find-search) by typing a part of the Search Name with Blank to see all matching Searches
