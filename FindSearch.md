@@ -1,6 +1,12 @@
-## Find an execute Search
+# Find an execute Search
 
+Find your Search among the many you want to deal with. Easy, at one place:
 
+- [EA Searches](http://www.sparxsystems.com/enterprise_architect_user_guide/13.5/model_navigation/search_view.html)
+- [SQL Searches, *.sql](EASearches)
+- [LinqPad Searches (hoTools + LinqPad)](LinqToSql)
+
+## GUI
 ![](images/ToolbarSearch1.png)
 
 To find and execute your Search you type in the &lt;Search Name> field:
@@ -14,14 +20,19 @@ Another approach is to organize Searches as MDG. The benefits are:
 - EA catagorizes Searches according to MDG name
 - You can easily switch on/off MDGs / technologies
 
-### Execute
+### Execute Search
 
 
 - [Execute the Search](ExecuteSearch) with "Enter"
   - Enter &lt;Search Name>, &lt;Search Term> as you know from EA 
-  - hoTools consider Searches:
-    - All EA Searches
-    - SQL Search Scripts (*.sql) according to [SQL Path](#sql-path) 
+     - hoTools consider the following Searches:
+          - [EA Searches](http://www.sparxsystems.com/enterprise_architect_user_guide/13.5/model_navigation/search_view.html)
+          - [SQL Searches, *.sql](EASearches)
+             - *.sql according to [SQL Path](#sql-path)  
+          - [LinqPad Searches (hoTools + LinqPad)](LinqToSql)
+
+        - All EA Searches
+        - SQL Search Scripts (*.sql) according to [SQL Path](#sql-path) 
 
 The results you see in the EA Model Search Window, as usual. You can Export the results to [Excel](Excel).
 
@@ -53,27 +64,37 @@ To optimal use the Phrase Algorithm split the Phrases by Blank, Comma, CamelCase
 ### Inventory of Searches
 
 hoTools makes during start up an inventory of available Searches and Scripts. It searches for:
+
 - EA User Searches
 - MDGs
 - SQL Path for *.sql files with SQL Scripts 
 
-#### SQL Path
+
+### LinqPad Path
+
+With the hoTools GUI you can also execute [LINQPad queries](LinqToSql).
+
+### SQL Path
 
 The SQL Path is defined in [Settings SQL and Scripts](SettingsSqlAndScript). It specifies in a semicolon separated list the directories hoTools searches for SQL Scripts (*.sql files). 
 
-![](images/SettingsQueryAndScript.png)
+![](images/SettingsSearch.png)
+
+
 
 
 #### Default EA Searches
 
 The default EA-Searches are shipped with hoTools together with the dlls in:
 
-- users\\\&lt;userName>\AppData\Local\Apps\hoTools\
+- users\\&lt;userName>\AppData\Local\Apps\hoTools\
  - EaStandardSearches.json
- - UserSearches.json Example to specify user Searches, copy into:
-   - users\\\&lt;userName>\Roaming\ho\hoTools\ 
+ - UserSearches.json 
+     -  Example to specify user Searches, copy into:
+     -  users\\&lt;userName>\Roaming\ho\hoTools\ 
 
 See also:
+
 - [Installation](Installation.md).
 
 #### Update Inventory
