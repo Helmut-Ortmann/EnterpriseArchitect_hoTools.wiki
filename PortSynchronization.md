@@ -6,7 +6,7 @@ Click Port SP (Show Port) on a Part/Instance and hoTools synchronize the ports w
 Procedure:
 
 - Select Part
-- Click on SP
+- Click on [SP](Port#Picture)
 - EA updates missing or superfluous Ports of the Part from specification of Block
 
 ### Principle
