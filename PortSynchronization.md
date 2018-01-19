@@ -1,6 +1,6 @@
 ## Port Synchronization
 
-Click Port SP (Show Port) on a Part/Instance and hoTools synchronize the ports with its owning Block/Class. You have to enbale this feature by [Configuration](#Configuration).
+Click Port SP (Show Port) on a Part/Instance and hoTools synchronize the ports with its owning Block/Class. You have to enbale this feature by [Configuration](#configuration).
 
 
 Procedure:
