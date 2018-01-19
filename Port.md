@@ -14,13 +14,13 @@ SPARX calls them 'Embedded Elements' and 'Structured Elements'.
 
 hoTools support the following features:
 
-- [Port summary](Port)
 - [Show and Hide Port ('SP', 'HP', 'SPL', 'HPL', 'HPT')](PortShow)
 - [Rotate Port Label ('RL')](RotateLabel)
 - [Default Port Label layout ('AL', 'AL2')](PortLabel)
 - [Move Port ('<','>', '/\','\/')](PortMove)
 - [Move Port Label ('<L','>L', '/\L','\/L')](MoveLabel)
 - [Locate Part or Port Type](LocateType)
+- [Synchronize Ports of Part with its owning Block/Class](PortSynchrization)
 
 ## Picture
 

@@ -1,10 +1,21 @@
 ## Port Synchronization
 
+Click Port SP (Show Port) on a Part/Instance and hoTools synchronize the ports with its owning Block/Class. You have to enbale this feature by [Configuration](#Configuration).
+
+
+Procedure:
+
+- Select Part
+- Click on SP
+- EA updates missing or superfluous Ports of the Part from specification of Block
+
 ### Principle
 
 Port synchronization works for parts/properties that are typed by a classifier (Class, Block). In this situation, EA ensures consistency between ports of the part/property and its type (Class, Block). It is possible to add ports to a part/property manually. Manually adding ports is dangerous regarding consistency.
 
 You can create a part/property without EA generating its ports. After you visualize it EA generates the port.
+
+**Select Part, Click on SP (Show Port).**
 
 ![](images/PartPortSynchronization.png)
 
