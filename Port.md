@@ -20,7 +20,7 @@ hoTools support the following features:
 - [Move Port ('<','>', '/\','\/')](PortMove)
 - [Move Port Label ('<L','>L', '/\L','\/L')](MoveLabel)
 - [Locate Part or Port Type](LocateType)
-- [Synchronize Ports of Part with its owning Block/Class](PortSynchrization)
+- [Synchronize Ports of Part with its owning Block/Class](PortSynchronization)
 
 ## Picture
 
