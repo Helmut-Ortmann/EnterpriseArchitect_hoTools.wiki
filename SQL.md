@@ -1,6 +1,6 @@
 ## SQL
 
-Run an SQL script file like 'myScript.sql' or 'c:\mySearches\myScript.sql'. Even update or insert is possible. SQL search per file together with all the other [Search](EaSearch) possibilities from one location with [Autocomplete](FindSearch) and [Fuzzy](FindSearch) search for your search.
+Run an SQL script file like 'myScript.sql' or 'c:\mySearches\myScript.sql'. Even update or insert is possible. SQL search per file together with all the other [Search](EaSearch) possibilities from one location with [Autocomplete](FindSearch#autocomplete) and [Fuzzy](FindSearch#find-search) search for your search.
 
     //
     // Show Diagram Items and their Object
