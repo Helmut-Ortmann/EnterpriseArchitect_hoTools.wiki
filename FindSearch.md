@@ -1,9 +1,9 @@
-# Find an execute Search
+# Find and execute Search
 
 Find your Search among the many you want to deal with. Easy, at one place:
 
 - [EA Searches](http://www.sparxsystems.com/enterprise_architect_user_guide/13.5/model_navigation/search_view.html)
-- [SQL Searches, *.sql](EASearches)
+- [SQL Searches, *.sql](SQL)
 - [LinqPad Searches (hoTools + LinqPad)](LinqToSql)
 
 ## GUI
