@@ -1,16 +1,30 @@
 ## Searches
 
-Find searches and execute it from hoTools with minimum effort:
+In most projects there are a lot of Searches - partly deep hidden in EA menues.
+
+Find searches and execute it from hoTools with minimum effort and at one location:
 
 ![](images/ToolbarSearch1.png)
 
 
-- [Toolbar](#run-searches-example)
+- [Toolbar](#run-searches-example), (e.g.F1, Q, S)
 - Enter Search Name, [Autocomplete](Autocomplete)
 - Enter Search Name, [Fuzzy find Search](FindSearch#find-search)
-- Enter Search Term and Enter
+- Enter Search Term and press 'Enter'
 - Double Click in Search Term to enter Clipboard Content and run the Search 
 - Export Result to [Excel](Export), [csv](Export)
+
+### Inventory
+
+hoTools inventories Searches to easily find them at one place. The sources are:
+
+- EA Searches defined by hoTools in 'EAStandardSearches.json' (installation folder)
+- MDGs
+- Personal Searches of EA (my)
+- [SQL](SQL) searches defined by [SQL path](SettingsGerneral)
+- LINQPad searches defined by [LINQPad path](SettingsGerneral)
+
+
 
 ### Define Searches
 

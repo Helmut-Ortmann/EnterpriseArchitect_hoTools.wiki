@@ -1,6 +1,24 @@
 ## SQL
 
-Run an SQL script file like 'myScript.sql' or 'c:\mySearches\myScript.sql'. 
+Run an SQL script file like 'myScript.sql' or 'c:\mySearches\myScript.sql'. Even update or insert is possible. 
+
+    //
+    // Show Diagram Items and their Object
+    //
+    select o.ea_guid AS CLASSGUID, o.object_type AS CLASSTYPE,o.Name AS Name,o.object_type As Type,
+    do.diagram_id, do.object_id, objectStyle
+    from t_diagramobjects do inner join t_object o on do.object_id = o.object_id
+    
+    where do.diagram_id = #Diagram_ID#
+
+There are a lot of [macros](#tooltips-guide-you) at your conveniences like:
+
+ -   &lt;Search Term&gt;
+ -   &#35;Branch&#35;
+ -   &#35;CurrentItemID&#35;
+ -   &#35;ConnectorID&#35;
+ -   etc.
+
 
 Note: hoTools also supports [LINQPad (not part of hoTools)](LinqPad) and [LINQ to SQL](LinqToSql).
 
