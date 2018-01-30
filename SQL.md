@@ -1,6 +1,6 @@
 ## SQL
 
-Run an SQL script file like 'myScript.sql' or 'c:\mySearches\myScript.sql'. Even update or insert is possible. 
+Run an SQL script file like 'myScript.sql' or 'c:\mySearches\myScript.sql'. Even update or insert is possible. SQL search per file together with all the other [Search](EaSearch) possibilities from one location with [Autocomplete](FindSearch) and [Fuzzy](FindSearch) search for your search.
 
     //
     // Show Diagram Items and their Object
@@ -21,6 +21,16 @@ There are a lot of [macros](#tooltips-guide-you) at your conveniences like:
 
 
 Note: hoTools also supports [LINQPad (not part of hoTools)](LinqPad) and [LINQ to SQL](LinqToSql).
+
+### Find Search
+
+Find and run arbitrary [Search](EaSearch).
+
+![](images/ToolbarSearch1.png)
+
+### SQL Editor
+
+Own SQL Editor to support advanced features like macros and templates.
 
 ![](http://i.imgur.com/X5k9J44.png)
 
