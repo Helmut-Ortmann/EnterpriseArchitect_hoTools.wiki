@@ -71,6 +71,7 @@
   * [Auto Generate Name/Alias](AutoNumber) 
   * [Activity from Operation](CreateActivityForOperation)
   * [Add Note/Constraint](AddNoteOrConstraint)
+  * [Bulk Element change](BulkEaItemChange)
   * [Change Author](ChangeAuthor)
   * [Execute Search](ExecuteSearch)
   * [Export to Excel](Export)
