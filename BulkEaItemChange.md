@@ -165,6 +165,8 @@ Currently supported:
 
 ## References
 
+-  [hoTools](hoTools)
+-  [Menua Do](Do-features)
 -  [Services](Services)
 -  [Settings Json](SettingsJson)
 
