@@ -15,15 +15,15 @@ of selected
 
 ## Procedure
 
-- Update settings.json, chapter  '"BulkItems" :'
+- Update [Settings.json](SettingsJson), chapter  '"BulkItems" :'
 - Select 
    - Do, Bulk item change
    - Do, Bulk item change Package recursive 
 - Run
 
-## Service
+## Service / Toolbar
 
-You can also define 10 Buttons or Keys for the [Services](Services):
+You can also define 10 Buttons for the [Toolbar](Toolbar) or Keys for the [Services](Services):
 
 - Bulk change Element
 - Bulk change Elements of Package recursive
@@ -38,13 +38,13 @@ You can also define 10 Buttons or Keys for the [Services](Services):
 
 ## Settings.json
 
-You can change the settings in the json file:
+You can change the rules to change EA Elements in [Settings.json](SettingsJson) file:
 
 ![](images/BulkChangeSettings.png)
 
 The %appdata%Roaming\ho\hoReverse\Settings.json contains the rules to change elements and what to set.
 
-### Parameter
+### Change Element Parameter
 
 #### Name
 
@@ -166,7 +166,7 @@ Currently supported:
 ## References
 
 -  [hoTools](hoTools)
--  [Menua Do](Do-features)
+-  [Menu Do](Do-features)
 -  [Services](Services)
 -  [Settings Json](SettingsJson)
 
