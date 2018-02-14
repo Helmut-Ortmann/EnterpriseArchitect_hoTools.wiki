@@ -26,13 +26,15 @@ The Settings.json has to apply to standard JSON rules. There are some extensions
 
 The file is structered in the following Chapters:
 
--  'DiagramStyle':
--  'DiagramObjectStyle':
--  'DiagramLinkStyle':
--  'AutoIncrement': 
+-  '[DiagramStyle](DiagramStyles)':
+-  '[DiagramObjectStyle](DiagramObjectStyles)':
+-  '[DiagramLinkStyle](DiagramLinkStyles)':
+-  '[AutoIncrement](AutoNumber)':
+-  '[Bulk change Element](BulkEaItemChange)' 
 
 ### Features
 
+- [Bulk Element change](BulkEaItemChange)
 - [DiagramStyle](DiagramStyles)
 - [DiagramObject Styles](DiagramObjectStyles)
 - [DiagramLinkStyle](DiagramLinkStyles)
@@ -82,6 +84,7 @@ The file is structered in the following Chapters:
 
 ### References
 
+- [Bulk Element change](BulkEaItemChange)
 * [Setting General](images/SettingsGeneral)
 * [Menu Spec/Specification](images/MenuSpecification)
 * [DiagramStyle](DiagramStyles)

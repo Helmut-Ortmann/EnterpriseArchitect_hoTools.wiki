@@ -8,6 +8,7 @@ hoTools offers you the following features:
 - [Toolbar:](Toolbar) EA Searches & [SQL file](Sql)
 - [Toolbar:](Toolbar) [Services](Services) & [Scripts](Scripts)
 - [Quick Search](QuickSearch) &lt;Search Name>, &lt;Search Term>
+- [Bulk change Element](BulkEaItemChange)
 - [Set Linestyle](LineStyle), select & Click
 - [Conveyed Items](ConveyedItems) Get Conveyed Items, Get Connector of Conveyed Items
 - [Favorites (+,-, F=Find / Show)](Favorite)
@@ -54,6 +55,7 @@ You decide what you see and what you don't see. Configuration makes it possible!
 
 - [Add-In](AddIn), unleash the power of Add-Ins
 - [AddInSimple the show case to develop yout Add-In](AddinSimple)
+- [Bulk Element change](BulkEaItemChange)
 - [General Settings](SettingsGeneral)
 - [Hybrid Scripting](HybridScripting)
 - [LINQ to SQL](LinqToSql), Powerful alternative to SQL
