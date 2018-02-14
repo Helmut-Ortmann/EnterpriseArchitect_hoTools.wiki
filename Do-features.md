@@ -21,7 +21,8 @@ hoTools supports additional useful features via the hoTools Menu entry "Do". Not
 | [Change Author (recursive)](ChangeAuthor)             | Change the Author of selected Package (content), Element(recursive) or Diagram                              |
 | [Change Author selected](ChangeAuthor)             | Change the Author of selected Package, Element or Diagram                               |
 | [Update Hyperlinks in Notes](UpdateHyperlinksInNotes) | Update Hyperlink names in Notes for Package, Diagram, Element, Attribute, Operation |
-| [Set Diagram Style](DiagramGeneralStyles)  | Set Diagram Styles for Package recursive, Package, Diagrams. Configurable via Settings.json. |
+| [Set Diagram Style](DiagramGeneralStyles)  | Set Diagram Styles for Package recursive, Package, Diagrams. Configurable via [Settings.Json](SettingsJson). |
+| [Bulk change Elements](BulkEaItemChange)   | Change EA Elements (Diagram Elements, Browser Elements, Browser Package) according to [Settings.Json](SettingsJson). |
 
 
 
@@ -40,6 +41,7 @@ Most of the features are also available as [One Click Service](Services). You ca
 
 ### References
 
+- [Bulk change Elements](BulkEaItemChange)
 - [Change Author](ChangeAuthor)
 - [Export SQL to Excel](Export)
 - [Export csv of Clipboard to Excel](Export)
@@ -47,6 +49,7 @@ Most of the features are also available as [One Click Service](Services). You ca
 - [Move usage of element to target element](MoveUsage)
 - [Services](Services)
 - [Set Diagram Style](DiagramGeneralStyles)
+- [Settings.Json](SettingsJson)
 - [Show Folder](ShowFolder)
 - [Sort](Sort)
 - [SQL to Clipboard](SqlToClipboard)

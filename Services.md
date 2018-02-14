@@ -11,6 +11,7 @@ Examples are:
 
 - [Create Activity for Operation](CreateActivityForOperation)
 - [Diagram Styles](DiagramGeneralStyles)
+- [Bulk Element change](BulkEaItemChange)
 - Copy GUID, Name/Guard, Stereotype, FQ (Full Qualified Name) to Clipboard
 - [Favorites](Favorite)
 - [Lock/Unlock Package](Lock)
@@ -52,7 +53,8 @@ A lot of services are to special for general usage. Therefore only the most impo
 |--------------------------------|-------------------------------------------------------------------|
 | [Add selected item to Favorite](Favorite)  | Add the selected item to Favorites  (Diagram, Package, Element)   |  
 | [Bulk change Diagram 'Style 1'](DiagramStyles) | Apply the Diagram Style/Theme 1 to the selected (Diagram, Package, Element) | 
-| [Bulk change Diagram 'Style 2'](DiagramStyles) | Apply the Diagram Style/Theme 2 to the selected (Diagram, Package, Element) |                                                                
+| [Bulk change Diagram 'Style 2'](DiagramStyles) | Apply the Diagram Style/Theme 2 to the selected (Diagram, Package, Element) | 
+| [Bulk Element change](BulkEaItemChange) | Apply the Element changes according to BulChange settings in settings.json |                                                               
 | Check in                       | Checkin package with Version Control                              |
 | Check out                      | Checkin package with Version Control                              |
 | Check in with get latest       | It updates VC macros, usage in documentation for Version, user,.. |
@@ -103,6 +105,7 @@ If you need Services just contact me.
 ## References
 
 - [Create Activity for Operation](CreateActivityForOperation)
+- [Bulk Element change](BulkEaItemChange)
 - [Diagram Style/Theme](DiagramStyles)
 - [Diagram Nodes/Objects Style](DiagramObjectStyles)
 - [Diagram Link/Connector Style](DiagramLinkStyles)

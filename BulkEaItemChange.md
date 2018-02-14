@@ -17,10 +17,16 @@ of selected
 
 - Update settings.json, chapter  '"BulkItems" :'
 - Select 
-   - Bulk item change
-   - Bulk item change Package recursive 
+   - Do, Bulk item change
+   - Do, Bulk item change Package recursive 
 - Run
 
+## Service
+
+You can also define 10 Buttons or Keys for the [Services](Services):
+
+- Bulk change Element
+- Bulk change Elements of Package recursive
 
 ## Pictures
 
@@ -90,7 +96,10 @@ Currently supported:
 
 ### Example
 
-      // Bulk changes of EA elements
+      // Bulk changes of EA elements:
+      // - Select Diagram Elements, Browser Elements, Browser Package ==> Check condition and change Elements according to apply rules
+      // - Browser Package (change Package recursive) ==> Check condition and change Elements according to apply rules
+      // - Services to put on a Button or on a Key
       //
       // TypesCheck: The EA-Types to apply the bulk change
       // StereotypeCheck:The Stereotypes to apply the change
@@ -99,7 +108,7 @@ Currently supported:
       // PropertiesApply:Properties in the form 'name=value'. Name: Difficulty, Efforts, GenFile, GenType, Multiplicity, Phase, Priority, RunState, Status, StyleEx, Tag,Version, Visibility
       "BulkItems" :
       [
-    	 {
+    	 {// Change Rules 1:
     "Name"  : "Test Action ASIL B",
     "Description"   : "Set Stereotype and ASIL B for Action", 
     "TypesCheck": ["Action"],
@@ -108,7 +117,7 @@ Currently supported:
     "TaggedValuesApply" : [ {"Name" : "ZF_LE::LE Action::Criticality", "Value" : "ASIL B" } ],
     "PropertiesApply"   : []
     },
-    	{
+    	{  // Change Rules 2:
     "Name"  : "Test Activity ASIL B",
     "Description"   : "Set Stereotype and ASIL B for Activity", 
     "TypesCheck": ["Activity"],
@@ -117,7 +126,7 @@ Currently supported:
     "TaggedValuesApply" : [ {"Name" : "ZF_LE::LE Activity::Criticality", "Value" : "ASIL B" } ],
     "PropertiesApply"   : []
     },
-    {
+    {   // Change Rules 3:
     "Name"  : "Test Action ASIL C",
     "Description"   : "Set Stereotype and ASIL C for Action", 
     "TypesCheck": ["Action"],
@@ -126,7 +135,7 @@ Currently supported:
     "TaggedValuesApply" : [ {"Name" : "ZF_LE::LE Action::Criticality", "Value" : "ASIL C" } ],
     "PropertiesApply"   : []
     },
-    {
+    {   // Change Rules 4:
     "Name"  : "Test Activity ASIL C",
     "Description"   : "Set Stereotype and ASIL C for Activity", 
     "TypesCheck": ["Activity"],
@@ -135,7 +144,7 @@ Currently supported:
     "TaggedValuesApply" : [ {"Name" : "ZF_LE::LE Activity::Criticality", "Value" : "ASIL C" } ],
     "PropertiesApply"   : []
     },
-    {
+    {   // Change Rules 5:
     "Name"  : "Test Requirements",
     "Description"   : "Set Prio to Medium and more, just test. Select Package, Browser Element or Diagram Element", 
     "TypesCheck": ["Requirement"],
@@ -144,7 +153,7 @@ Currently supported:
     "TaggedValuesApply" : [ {"Name" : "EAREQ::FunctionalRequirement::priority", "Value" : "Medium" } ],
     "PropertiesApply"   : ["Difficulty=Medium","Status=Proposed","Keywords=Test", "Priority=High", "Version=1.1", "Phase=1.1", "Tag=MyTag", "Alias=MyAlias"]
     },
-    {
+    {   // Change Rules 6:
     "Name"  : "Test FunctionalRequirements",
     "Description"   : "Set Prio to High and more, just test. Select Package, Browser Element or Diagram Element", 
     "TypesCheck": ["Requirement"],
@@ -156,5 +165,5 @@ Currently supported:
 
 ## References
 
-
+-  [Services](Services)
 
