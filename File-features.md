@@ -29,7 +29,7 @@ hoTools supports additional useful features via the hoTools Menu entry "Do". Not
 - [Bulk change Elements](BulkEaItemChange)
 - [Set Diagram Style](DiagramGeneralStyles)
 - [Settings General](SettingsGeneral)
-- [SettingsDefaultLineStylel](Settings_Default_Linestyle)
+- [Settings Default Line Style](Settings_Default_Linestyle)
 - [Settings Global Keys](Settings-Global-Keys)
 - [Settings Toolbar](SettingsForToolbarsAndServices)
 - [Settings SQL and Script](SettingsSqlAndScript)
