@@ -25,8 +25,8 @@ of selected
 
 You can also define 10 Buttons for the [Toolbar](Toolbar) or Keys for the [Services](Services):
 
-- Bulk change Element
-- Bulk change Elements of Package recursive
+- Bulk change Elements (select Diagram Elements, Brower Elements, Browser Package)
+- Bulk change Elements of Browser Package recursive
 
 ## Pictures
 

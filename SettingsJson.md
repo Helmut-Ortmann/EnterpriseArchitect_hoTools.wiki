@@ -84,6 +84,7 @@ The file is structered in the following Chapters:
 
 ### References
 
+- [Auto numbering](AutoNumber)
 - [Bulk Element change](BulkEaItemChange)
 * [Setting General](images/SettingsGeneral)
 * [Menu Spec/Specification](images/MenuSpecification)
