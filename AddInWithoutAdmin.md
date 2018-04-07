@@ -2,20 +2,20 @@
 
 Do you want to install your EA Add-Ins without admin privileges? This article shows you how to make a [WIX](http://wixtoolset.org/) installer which supports a non-admin installation of your EA Add-In. If you already have a WIX installer, you see how to make just a few changes to install your EA-Addin without admin rights.
 
-There is also a mini Add-In Visual Studio Solution, [hoAddinTemplate](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AddInWithoutAdmin), to have a simple running example to start from.
+There is also a mini Add-In Visual Studio Solution, [hoAddinTemplate](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoAddinTemplate), to have a simple running example to start from.
 
 ![](images/hoAddinTemplateMenuFile.png)
 
 
 You may also check:
 
--  [hoAddinTemplate, Install Add-In with or without Admin privileges](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AddInWithoutAdmin)
+-  [hoAddinTemplate, Install Add-In with or without Admin privileges](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoAddinTemplate)
 -  [EXPloring EA Non-admin installation of AddIns](https://exploringea.com/2016/05/26/non-admin-installation-of-addins/)
 -  [Tutorial, Geert Bellekens: Addin in 10 Minutes](https://bellekens.com/2011/01/29/tutorial-create-your-first-c-enterprise-architect-addin-in-10-minutes/).
 
 All here described you can see in hoTools projects:
 
--  [hoAddinTemplate, Install Add-In wit or without Admin privileges](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/AddInWithoutAdmin)
+-  [hoAddinTemplate, Install Add-In wit or without Admin privileges](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoAddinTemplate)
 -  [AddInSimpleNoAdminSetup](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/AddinSimpleNoAdminSetup)
 -  [Setup](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/Setup)
 
