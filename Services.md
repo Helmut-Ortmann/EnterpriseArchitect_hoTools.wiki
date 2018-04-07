@@ -61,6 +61,7 @@ A lot of services are to special for general usage. Therefore only the most impo
 | Copy selected item GUID to clipboard | Select Element, Package,... Click and hoTools copies the GUID on Clipboard |
 | Copy selected item FQ to clipboard | Select Element, Package,... Click and hoTools copies the FQ (Full Qualified Name) name on Clipboard |
 | Copy selected item GUID to clipboard | Select Element, Package,... Click and hoTools copies the GUID on Clipboard.  |
+| Copy selected item ID to clipboard | Select Element, Package,... Click and hoTools copies the ID on Clipboard.  |
 | Copy selected item Stereotypes to clipboard | Select Element, Package,... Click and hoTools copies the Stereotypes on Clipboard.  |
 | [Create Activity for Operation](CreateActivityForOperation)  | Activity Diagram, Activity with parameters,..                     |
 | [Change Diagram Object 'Style 1'](DiagramObjectStyles) | Apply the Diagram Object Style 1 to the selected Diagram Objects/Nodes | 
