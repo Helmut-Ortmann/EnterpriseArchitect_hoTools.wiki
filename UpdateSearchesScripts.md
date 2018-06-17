@@ -8,7 +8,7 @@ This is useful for:
 
 - [Quick Search](QuickSearch)
 - [Find Search](FindSearch)
-- [Run Script](Script)
+- [Run Script](Scripts)
 - [Run Search](RunSearch)
 - [Diagram Styles](DiagramStyles)
 
@@ -23,6 +23,6 @@ This is useful for:
 - [Quick Search](QuickSearch)
 - [Find Search](FindSearch)
 - [Menu File](File-features)
-- [Run Script](Script)
+- [Run Script](Scripts)
 - [Run Search](RunSearch)
 - [Settings SQL and Scripts](SettingsSqlAndScript)

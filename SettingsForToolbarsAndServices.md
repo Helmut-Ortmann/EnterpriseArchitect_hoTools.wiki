@@ -1,8 +1,8 @@
 ## Settings Toolbar EA Searches and hoTools Services
 
-Run [SQL](SQL), [Script](Script), [Service](Services) by clicking on a Toolbar button.
+Run [SQL](SQL), [Script](Scripts), [Service](Services) by clicking on a Toolbar button.
 
-You may also use the [Global Keys](Settings-Global-Keys) to quickly run [SQL](SQL), [Script](Script), [Service](Services).
+You may also use the [Global Keys](Settings-Global-Keys) to quickly run [SQL](SQL), [Script](Scripts), [Service](Services).
 
 ### Features
 

@@ -1,6 +1,6 @@
 ## Settings SQL and Script
 
-The hoTools Windows [SQL](SQL) and [Script](Script) can be figured respectively:
+The hoTools Windows [SQL](SQL) and [Script](Scripts) can be figured respectively:
 
 ### Show Addin Tab SQL and/or Script
 
