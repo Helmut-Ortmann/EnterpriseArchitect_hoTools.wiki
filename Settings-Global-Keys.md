@@ -1,6 +1,6 @@
 ## Settings Global Keys
 
-Run EA Search, [SQL](SQL), [Script](Script), [Service](Services) with a Key combination like 'CTRL+F1'. 
+Run EA Search, [SQL](SQL), [Script](Scripts), [Service](Services) with a Key combination like 'CTRL+F1'. 
 
 You may also use the hoTools [Toolbar](SettingsForToolbarsAndServices) to quickly run [SQL](SQL), [Script](Script), [Service](Services).
 
