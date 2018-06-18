@@ -47,7 +47,13 @@ The easiest way is just to copy them and change according to your needs.
 
 ### Rules for Scripts
 - Contains line with (compatible to Geert Bellekens VBScript-Library) :
-  - 'EA-Matic 
+  - 'EA-Matic      for VB
+  - //EA-Matic     for JScript, JavaScript
+- Code (for VB, JScript, JavaScript)
+  - no 'as EA.Element'            
+  - no 'Session' Object available
+    - use e.g. 'Repository.WriteOutput "Script", "MyTest",0)' instead
+  - 'var Repository' is EA.Repository Object
 - Query results contain (also best practice for almost all EA Searches you develop)
   - Column 1: AS CLASSGUID (ea_guid)
   - Column 2: AS CLASSTYPE (object_type, diagram_type, 'Package', 'Attribute', 'Operation')
