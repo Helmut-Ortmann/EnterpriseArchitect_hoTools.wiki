@@ -38,6 +38,7 @@ With that you can easily perform your task by your script in your preferred lang
     - hoDemoRunSql (Run SQL from Script)
 
 ### Demo VB Scripts 
+
  - [hoDemo2Par](hoDemo2Par)
  - [hoDemo3Par](hoDemo3Par)
  - [hoDemoRunSql](hoDemoRunSql)
@@ -46,7 +47,8 @@ With that you can easily perform your task by your script in your preferred lang
 The easiest way is just to copy them and change according to your needs.
 
 ### Rules for Scripts
-- Contains line with (compatible to Geert Bellekens VBScript-Library) :
+
+- Contains line with (compatible to Geert [Bellekens VBScript-Library](https://bellekens.com/tag/vbscript/)) :
   - 'EA-Matic      for VB
   - //EA-Matic     for JScript, JavaScript
 - Code (for VB, JScript, JavaScript)
