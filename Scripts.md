@@ -64,6 +64,7 @@ The easiest way is just to copy them and change according to your needs.
   - par2: EA Object type as eNum (otElement, otPackage, otDiagram, otAttribute, otOperation)
   - par3 (optional): The hoTools Model object which will give you advanced features, future use 
 - Make sure your SQL returns only one GUID per row!
+- The rules of the great [EA-Matic](https://bellekens.com/ea-matic/) 
 
 
 
@@ -73,9 +74,10 @@ The easiest way is just to copy them and change according to your needs.
 ### Thanks
 
 Thanks a lot to Geert Bellekens and his
-- Navigator (Most Script related Code comes from him)
-- VBScript Library
+- [Navigator](https://bellekens.com/ea-navigator/) (Most Script related Code comes from him)
+- [VBScript Library](https://bellekens.com/tag/vbscript/)
   - Powerfull Scripts
   - Easy way to administer your Scripts   
+- [EA-Matic](https://bellekens.com/ea-matic/)
 from GitHub
 
