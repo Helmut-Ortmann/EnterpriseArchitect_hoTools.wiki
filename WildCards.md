@@ -28,7 +28,7 @@ The lists isn't complete. If you have some advice contact me and I update it.
 -  &#35; Matches any single numeric character
 -  [charlist] Defines sets and ranges of characters to match
 -  [^charlist] Defines sets and ranges of characters NOT to match
--  [^charlist] Defines sets and ranges of characters NOT to match
+-  [!charlist] Defines sets and ranges of characters NOT to match
 -  [#] Escapes the '#'
 -  [&lowast;] Escapes the '*'
 
@@ -39,5 +39,5 @@ The lists isn't complete. If you have some advice contact me and I update it.
 
 -  [charlist] Defines sets and ranges of characters to match
 -  [^charlist] Defines sets and ranges of characters NOT to match
--  [^charlist] Defines sets and ranges of characters NOT to match
+-  [!charlist] Defines sets and ranges of characters NOT to match
 
