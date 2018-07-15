@@ -22,7 +22,8 @@ The lists isn't complete. If you have some advice contact me and I update it.
 ### Access
 
 [see: w3schools.com](https://www.w3schools.com/sql/sql_wildcards.asp)
-[see:](https://support.office.com/en-gb/article/access-wildcard-character-reference-af00c501-7972-40ee-8889-e18abaad12d1)
+
+[see: office.com](https://support.office.com/en-gb/article/access-wildcard-character-reference-af00c501-7972-40ee-8889-e18abaad12d1)
 
 -  &#35; Matches any single numeric character
 -  [charlist] Defines sets and ranges of characters to match
