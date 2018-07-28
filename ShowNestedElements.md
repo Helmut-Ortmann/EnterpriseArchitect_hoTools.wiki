@@ -3,7 +3,7 @@
 hoTools contains:
 
 -  Add-In Search to show nested Elements with indentations for each level.
--  [Service](Service) to put the Add-In Search 'Show nested Elements of Package/Element' on a Button
+-  [Service](Services) to put the Add-In Search 'Show nested Elements of Package/Element' on a Button
 
 ![](images/ShowNestedElements.png)
 ![](images/ConfigureShowNestedElements.png)
