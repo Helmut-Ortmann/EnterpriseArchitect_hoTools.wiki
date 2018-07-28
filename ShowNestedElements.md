@@ -15,8 +15,8 @@ hoTools contains:
     -   Select Package, Run
     -   Select Element, Run
     -   &lt;Search Term> contains list of comma separated GUIDs of Elements/Packages
-        {C3C2B7BD-D8DF-4920-80EF-843D15765B37}, {84CE3FAD-58ED-4be4-8040-35E7EF3F2BC1}
-        Remember: GUID is a [Service](Services) you can easily [configure](SettingsForToolbarsAndServices) on a Button to copy GUID of selected item to Clipboard
+        -  {C3C2B7BD-D8DF-4920-80EF-843D15765B37}, {84CE3FAD-58ED-4be4-8040-35E7EF3F2BC1}
+        -  Remember: GUID is a [Service](Services) you can easily [configure](SettingsForToolbarsAndServices) on a Button to copy GUID of selected item to Clipboard
     -   Configure as 'My Searches' with your beloved Search Name
         -  Add-In Search
         -  HoTools.AddInSearchObjectsNested
