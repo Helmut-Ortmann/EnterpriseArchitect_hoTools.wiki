@@ -47,6 +47,7 @@ The Clipboard contains:
 Requirement='1 Headline A_1 ' {C3C2B7BD-D8DF-4920-80EF-843D15765B37}
 ````
 
+Configure Review 'R' on a Button
 ![](images/ConfigureButtonReview.png)
 
 ### Specify Service
