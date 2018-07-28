@@ -42,8 +42,10 @@ Note: You find 'Quick Search' in [MdgBasic](MdgBasic) shipped with hoTools.
 Select EA item and Click on 'R'
 ![](images/ServiceReview.png)
 
-
+The Clipboard contains:
+````
 Requirement='1 Headline A_1 ' {C3C2B7BD-D8DF-4920-80EF-843D15765B37}
+````
 
 ![](images/ConfigureButtonReview.png)
 
