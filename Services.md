@@ -79,7 +79,7 @@ A lot of services are to special for general usage. Therefore only the most impo
 | [Lock selected Package recursive](Lock)| Lock selected Package recursive                                   |
 | Scan XML and reconcile (VC)    | If you use private repositories do it from time to time           |
 | [Remove item from Favorite](Favorite)      | Remove selected item from Favorite                                |
-| Search nested elements like requirements | Show nested elements like Requirments with indentation in the Search Window |
+| [Show nested elements](ShowNestedElements) like requirements | Show nested elements like Requirments with indentation in the Search Window |
 | Show [Favorites](Favorite)                 | Run EA Search to see all Favorites                                |
 | Show Folder of (*.xml,code,..) | Select package                                                    |
 | Show [Port](Port), Parameter, Pins     | Select Diagram or Node. The structural/embedded Element is shown  |
