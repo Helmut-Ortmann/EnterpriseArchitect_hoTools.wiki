@@ -21,10 +21,13 @@ Examples are:
 
 Services are features you may use by:
 
-* [10 possible Toolbar Bbuttons](Toolbar)
+* [10 possible Toolbar Buttons](Toolbar)
 * [Global Keys](GlobalKeys)
 
 ### Boost your Reviews
+
+
+#### GUID
 
 Locate the GUID Service on a Button. Click on the Button and insert the GUID in your review document by simple CTRL +V (Insert).
 
@@ -33,6 +36,16 @@ To find the location in EA use the hoTools [Search](ExecuteSearch) 'Quick Search
 Note: You find 'Quick Search' in [MdgBasic](MdgBasic) shipped with hoTools. 
 
 ![Review with GUID](images/Review.png)
+
+#### Full Review Information
+
+Select EA item and Click on 'R'
+![](images/ServiceReview.png)
+
+
+Requirement='1 Headline A_1 ' {C3C2B7BD-D8DF-4920-80EF-843D15765B37}
+
+![](images/ConfigureButtonReview.png)
 
 ### Specify Service
 A service contains:
