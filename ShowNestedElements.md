@@ -1,6 +1,6 @@
 ## Show nested Requirements
 
-hoTools contains:
+Show nested elements like requirements (e.g. [ReqIF](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/wiki/ReqIf), DOORS):
 
 -  Add-In Search to show nested Elements with indentations for each level.
    -  You can configure an EA Search to use this implemented Add-In Search with hoTools
