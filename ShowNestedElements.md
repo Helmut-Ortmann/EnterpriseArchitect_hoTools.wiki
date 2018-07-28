@@ -3,6 +3,8 @@
 hoTools contains:
 
 -  Add-In Search to show nested Elements with indentations for each level.
+   -  You can configure an EA Search to use this implemented Add-In Search with hoTools
+      -  Fullname: 'hoTools.AddInSearchObjectsNested' 
 -  [Service](Services) to put the Add-In Search 'Show nested Elements of Package/Element' on a Button
 
 ### Example Show nested Elements
@@ -19,7 +21,7 @@ hoTools contains:
         -  Remember: GUID is a [Service](Services) you can easily [configure](SettingsForToolbarsAndServices) on a Button to copy GUID of selected item to Clipboard
     -   Configure as 'My Searches' with your beloved Search Name
         -  Add-In Search
-        -  HoTools.AddInSearchObjectsNested
+        -  hoTools.AddInSearchObjectsNested
         ![](images/MyAddInSearchNestedElements.png)
 
 ### Configure
