@@ -13,7 +13,7 @@ You can perform
 
 with one click for selected
 
-- item (Package, Diagram, Element)
+- Item (Package, Diagram, Element)
 - Package and its content of diagrams and elements
 - Package and its content of diagrams and elements (recursive)
 
