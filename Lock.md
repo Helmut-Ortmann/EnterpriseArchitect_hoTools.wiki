@@ -2,12 +2,23 @@
 
 ![](images/ButtonLockPackage.png)
 
-You can perform Lock / Unlock with one click for
+You can perform 
 
-- Lock/Unlock Item / Element
-- Lock/Unlock Package
-- Lock/Unlock Package (recursive)
-- Unlock all Locks for the current user
+-  Lock / Unlock for a user
+-  Lock / Unlock for a group (so called 'Group Lock' to allow write access to a group)
+-  Unlock all Locks for the current user
+
+with one click for selected
+
+- item (Package, Diagram, Element)
+- Package and its content of diagrams and elements
+- Package and its content of diagrams and elements (recursive)
+
+## Group Lock
+
+Use [Group Lock](http://sparxsystems.com/enterprise_architect_user_guide/13.0/team_support/lockingpackages.html) to limit write access of Packages to a user group. 
+
+## Buttons & Keys
 
 You can define the Button Label and the Service by:
 ![](images/SettingsToolbarExampleLock.png)
