@@ -1,8 +1,8 @@
 ## Lock / Unlock
 
-![]((images/ButtonLockPackage.png)
+![](images/ButtonLockPackage.png)
 
-You can perform Lock / Unlock for
+You can perform Lock / Unlock with one click for
 
 - Lock/Unlock Item / Element
 - Lock/Unlock Package
