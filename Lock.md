@@ -10,7 +10,7 @@ You can perform Lock / Unlock for
 - Unlock all Locks for current user
 
 You can define the Button Label and the Service by:
-![](images/SettingsToolbarExampleLock.png)
+![](images/ButtonLockPackage.png)
 
 These functions are implemented as hoTools [Services](Services) and can used by
 - [Settings Keys](Settings-Global-Keys)
