@@ -5,6 +5,10 @@ Lock and Unlock for current user and a selectable group.
 
 ![](images/ButtonLockPackage.png)
 
+Select Group for Group Lock.
+
+![](images/GroupLockSelectGroup.png)
+
 You can perform 
 
 -  Lock / Unlock for a user
