@@ -41,7 +41,7 @@ You have to Switch on EA Security to use this functionality.
 File,
  
 - [Settings Keys](Settings-Global-Keys)
-- [Settings Toolbar](SettingsForToolbarsAndServices)
+- [Settings Toolbar](SettingsToolbarLockUnlock.png)
 
 
 ![](images/SettingsToolbar.png)
