@@ -28,7 +28,7 @@ Use [Group Lock](http://sparxsystems.com/enterprise_architect_user_guide/13.0/te
 ## Buttons & Keys
 
 You can define the Button Label and the Service by:
-![](images/SettingsToolbarExampleLock.png)
+![](images/SettingsToolbarLockUnlock.png)
 
 These functions are implemented as hoTools [Services](Services) and can be used by
 - [Settings Keys](Settings-Global-Keys)
@@ -41,7 +41,7 @@ You have to Switch on EA Security to use this functionality.
 File,
  
 - [Settings Keys](Settings-Global-Keys)
-- [Settings Toolbar](SettingsToolbarLockUnlock.png)
+- [Settings Toolbar](SettingsForToolbarsAndServices)
 
 
 ![](images/SettingsToolbar.png)
