@@ -1,7 +1,7 @@
 ## Lock / Unlock
 
 
-Lock and Unlock for current user and a selectable group.
+Lock and Unlock for the current user and a selectable group.
 
 ![](images/ButtonLockPackage.png)
 
@@ -12,7 +12,7 @@ Select Group for Group Lock.
 You can perform 
 
 -  Lock / Unlock for a user
--  Lock / Unlock for a group (so called 'Group Lock' to allow write access to a group)
+-  Lock / Unlock for a group (so-called 'Group Lock' to allow write-access to group members)
 -  Unlock all Locks for the current user
 
 with one click for selected
@@ -23,7 +23,7 @@ with one click for selected
 
 ## Group Lock
 
-Use [Group Lock](http://sparxsystems.com/enterprise_architect_user_guide/13.0/team_support/lockingpackages.html) to limit write access of Packages to a selectable user group of the current user. 
+Use [Group Lock](http://sparxsystems.com/enterprise_architect_user_guide/13.0/team_support/lockingpackages.html) to limit write-access of Packages to a selectable user group of the current user. 
 
 ## Buttons & Keys
 
