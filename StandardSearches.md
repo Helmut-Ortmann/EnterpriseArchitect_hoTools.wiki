@@ -1,8 +1,6 @@
 # Standard Searches
 
-There are a lot of Searches in EA. The Standard EA Searches and your EA-Searches, [SQL Searches](SQL). 
-
-Here you read how to get your most valuable searches inventoried, and access them easily. You can access all available searches without explicitly catalogue them. It's just easier to find them.
+There are a lot of Searches in EA. The Standard EA Searches and your EA-Searches, [SQL Searches](SQL). With [Find Searches](FindSearches) you can easily access and manage them.
 
 
 ## Inventory
@@ -10,7 +8,7 @@ Here you read how to get your most valuable searches inventoried, and access the
 hoTools inventories:
 - All *.sql searches defined in [path](SettingsSqlAndScript#sql-path)
 - All MDG searches
-- EA standard searches defined in 
+- EA standard searches defined in (default delivery)
   - EaStandardSearches.json (c:\Users\\&LT;user>\AppData\Local\Apps\ho\hoTools\\)
 - Individuel searches defined in
   - UserSearches.json (c:\Users\\&LT;user>\AppData\Roaming\ho\hoTools\\)
