@@ -120,4 +120,5 @@ You can define a default 'Search Name' for a Quick Search. You may overwrite the
 - [Quick Search](QuickSearch)
 - [Settings SQL](SettingsSqlAndScript)
 - [SQL Search](SQL)
+- [Standard Searches](StandardSearches)
 - [Toolbar](Toolbar)
