@@ -28,7 +28,7 @@ The paths of hoTools [SQL-Searches](SQL) as semicolon delimited list like:
 
 ### Settings
 
-hoTools supports configured [Standard Searches](Standard Searches). With [Find Searches](Find Searches) you can access the essential searches. The cofiguration:
+hoTools supports configured [Standard Searches](StandardSearches). With [Find Searches](FindSearches) you can access the essential searches. The cofiguration:
 
 -  EA Standard Searches
    -  c:\Users\\&lt;user>\AppData\Local\Apps\ho\hoTools\EaStandardSearches.json
