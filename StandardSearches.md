@@ -8,7 +8,7 @@ There are a lot of Searches in EA. The Standard EA Searches and your EA-Searches
 hoTools inventories:
 - All *.sql searches defined in [path](SettingsSqlAndScript#sql-path)
 - All MDG searches
-- EA standard searches defined in (default delivery)
+- EA standard searches defined in (default delivery, usually nothing to do)
   - EaStandardSearches.json (c:\Users\\&LT;user>\AppData\Local\Apps\ho\hoTools\\)
 - Individuel searches defined in
   - UserSearches.json (c:\Users\\&LT;user>\AppData\Roaming\ho\hoTools\\)
