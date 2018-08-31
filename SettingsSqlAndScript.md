@@ -1,6 +1,9 @@
 ## Settings SQL and Script
 
-The hoTools Windows [SQL](SQL) and [Script](Scripts) can be figured respectively:
+The hoTools Windows [SQL](SQL) and [Script](Scripts) can be figured respectively by:
+
+-  [GUI](#GUI)
+-  [*.json Settings](#settings)
 
 ### Show Addin Tab SQL and/or Script
 
@@ -15,13 +18,23 @@ You may use your Editor.
 
 ### SQL path
 
-The paths hoTools searches for the SQL file as semicolon delimited list like:
+The paths of hoTools [SQL-Searches](SQL) as semicolon delimited list like:
 - c:temp\sql;d:\temp\sql
 
 
-### Settings 
+### GUI 
 
 ![](images/SettingsQueryAndScript.png)
+
+### Settings
+
+hoTools supports configured [Standard Searches](Standard Searches). With [Find Searches](Find Searches) you can access the essential searches. The cofiguration:
+
+-  EA Standard Searches
+   -  c:\Users\\&lt;user>\AppData\Local\Apps\ho\hoTools\EaStandardSearches.json
+-  My Standard Searches   
+   -  c:\Users\\&lt;user>\AppData\Roaming\ho\hoTools\UserSearches.json
+
 
 
 ### References
