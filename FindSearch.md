@@ -6,6 +6,8 @@ Find your Search among the many you want to deal with. Easy, in one place:
 - [SQL Searches, *.sql](SQL)
 - [LinqPad Searches (hoTools + LinqPad)](LinqToSql)
 
+![](images/FindSearches.png)
+
 ## Inventory
 
 hotools inventories searches:
