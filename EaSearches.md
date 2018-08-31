@@ -1,8 +1,8 @@
 ## Searches
 
-In most projects there are a lot of Searches - partly deep hidden in EA menues.
+In most projects, there are a lot of Searches - partly deep hidden in EA menus.
 
-Find searches and execute it from hoTools with minimum effort and at one location:
+[Find searches](FindSearch) and execute it from hoTools with minimum effort and at one location:
 
 ![](images/ToolbarSearch1.png)
 
@@ -13,6 +13,7 @@ Find searches and execute it from hoTools with minimum effort and at one locatio
 - Enter Search Term and press 'Enter'
 - Double Click in Search Term to enter Clipboard Content and run the Search 
 - Export Result to [Excel](Export), [csv](Export)
+- [Standard Searches](StandardSearches) 
 
 ### Inventory
 
@@ -23,6 +24,7 @@ hoTools inventories Searches to easily find them at one place. The sources are:
 - Personal Searches of EA (my)
 - [SQL](SQL) searches defined by [SQL path](SettingsGerneral)
 - LINQPad searches defined by [LINQPad path](SettingsGerneral)
+- [Standard Searches](StandardSearches) 
 
 
 
@@ -33,8 +35,9 @@ You can define Searches by:
 - [EA Search](http://sparxsystems.com/enterprise_architect_user_guide/13.0/model_navigation/search_view.html) 
 - [LINQPad](LinqToSql)
 - [SQL Search](SQL) hoTools SQL development environment
+- [Standard Searches](StandardSearches) 
 
-All SQL Searches and the &lt;Search Term> allow to use [wild card](WildCards). hoTools automatically transforms the wild card into the one supported by your DB (database).
+All SQL Searches and the &lt;Search Term> allow using [wild card](WildCards). hoTools automatically transforms the wild card into the one supported by your DB (database).
 
  
 ### Run Searches
@@ -55,12 +58,12 @@ You can run Searches by Button in [Toolbar](Toolbar) and [Global Keys](GlobalKey
 
 ### Quick Search
 
-With [Quick Search](QuickSearch) you can insert your string to search and just press Enter.
+With [Quick Search](QuickSearch) you can insert your string to search and press Enter.
 
 ### Define Search
 For a Search you can define in the context of [Toolbar](Toolbar) or [Global Keys](GlobalKeys):
 
-- Caption of Button to show in [Toolbar](Toolbar)
+- The caption of Button to show in [Toolbar](Toolbar)
 - Tooltip to show in [Toolbar](Toolbar)
 - Search
   -  EA Search Name (has to be a valid EA Search)
@@ -100,4 +103,5 @@ You can define the SQL file by:
 - [Quick Search](QuickSearch)
 - [Settings SQL](SettingsSqlAndScript)
 - [SQL Search](SQL)
+- [Standard Searches](StandardSearches)
 - [Toolbar](Toolbar)

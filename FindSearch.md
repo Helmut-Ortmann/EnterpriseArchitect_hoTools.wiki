@@ -1,10 +1,20 @@
 # Find and execute Search
 
-Find your Search among the many you want to deal with. Easy, at one place:
+Find your Search among the many you want to deal with. Easy, in one place:
 
-- [EA Searches](http://www.sparxsystems.com/enterprise_architect_user_guide/13.5/model_navigation/search_view.html)
+- [EA Searches](http://www.sparxsystems.com/enterprise_architect_user_guide/14.0/model_navigation/pre-defined_search_definitions.html)
 - [SQL Searches, *.sql](SQL)
 - [LinqPad Searches (hoTools + LinqPad)](LinqToSql)
+
+## Inventory
+
+hotools inventories searches:
+- All *.sql searches defined in [path](SettingsSqlAndScript#sql-path)
+- All MDG searches
+- [EA standard searches](StandardSearches) defined in 
+  - EaStandardSearches.json (c:\Users\\&LT;user>\AppData\Local\Apps\ho\hoTools\\)
+- [My standard searches](StandardSearches) defined in
+  - UserSearches.json (c:\Users\\&LT;user>\AppData\Roaming\ho\hoTools\\)
 
 ## GUI
 ![](images/ToolbarSearch1.png)
@@ -15,10 +25,10 @@ To find and execute your Search you type in the &lt;Search Name> field:
 - [Fuzzy Find Search](#find-search) by typing a part of the Search Name with Blank to see all matching Searches
 - [Just type Tabulator, ALT, Cursor up/down, Blank](#find-search) to see matching Searches. 
 
-Another approach is to organize Searches as MDG. The benefits are:
+Another approach is to organise Searches as MDG. The benefits are:
 
-- EA catagorizes Searches according to MDG name
-- You can easily switch on/off MDGs / technologies
+- EA catagorises Searches according to MDG name
+- You can quickly switch on/off MDGs / technologies
 
 ### Execute Search
 
@@ -53,17 +63,17 @@ Type some characters and then 'Tab' or 'ALT' or 'Blank'. hoTools find matching s
 
 ![](images/QuickSearchFind.png)
 
-The supported Fuzzy algorithmn are:
+The supported Fuzzy-Algorithms are:
 
 - [Levenshtein distance](https://en.wikipedia.org/wiki/Levenshtein_distance)
 - [Phrase Similarity](https://www.codeproject.com/Articles/638280/An-algorithm-of-phrases-similarity-calculation-and)
 
-To optimal use the Phrase Algorithm split the Phrases by Blank, Comma, CamelCase notation.
+To optimal use the Phrase-Algorithm split the phrases by blank, comma, CamelCase notation.
 
 
 ### Inventory of Searches
 
-hoTools makes during start up an inventory of available Searches and Scripts. It searches for:
+hoTools makes during startup an inventory of available Searches and Scripts. It searches for:
 
 - EA User Searches
 - MDGs
@@ -72,20 +82,20 @@ hoTools makes during start up an inventory of available Searches and Scripts. It
 
 ### LinqPad Path
 
-With the hoTools GUI you can also execute [LINQPad queries](LinqToSql).
+With the hoTools GUI, you can also execute [LINQPad queries](LinqToSql).
 
 ### SQL Path
 
-The SQL Path is defined in [Settings SQL and Scripts](SettingsSqlAndScript). It specifies in a semicolon separated list the directories hoTools searches for SQL Scripts (*.sql files). 
+You can define the SQL Path in [Settings SQL and Scripts](SettingsSqlAndScript). It specifies in a semicolon separated list the directories hoTools searches for SQL Scripts (*.sql files). 
 
 ![](images/SettingsSearch.png)
 
 
 
 
-#### Default EA Searches
+#### Standard EA Searches
 
-The default EA-Searches are shipped with hoTools together with the dlls in:
+The [Standard EA-Searches](StandardSearches) are shipped with hoTools together with the dlls in:
 
 - users\\&lt;userName>\AppData\Local\Apps\hoTools\
  - EaStandardSearches.json
@@ -93,9 +103,6 @@ The default EA-Searches are shipped with hoTools together with the dlls in:
      -  Example to specify user Searches, copy into:
      -  users\\&lt;userName>\Roaming\ho\hoTools\ 
 
-See also:
-
-- [Installation](Installation.md).
 
 #### Update Inventory
 
@@ -119,6 +126,7 @@ If you have added new Searches or Scripts make:
 - [Quick Search](QuickSearch)
 - [Settings SQL](SettingsSqlAndScript)
 - [SQL Search](SQL)
+- [Standard Searches](StandardSearches)
 - [Toolbar](Toolbar)
 
 
