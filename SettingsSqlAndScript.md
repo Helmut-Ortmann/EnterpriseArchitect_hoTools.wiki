@@ -24,3 +24,22 @@ The paths hoTools searches for the SQL file as semicolon delimited list like:
 ![](images/SettingsQueryAndScript.png)
 
 
+### References
+
+- [Autocomplete find Search](Autocomplete)
+- [Edit SQL Search](SqlExternalEdit)
+- [Execute Search](ExecuteSearch)
+- [Export SQL results to Excel](Export)
+- [Export csv from Clipboard to Excel](Export)
+- [Find Search](FindSearch)
+- [Fuzzy find Search](FindSearch#find-search)
+- [LinqPad](LinqToSql)
+- [MdgBasic: Basic Searches and more](MdgBasic)
+- [MdgCompilation: Advanced Searches and more](MdgCompilation)
+- [Quick Search](QuickSearch)
+- [Settings SQL](SettingsSqlAndScript)
+- [SQL Search](SQL)
+- [Standard Searches](StandardSearches)
+- [Toolbar](Toolbar)
+
+
