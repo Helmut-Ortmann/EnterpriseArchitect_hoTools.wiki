@@ -2,6 +2,7 @@
 
 There are a lot of Searches in EA. The Standard EA Searches and your EA-Searches, [SQL Searches](SQL). With [Find Searches](FindSearches) you can easily access and manage them.
 
+![](images/FindSearches.png)
 
 ## Inventory
 
