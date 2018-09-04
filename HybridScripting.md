@@ -1,8 +1,25 @@
 ## Hybrid Scripting
 
+### Purpose
+
+Make a Console Application in C#, Java to do something with an EA Model. You may call it from EA script or from the command line. 
+
+### Principle
+
+Generate with EA a little Console Application which:
+-  If started without a process-id: Does something with an open EA Model
+-  If started with a process-id: Does something with the EA Model according to the process-id
+   Run the Console Application by an EA Script with passing process-id and possiblem more information   
+
+
+
+### Example Call by Script from Context menu
+
 Use C#, Java from your EA Context Menu:
 
 ![Call C#, Java from Context](images/HybridScriptingCallFromContext.png)
+
+### Description
 
 You want to integrate C#, Java, or so. With VBScript, JScript or JavaScript EA Integration is easy and well known. Use the Script in a Context Menu of Browser, Diagram, Search-Results. But how to do it with C# or Java? Use the power of Script Integration together with state of the art languages - or simply languages you like most.
 
@@ -110,6 +127,78 @@ Critical for success is to easyly find the files to execute. Some possible solut
 Best integration offers implementing C# Scripting as an EA Addin. But it's more effort and needs Administration rights for installation.
 
 Of course, there are other possible good solutions!
+
+### LINQPad
+
+An easy way to develop and test is to use LINQPad. The following code shows an example:
+
+````
+void Main(string[] args)
+{
+	// process id
+	int pid = 0;
+	//
+	// Use CMD symbol to check whether you're running in the GUI or from the command line, you can do this as follow
+	// see: https://www.linqpad.net/lprun.aspx
+#if CMD
+        // run from command line via lprun
+		if (args != null && args.Length > 0)
+		{
+			pid = Int32.Parse(args[0]);
+			"_".Dump($"Run by Batch for process '{pid}'");
+		}
+#else
+	// run in LINQPad GUI
+	"_".Dump("Run by Dialog");
+    // Get PID of EA
+	Process processEa = Process.GetProcessesByName("EA").FirstOrDefault();
+	if (processEa == null)
+	{
+		MessageBox.Show("","Can't determine running ea.exe instance!");
+		return;
+	}
+	pid = processEa.Id.Dump("ProcessID");
+	
+#endif
+	// run for found EA instance
+	if (pid > 0)
+	{
+		Program p = new Program(pid);
+		EA.Repository rep = p.Repository;
+		rep.ConnectionString.Dump();
+	}
+}
+//---------------------------------------------------------
+// Get the Repository from the program ID
+//---------------------------------------------------------
+// This method is used to call this script from EA and access the Repository the call comes from
+//
+class Program
+{
+	private EA.Repository _repository = null;
+	private int m_ProcessID = 0;
+	// get the EA repository from the progid
+	public Program(int pid)
+	{
+		m_ProcessID = pid;
+		_repository = SparxSystems.Services.GetRepository(m_ProcessID);
+		Trace("Running C# Console Application AppPattern .NET 4.0");
+	}
+	public EA.Repository Repository
+	{
+		get { return _repository;}
+	}
+	public void Trace(string msg)
+	{
+		if (_repository != null)
+		{
+			// Displays the message in the 'Script' tab of Enterprise Architect System Output Window
+			_repository.WriteOutput("Script", msg, 0);
+		}
+		Console.WriteLine(msg);
+	}
+}
+````
 
 
 ### References
