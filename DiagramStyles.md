@@ -249,7 +249,7 @@ Currently you can put the styles in PDATA or StyleEx. This maybe change later.
   - "HideOps=1"    Hide Operation
   - "HideProps=1"  Hide Properties
   - "HideParents=1" 
-  - "HideRel=1"
+  - "HideRel=1"    Hide Relationships
   - "HideStereo=1  Hide Stereotypes
   - "HideEStereo=1 Hide Extended Stereotypes
   - "OpParams=2"   0=no Type, no Name, 1=Name, 2=Type and Name
