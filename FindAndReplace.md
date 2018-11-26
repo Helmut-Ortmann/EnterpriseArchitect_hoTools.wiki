@@ -48,19 +48,26 @@ You can search and replace Tagged Value of type string and Memo (>255 characters
 - MySimpleTaggedValue
 - Mdg::TaggedValue
 
-### Find & Replace after Click on Find
+Be aware that you have to store changes to make them permanent.
+
+### Show details
+
+If you want to see the details, the context, browse through the found changes: Clik on Show. 
 
 ![](http://i.imgur.com/XGGUd7G.png)
 
-### Show
+#### Show
 
-You can press Show to see details.
+The Show Window let you brwose through the found items and:
+
+- See the values to change in context
+- Decide item for item
 
 ![](http://i.imgur.com/Q0im93c.png)
 
 Just edit the text. Find parts are yellow.
 
 
-### Show for Tagged Value
+#### Show for Tagged Value
 
 ![](images/FindAndReplaceDetailView1.png)
