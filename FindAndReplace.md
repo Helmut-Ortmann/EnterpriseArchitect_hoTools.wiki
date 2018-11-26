@@ -41,11 +41,20 @@ Often the easiest approach is to:
 
 Define the search criteria and click find.
 
+### Tagged Values
+
+You can search and replace Tagged Value of type string and Memo (>255 characters long). Examples of Tagged value names are:
+
+- MySimpleTaggedValue
+- Mdg::TaggedValue
+
 ### Find & Replace after Click on Find
 
 ![](http://i.imgur.com/XGGUd7G.png)
 
-### Show: Find & Replace after
+### Show
+
+You can press Show to see details.
 
 ![](http://i.imgur.com/Q0im93c.png)
 
