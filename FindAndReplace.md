@@ -1,6 +1,7 @@
 ## Find & Replace
 
 Find your Model Item of type:
+
 - Package
 - Element
 - Diagram
@@ -11,17 +12,16 @@ with a string or a regular expression according to .NET.
 
 You may choose in what fields to search:
 
-
 - Name
 - Description / Notes
 - Stereotype
-- Tagged Values (Names of Tagged Values) are a comma separated list 
+- Tagged Values (Names of Tagged Values) are a comma separated list
   Note: Find & Replace only handles simple text and no sophisticated Tagged Value types
-
 
 You may replace the found string by a 'Replace String' (replaced by).
 
 ### Procedure
+
 1. Define search and possible replace string and click **Find**
 2. See count of found items
 3. If you want to see the details click **Show**
@@ -30,21 +30,28 @@ You may replace the found string by a 'Replace String' (replaced by).
 ### Other approaches
 
 Often the easiest approach is to:
+
 - Export as *.xml
 - Modify with you favorable text editor
-- Import 
-
-
+- Import
 
 ### Find & Replace
+
 ![](http://i.imgur.com/6TpwLki.png)
 
 Define the search criteria and click find.
 
 ### Find & Replace after Click on Find
+
 ![](http://i.imgur.com/XGGUd7G.png)
 
-### Find & Replace after 
+### Show: Find & Replace after
+
 ![](http://i.imgur.com/Q0im93c.png)
 
 Just edit the text. Find parts are yellow.
+
+
+### Show for Tagged Value
+
+![](images/FindAndReplaceDetailView1.png)
