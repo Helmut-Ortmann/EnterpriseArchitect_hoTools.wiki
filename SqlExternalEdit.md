@@ -8,7 +8,7 @@ You can edit hoTools SQL with your beloved Editor just by:
 ### Edit from hoTools Quick Search
 
 - Enter SQL file name / Search for it
-- Richt Click in <Search Name> Field,..
+- Richt Click in &lt;Search Name> Field,..
 
 ![](images/ExternalEditSql1.png)
 
@@ -23,8 +23,6 @@ You can edit hoTools SQL with your beloved Editor just by:
 - Right Click,..
 
 ![](images/ExternalEditSql3.png)
-
-
 
 
 ### Configure
@@ -43,5 +41,5 @@ You can edit hoTools SQL with your beloved Editor just by:
 - [Export csv from Clipboard to Excel](Export)
 - [Find Search](FindSearch)
 - [hoTools](hoTools)
+- [Macros to link to EA](EaSqlMacros)
 - [SQL](SQL)
-
