@@ -8,16 +8,15 @@ Run an SQL script file like 'myScript.sql' or 'c:\mySearches\myScript.sql'. Even
     select o.ea_guid AS CLASSGUID, o.object_type AS CLASSTYPE,o.Name AS Name,o.object_type As Type,
     do.diagram_id, do.object_id, objectStyle
     from t_diagramobjects do inner join t_object o on do.object_id = o.object_id
-    
     where do.diagram_id = #Diagram_ID#
 
-There are a lot of [macros](#tooltips-guide-you) at your conveniences like:
+There are a lot of [macros](EaSqlMacros) at your conveniences like:
 
- -   &lt;Search Term&gt;
- -   &#35;Branch&#35;
- -   &#35;CurrentItemID&#35;
- -   &#35;ConnectorID&#35;
- -   etc.
+- &lt;Search Term&gt;
+- &#35;Branch&#35;
+- &#35;CurrentItemID&#35;
+- &#35;ConnectorID&#35;
+- etc.
 
 
 Note: hoTools also supports [LINQPad (not part of hoTools)](LinqPad) and [LINQ to SQL](LinqToSql).
@@ -89,9 +88,7 @@ If you like to combine the SQL like query language with the flexibility of a com
   - Show SQL as send to EA 
 - You may edit it outside EA with your favorite Editor (change monitoring)
 
-
 ## Tab Editing
-
 
 Tabbed Editor. You may also use this as a separated EA Window (see [SQL Settings](SettingsSqlAndScript))
 
@@ -100,7 +97,6 @@ Tabbed Editor. You may also use this as a separated EA Window (see [SQL Settings
 ## Run SQL Query
 
 Enter your &lt;Search Term&gt;, here 'XX', and
-
 
 - Use &lt;Search Term&gt; in your query like 'name = &lt;Search Term&gt;'
 - Run by
@@ -113,19 +109,18 @@ Enter your &lt;Search Term&gt;, here 'XX', and
 
 ## Comment
 
-```    
+```sql
 // ---------------------------------------------
 // This is my most worthy Query
 // ---------------------------------------------
 ```
 
 ## ToolTips guide you
+
 Almost every input field has a detailed Tooltip. Just hover the Mouse over the field of entry.
 For most tasks, you don't need any Documentation or [WiKi](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki).
 
-
 ![](images/SqlToolTipAdvanced.png) 
-
 
 ## Settings
 
@@ -134,7 +129,6 @@ see also: [Settings SQL](SettingsSqlAndScript)
 ![](images/SettingsQueryAndScript.png) 
 
  
-
 ## References
 
 - [Edit SQL with External Editor](SqlExternalEdit)
@@ -146,6 +140,7 @@ see also: [Settings SQL](SettingsSqlAndScript)
 - [hoTools](hoTools)
 - [LINQPad (not part of hoTools)](LinqPad)
 - [LINQ to SQL)](LinqToSql)
+- [Macros to link to EA](EaSqlMacros)
 - [Settings SQL](SettingsSqlAndScript)
 - [SQL Macros](EaSqlMacros)
 - [SQL](SQL)
