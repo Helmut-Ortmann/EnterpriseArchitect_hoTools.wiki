@@ -1,6 +1,11 @@
 ## SQL
 
-Run an SQL script file like 'myScript.sql' or 'c:\mySearches\myScript.sql'. Even update or insert is possible. SQL search per file together with all the other [Search](EaSearches) possibilities from one location with [Autocomplete](FindSearch#autocomplete) and [Fuzzy](FindSearch#find-search) search for your search.
+Run an SQL script file from EA like
+
+- 'myScript.sql
+- 'c:\mySearches\myScript.sql'
+
+Even update or insert is possible. SQL search per file together with all the other [Search](EaSearches) possibilities from one location with [Autocomplete](FindSearch#autocomplete) and [Fuzzy](FindSearch#find-search) search for your search.
 
     //
     // Show Diagram Items and their Object
@@ -10,14 +15,13 @@ Run an SQL script file like 'myScript.sql' or 'c:\mySearches\myScript.sql'. Even
     from t_diagramobjects do inner join t_object o on do.object_id = o.object_id
     where do.diagram_id = #Diagram_ID#
 
-There are a lot of [macros](EaSqlMacros) at your conveniences like:
+There are a lot of [macros](EaSqlMacros) to link to EA at your conveniences like:
 
 - &lt;Search Term&gt;
 - &#35;Branch&#35;
 - &#35;CurrentItemID&#35;
 - &#35;ConnectorID&#35;
 - etc.
-
 
 Note: hoTools also supports [LINQPad (not part of hoTools)](LinqPad) and [LINQ to SQL](LinqToSql).
 
