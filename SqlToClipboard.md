@@ -1,4 +1,4 @@
-## SQL to Clipboard
+# SQL to Clipboard
 
 ![Copy SQL string from selection to Clipboard](images/DoSelectedToClipboard.png)
 
@@ -19,7 +19,7 @@ hoTools gives you information like:
 
 
 
-### Attribute
+## Attribute
 
     1 attr1  Attribute
      
@@ -33,7 +33,7 @@ hoTools gives you information like:
                    LEFT JOIN  t_object typAttr on (attr.Classifier = Format(typAttr.object_id))
           where attr.ea_guid = '{8EB1B135-6C28-437e-B260-309823D9A692}'
 
-### Connector
+## Connector
 
 
     {80D867C4-0DFA-45e2-852A-A69A85FFABD4}  Aggregation
@@ -50,13 +50,13 @@ hoTools gives you information like:
     where         con.ea_guid = '{80D867C4-0DFA-45e2-852A-A69A85FFABD4}' 
     AND dialink.Hidden  = 0 
 
-### Diagram
+## Diagram
 
     {29363FD3-13E5-4a10-B951-16C22A5B4299} Package1 Logical
     
     Select ea_guid As CLASSGUID, diagram_type As CLASSTYPE,* from t_diagram dia where ea_guid = '{29363FD3-13E5-4a10-B951-16C22A5B4299}'
 
-### Diagram Object
+## Diagram Object
 
     {D627DE44-084D-43d6-B48E-731174ABFF0A}: Block1 Class
     
@@ -64,7 +64,7 @@ hoTools gives you information like:
     
     select * from t_diagramobjects where object_id = 12
 
-### Operation
+## Operation
     {2E7BB1EB-69CE-4042-A70F-27B384B01EA1} op1  Operation 
     Operation may have type 
     Select op.ea_guid As CLASSGUID, 'Operation' As CLASSTYPE,opTyp As OperationType, op.Name As OperationName, typ.Name As TypName,*
@@ -84,31 +84,27 @@ hoTools gives you information like:
        where op.ea_guid = '{2E7BB1EB-69CE-4042-A70F-27B384B01EA1}' 
       Order by par.Pos 
     
-### Package in Diagram
+## Package in Diagram
 
 
     {B872A299-954F-4c5c-A3C1-BB1EE05A0753} Package1  Package 
     
     Select ea_guid As CLASSGUID, 'Package' As CLASSTYPE,* from t_package pkg where ea_guid = '{B872A299-954F-4c5c-A3C1-BB1EE05A0753}'
 
-### Part
+## Part
 
     {B870CC15-2003-44a7-BC8B-322B7B7F25E7}:/{3938178D-EF0D-4edd-961C-C07D20E64DC8}  Part
     
     Select ea_guid As CLASSGUID, object_type As CLASSTYPE,* from t_object o where ea_guid = '{B870CC15-2003-44a7-BC8B-322B7B7F25E7}'
      PDATA1:  Select ea_guid As CLASSGUID, object_type As CLASSTYPE,* from t_object o where ea_guid = '{3938178D-EF0D-4edd-961C-C07D20E64DC8}'
 
-### Menu Do in hoTools
+## Menu Do in hoTools
 
 ![](images/DoSelectedToClipboard.png)
-
-
 
 ## Configuration
 
 Keine.
-
-
 
 ## References
 
