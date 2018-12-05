@@ -20,7 +20,8 @@ hoTools gives you information like:
 
 
 ### Attribute
-    1 attr1  Attribute 
+
+    1 attr1  Attribute
      
     Select ea_guid As CLASSGUID, 'Attribute' As CLASSTYPE,* from t_attribute attr where ea_guid = '{8EB1B135-6C28-437e-B260-309823D9A692}'
      Class has Attributes:
@@ -103,20 +104,31 @@ hoTools gives you information like:
 
 
 
-##Configuration
+## Configuration
 
 Keine.
 
 
-##References
 
-- [Menu Do](Do-features)
+## References
+
+- [Edit SQL with External Editor](SqlExternalEdit)
 - [Execute Search](ExecuteSearch)
-- [hoTools](hoTools)
+- [Export SQL results to Excel](Export)
+- [Export csv from Clipboard to Excel](Export)
 - [Find Search](FindSearch)
-- [Quick Search](QuickSearch)
-- [Settings General](SettingsGeneral)
-- [SQL to Clipboard](SQL to Clipboard)
-
-
-
+- [Global Keys](Settings-Global-Keys)
+- [hoTools](hoTools)
+- [LINQPad (not part of hoTools)](LinqPad)
+- [LINQ to SQL)](LinqToSql)
+- [Macros to link to EA](EaSqlMacros)
+- [Settings SQL](SettingsSqlAndScript)
+- [SQL Macros](EaSqlMacros)
+- [SQL](SQL)
+- [SQL Error](SqlError)
+- [Toolbar](SettingsForToolbarsAndServices)
+- Advanced
+  - [LINQPad, Interactive test your Code Snippet, LINQ to SQL](LINQPad), the powerful alternative to SQL (write once use everywhere)
+  - [LINQ to SQL](LinqToSql), the powerful alternative to SQL for your [Add-In](AddIn) (write once use everywhere)
+  - [AddInSimple the show case to develop yout Add-In](AddinSimple)
+  - [Hybrid Scripting](HybridScripting)

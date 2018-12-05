@@ -87,7 +87,7 @@ If you like to combine the SQL like query language with the flexibility of a com
   - CTRL+R [Run](#run-sql-query)
   - CTRL+S Store
   - CTRL+SHIFT+S  Store all
-- [Help, SQL Error](EaSqlError)
+- [Help, SQL Error](SqlError)
   - Show last error
   - Show SQL as send to EA 
 - You may edit it outside EA with your favorite Editor (change monitoring)
@@ -148,7 +148,7 @@ see also: [Settings SQL](SettingsSqlAndScript)
 - [Settings SQL](SettingsSqlAndScript)
 - [SQL Macros](EaSqlMacros)
 - [SQL](SQL)
-- [SQL Error](EaSqlError)
+- [SQL Error](SqlError)
 - [Toolbar](SettingsForToolbarsAndServices)
 - Advanced
   - [LINQPad, Interactive test your Code Snippet, LINQ to SQL](LINQPad), the powerful alternative to SQL (write once use everywhere)
