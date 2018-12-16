@@ -2,7 +2,7 @@
 
 ### Purpose
 
-Make a Console Application (*.exe) in C# or Java to do something with your EA Model. You may call it from EA script or the command line.
+Make a Console Application (*.exe) in C# or Java to do something with your EA Model. You may call it from EA script or the command line. When calling from EA Script you have full EA Integration.
 
 ### Principle
 
@@ -30,7 +30,7 @@ You want to integrate C#, Java, or so. With VBScript, JScript or JavaScript EA I
 
 It's simple: Just call your C# or Java from within your favorite EA Scripting language. Make the EA integration as you are familiar with and then call C# or Java to make the heavy work. In essence, the sripting language is a small wrapper for Integration.
 
-** This works for all EA Versions, without Administration rights to install**
+  __This works for all EA Versions, without Administration rights to install__
 
 With Version 13 EA adds C# and Java support into their developing environment. You can use it, you can look at it how it works, or you make your work with your beloved environment. Sparx names it Hybrid Scripting. hoTools provides the VB Script 'RunCommand' to easily run your C# or Java Console Program from the powerful EA Script Environment.
 
