@@ -2,15 +2,21 @@
 
 ### Purpose
 
-Make a Console Application in C#, Java to do something with an EA Model. You may call it from EA script or from the command line. 
+Make a Console Application (*.exe) in C# or Java to do something with your EA Model. You may call it from EA script or the command line.
 
 ### Principle
 
-Generate with EA a little Console Application which:
+Make a Console Application (*.exe):
 
-- If started without a process-id: Does something with an open EA Model
-- If started with a process-id: Does something with the EA Model according to the process-id
-   Run the Console Application by an EA Script with passing process-id and possiblem more information   
+- Start the Console Application either
+  - without a process-id: The Console Application does something with the open EA Model
+  - with a process-id: The Console Application does something with the EA Model according to the process-id
+    - use an EA Script to synchronously start the Console Application
+- The Console Aplication takes the prameters and does its job
+  - [Example C# Console Application](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/HybridScriptingExe) or
+  - [SPARX Webinar Hybrid Scripting](http://www.sparxsystems.com/resources/webinar/release/ea13/videos/hybrid-scripting.html)
+
+The Console Application you may generate from EA or on basic of the here shown [example]((https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/HybridScriptingExe)) with your beloved IDE.
 
 ### Example Call by Script from Context menu
 
