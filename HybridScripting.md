@@ -7,11 +7,10 @@ Make a Console Application in C#, Java to do something with an EA Model. You may
 ### Principle
 
 Generate with EA a little Console Application which:
--  If started without a process-id: Does something with an open EA Model
--  If started with a process-id: Does something with the EA Model according to the process-id
+
+- If started without a process-id: Does something with an open EA Model
+- If started with a process-id: Does something with the EA Model according to the process-id
    Run the Console Application by an EA Script with passing process-id and possiblem more information   
-
-
 
 ### Example Call by Script from Context menu
 
@@ -25,7 +24,7 @@ You want to integrate C#, Java, or so. With VBScript, JScript or JavaScript EA I
 
 It's simple: Just call your C# or Java from within your favorite EA Scripting language. Make the EA integration as you are familiar with and then call C# or Java to make the heavy work. In essence, the sripting language is a small wrapper for Integration.
 
-**This works for all EA Versions, without Administration rights to install**
+** This works for all EA Versions, without Administration rights to install**
 
 With Version 13 EA adds C# and Java support into their developing environment. You can use it, you can look at it how it works, or you make your work with your beloved environment. Sparx names it Hybrid Scripting. hoTools provides the VB Script 'RunCommand' to easily run your C# or Java Console Program from the powerful EA Script Environment.
 
@@ -65,26 +64,25 @@ This **without** installing anything or needing Admin rights.
 
 - RunCommand() for Java
 - RunCommandJava() for C#
- 
+
 to call your script written in a language supported by SPARX (C#, Java,..). Just one or two lines of code in VB Script. 
 
-**C#**
+** C#**
 
     ' Run ping.exe, pass the parameters ProcessID, par1, par2 and return Standard Output
     result = RunCommand("ping", "par1 ", "par2")
 
-
-**Java**
+** Java**
 
     ' Run in folder SparxSystems the class RepositoryInterface and pass the parameters
     ' ProcessID, par1, par2 and 
     ' return Standard Output
     result = RunCommandJava("c:\temp\java", "SparxSystems.RepositoryInterface", "par1", "par2")
-    
+
 Remarks:
+
 - SparxSystems is the folder in which the *.java file is located
 - RepositoryInterface is the class to use, the main function is called
-
 
 
 ### Under the hood
@@ -103,26 +101,25 @@ Have a look on the two SPARX Resources:
 
 Critical for success is to easyly find the files to execute. Some possible solutions are:
 
-**C#**
+** C#**
 
 - Use the Windows Environment variable %PATH% to find the *.exe files you want to use for Hybrid Scripting.
 - EA Local path ID
 
-**Java**
+** Java**
 
 - Make sure the 'java' is find. E.g. use the Windows Environment variable %PATH% to find java.
 - Make sure that EA finds javac (compiler) during the build.
-
 
 ### Examples
 
 | Short      | Technology | Description                                   | pro                                     | cons                     |
 | -----------| ---------- | --------------------------------------------- | --------------------------------------  | ------------             |
-| Connect EA | C# Class   | Example how to connect to EA Instance by the passed EA process id using the windows ROT (Running Object Table). See [['HybridScriptingConnectEA'|https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/HybridScriptingConnectEA]] in hoTools. | Understand, customize to your needs | Use the off the shelf EA 'SparxSystems.Repository.dll'|
+| Connect EA | C# Class   | Example how to connect to EA Instance by the passed EA process id using the windows ROT (Running Object Table). See ['HybridScriptingConnectEA'](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/HybridScriptingConnectEA) in hoTools. | Understand, customize to your needs | Use the off the shelf EA 'SparxSystems.Repository.dll'|
 | C# Sparx   | *.exe      | SPARX Environment, no admin rights required   | easy, out of the box, no rights         | only basic types         |
 | Java Sparx | *.jar      | SPARX Environment, no admin rights required   | easy, out of the box, no rights         | only basic types         |
-| C# VS2017  | *.dll      | VS2017, admin rights required to register dll, [[see HybridScriptingDll|https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/HybridScriptingDll]] | IDE, full Script integration, all types | registration, admin right|
-| C# VS2017  | *.exe      | VS2017, no admin rights required, [[see HybridScriptingExe|https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/HybridScriptingExe]]              | IDE, no rights                          | only basic types         |
+| C# VS2017  | *.dll      | VS2017, admin rights required to register dll, [see HybridScriptingDll](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/HybridScriptingDll)  IDE, full Script integration, all types | registration, admin right|
+| C# VS2017  | *.exe      | VS2017, no admin rights required, [see HybridScriptingExe](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/HybridScriptingExe)              | IDE, no rights                          | only basic types         |
 
 Best integration offers implementing C# Scripting as an EA Addin. But it's more effort and needs Administration rights for installation.
 
@@ -132,42 +129,42 @@ Of course, there are other possible good solutions!
 
 An easy way to develop and test is to use LINQPad. The following code shows an example:
 
-````
+````c#
 void Main(string[] args)
 {
-	// process id
-	int pid = 0;
-	//
-	// Use CMD symbol to check whether you're running in the GUI or from the command line, you can do this as follow
-	// see: https://www.linqpad.net/lprun.aspx
+    // process id
+    int pid = 0;
+    //
+    // Use CMD symbol to check whether you're running in the GUI or from the command line, you can do this as follow
+    // see: https://www.linqpad.net/lprun.aspx
 #if CMD
         // run from command line via lprun
-		if (args != null && args.Length > 0)
-		{
-			pid = Int32.Parse(args[0]);
-			"_".Dump($"Run by Batch for process '{pid}'");
-		}
+        if (args != null && args.Length > 0)
+        {
+            pid = Int32.Parse(args[0]);
+            "_".Dump($"Run by Batch for process '{pid}'");
+        }
 #else
-	// run in LINQPad GUI
-	"_".Dump("Run by Dialog");
+    // run in LINQPad GUI
+    "_".Dump("Run by Dialog");
     // Get PID of EA
-	Process processEa = Process.GetProcessesByName("EA").FirstOrDefault();
-	if (processEa == null)
-	{
-		MessageBox.Show("","Can't determine running ea.exe instance!");
-		return;
-	}
-	pid = processEa.Id.Dump("ProcessID");
-	
+    Process processEa = Process.GetProcessesByName("EA").FirstOrDefault();
+    if (processEa == null)
+    {
+        MessageBox.Show("","Can't determine running ea.exe instance!");
+        return;
+    }
+    pid = processEa.Id.Dump("ProcessID");
+
 #endif
-	// run for found EA instance
-	if (pid > 0)
-	{
-		Program p = new Program(pid);
-		EA.Repository rep = p.Repository;
-		rep.ConnectionString.Dump();
-	}
-}
+    // run for found EA instance
+    if (pid > 0)
+    {
+        Program p = new Program(pid);
+        EA.Repository rep = p.Repository;
+        rep.ConnectionString.Dump();
+    }
+ 
 //---------------------------------------------------------
 // Get the Repository from the program ID
 //---------------------------------------------------------
@@ -175,31 +172,30 @@ void Main(string[] args)
 //
 class Program
 {
-	private EA.Repository _repository = null;
-	private int m_ProcessID = 0;
-	// get the EA repository from the progid
-	public Program(int pid)
-	{
-		m_ProcessID = pid;
-		_repository = SparxSystems.Services.GetRepository(m_ProcessID);
-		Trace("Running C# Console Application AppPattern .NET 4.0");
-	}
-	public EA.Repository Repository
-	{
-		get { return _repository;}
-	}
-	public void Trace(string msg)
-	{
-		if (_repository != null)
-		{
-			// Displays the message in the 'Script' tab of Enterprise Architect System Output Window
-			_repository.WriteOutput("Script", msg, 0);
-		}
-		Console.WriteLine(msg);
-	}
+    private EA.Repository _repository = null;
+    private int m_ProcessID = 0;
+    // get the EA repository from the progid
+    public Program(int pid)
+    {
+        m_ProcessID = pid;
+        _repository = SparxSystems.Services.GetRepository(m_ProcessID);
+        Trace("Running C# Console Application AppPattern .NET 4.0");
+    }
+    public EA.Repository Repository
+    {
+        get { return _repository;}
+    }
+    public void Trace(string msg)
+    {
+        if (_repository != null)
+        {
+            // Displays the message in the 'Script' tab of Enterprise Architect System Output Window
+            _repository.WriteOutput("Script", msg, 0);
+        }
+        Console.WriteLine(msg);
+
 }
 ````
-
 
 ### References
 
@@ -209,7 +205,6 @@ class Program
 - [RunCommand.vbs, the wrapper to call C#/Java](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/HybridScriptingExe/vb)
 - [HybridScripting for *.exe (C#, vbscript JAVA+C#)](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/HybridScriptingExe)
 - [HybridScripting for *.dll (C#)](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/HybridScriptingDll)
-
 
 #### Books
 
