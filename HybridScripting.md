@@ -55,7 +55,7 @@ SPARX delivers two files:
 - VB Script
 - JavaScript
 - JScript.
- 
+
 This **without** installing anything or needing Admin rights. 
 
 ### How to use it
@@ -67,12 +67,12 @@ This **without** installing anything or needing Admin rights.
 
 to call your script written in a language supported by SPARX (C#, Java,..). Just one or two lines of code in VB Script. 
 
-** C#**
+#### C#
 
     ' Run ping.exe, pass the parameters ProcessID, par1, par2 and return Standard Output
     result = RunCommand("ping", "par1 ", "par2")
 
-** Java**
+#### Java
 
     ' Run in folder SparxSystems the class RepositoryInterface and pass the parameters
     ' ProcessID, par1, par2 and 
@@ -101,12 +101,12 @@ Have a look on the two SPARX Resources:
 
 Critical for success is to easyly find the files to execute. Some possible solutions are:
 
-** C#**
+#### C#
 
 - Use the Windows Environment variable %PATH% to find the *.exe files you want to use for Hybrid Scripting.
 - EA Local path ID
 
-** Java**
+#### Java
 
 - Make sure the 'java' is find. E.g. use the Windows Environment variable %PATH% to find java.
 - Make sure that EA finds javac (compiler) during the build.
