@@ -125,6 +125,7 @@ Critical for success is to easyly find the files to execute. Some possible solut
 | Java Sparx | *.jar      | SPARX Environment, no admin rights required   | easy, out of the box, no rights         | only basic types         |
 | C# VS2017  | *.dll      | VS2017, admin rights required to register dll, [see HybridScriptingDll](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/HybridScriptingDll)  IDE, full Script integration, all types | registration, admin right|
 | C# VS2017  | *.exe      | VS2017, no admin rights required, [see HybridScriptingExe](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/HybridScriptingExe)              | IDE, no rights                          | only basic types         |
+| C# VS2017  | *.exe      | VS2017, no admin rights required, [see HybridScriptingAdvanced](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/HybridScriptingAdvanced)              | IDE, no rights                          | only basic types         |
 
 Best integration offers implementing C# Scripting as an EA Addin. But it's more effort and needs Administration rights for installation.
 
