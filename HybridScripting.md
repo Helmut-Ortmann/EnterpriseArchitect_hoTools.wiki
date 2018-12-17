@@ -62,7 +62,7 @@ SPARX delivers two files:
 - JavaScript
 - JScript.
 
-This **without** installing anything or needing Admin rights. 
+This **without** installing anything or needing Admin rights.
 
 ### How to use it
 
@@ -127,7 +127,7 @@ Critical for success is to easyly find the files to execute. Some possible solut
 | C# VS2017  | *.exe      | VS2017, no admin rights required, [see HybridScriptingExe](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/HybridScriptingExe)              | IDE, no rights                          | only basic types         |
 | C# VS2017  | *.exe      | VS2017, no admin rights required, [see HybridScriptingAdvanced](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/HybridScriptingAdvanced)              | IDE, no rights                          | only basic types         |
 
-Best integration offers implementing C# Scripting as an EA Addin. But it's more effort and needs Administration rights for installation.
+Best integration offers implementing C# Scripting as an EA Addin. But it's more effort. If you know how you don't need Administration rights for installation.
 
 Of course, there are other possible good solutions!
 
@@ -205,12 +205,20 @@ class Program
 
 ### References
 
+- Code
+  - [C# Script & vbscript launcher](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/HybridScriptingExe)
+  - [C# Script advanced](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/HybridScriptingAdvanced)
 - [SPARX Community: Hybrid Scripting with C# for VB Script](http://community.sparxsystems.com/community-resources/1065-use-c-java-for-your-vb-script)
 - [SPARX Webinar Hybrid Scripting](http://www.sparxsystems.com/resources/webinar/release/ea13/videos/hybrid-scripting.html)
 - [SPARX Tutorial Hybrid Scripting](http://www.sparxsystems.com/resources/user-guides/automation/hybrid-scripting.pdf)
 - [RunCommand.vbs, the wrapper to call C#/Java](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/HybridScriptingExe/vb)
 - [HybridScripting for *.exe (C#, vbscript JAVA+C#)](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/HybridScriptingExe)
 - [HybridScripting for *.dll (C#)](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/tree/master/HybridScriptingDll)
+- [MDG](MDG)
+  - [hoMdgBasic](MdgBasic)
+  - [hoMdgCompilation](MdgCompilation)
+  - [hoMdgHybridScripting](MdgHybridScripting)
+  - [hoModelView](hoModelViewMDG)
 
 #### Books
 

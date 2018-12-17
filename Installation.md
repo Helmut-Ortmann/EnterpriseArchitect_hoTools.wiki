@@ -1,12 +1,13 @@
-## Installation 
+# Installation 
 
-### Requirements
+## Requirements
+
 - Windows
 - .NET 4.5 or greater
 - EA 10.0 or greater (some functions are not supported with EA 9.0, possible Exception)
 - Local administration rights for installation
 
-### Install
+## Install
 
 You can choose a per-user installation to install without admin provileges.
 
@@ -18,13 +19,13 @@ If you chosse advanced you can decide wheter to install per-user (no admin privi
 ![](images/NoAdminInstall1.png)
 ![](images/NoAdminInstall0.png)
 
-#### SPARX EA
+### SPARX EA
+
 - [SPARX: Import MDG Technology to Model](http://sparxsystems.com/enterprise_architect_user_guide/13.0/modeling_tools/importmdgtechnologies.html)
 - [SPARX: Manage MDG Window](http://www.sparxsystems.com/enterprise_architect_user_guide/13.0/modeling_tools/manage_mdg_technologies.html)
-- [SPARX: Manage Add-Ins](http://www.sparxsystems.com/enterprise_architect_user_guide/13.0/automation/addinmanager.html
-)
+- [SPARX: Manage Add-Ins](http://www.sparxsystems.com/enterprise_architect_user_guide/13.0/automation/addinmanager.html)
 
-#### hoModelViewsMDG.xml
+### hoModelViewsMDG.xml
 
 [Features](hoModelViewMDG)
 
@@ -38,26 +39,29 @@ It contains Model Views and Searches for:
 - Diagrams
 - Diagram Types
 
-### Settings
+## Settings
+
 - EA
   - In EA: Extension, Addin Windows is selected
   - In EA: Manage Addins, MDG: hoTools is selected
   - hoToolsRemove.ps1 (deinstall with PowerShell, just for convenience)
 - hoTools Settings
-  - hoTools Tab 
-    * [General](SettingsGeneral)
-    * [LineStyle](Setting-default-Linestyle)
-    * [Toolbar](Settings-for-Toolbars-and-Services)
-    * [Keys](Settings-Global-Keys) 
+  - hoTools Tab
+    - [General](SettingsGeneral)
+    - [LineStyle](Setting-default-Linestyle)
+    - [Toolbar](Settings-for-Toolbars-and-Services)
+    - [Keys](Settings-Global-Keys)
   - SQL and Script Tab
-   * [SQL + Script ](Settings-for-Toolbars-and-Services) 
+    - [SQL + Script](Settings-for-Toolbars-and-Services)
 
   hoTools saves the settings.
 
-### Folders involved
+## Folders involved
+
 It may slightly differ dependent on the Windows release.
 
-#### Application / Software
+### Application / Software
+
 users\<userName>AppData\Local\Apps\hoTools\
 
 | Name                    | Description                                               |
@@ -67,10 +71,10 @@ users\<userName>AppData\Local\Apps\hoTools\
 | [hoModelViewsMDG.xml](hoModelViewMDG)     | MDG: Model Views (Diagram, Example to structure Searches  |
 | [hoToolsBasic.xml](MdgBasic)        | MDG: Basic Searches for hoTools                           |
 | [hoToolsCompilation.xml](MdgCompilation)  | MDG: Compilation of Searches for hoTools                  |
+| [hoToolsHybridScripts.xml](MdgHybridScripts)  | MDG: Hybrid Scripts to easily call Java/C# console applications                  |
 | SQL.zip                 | Some of my searches you may use to see how it works. Copy the content to your defined SQL path in [Settings SQL and Scripts](SettingsSqlAndScript).       |
 
-
-#### Configuration
+### Configuration
 
 users\<userName>AppData\Roaming\Apps\ho\hoTools\..
 
@@ -79,17 +83,15 @@ users\<userName>AppData\Roaming\Apps\ho\hoTools\..
 | user.config       | Current configuration, delete to get the default settings                               |
 | UserSearches.json | Definition of user Searches to easily [find](FindSearch) them, just an easier [access](FindSearch) to your Searches |
 
+### SQL error
 
-
-#### SQL error
 The files are also accessable via hoTools, Help menu.
   
-* %APPDATA%\Sparx Systems\EA\dberror.txt (Last SQL error, deleted before SQL is processed)
-* %APPDATA%\Sparx Systems\EA\hoTools_LastSql.txt (The SQL string send to database)
-* %APPDATA%\Sparx Systems\EA\hoTools_SqlTemplatesAndMacros.txt (hoTools Macros and templates, after first SQL execution)
+- %APPDATA%\Sparx Systems\EA\dberror.txt (Last SQL error, deleted before SQL is processed)
+- %APPDATA%\Sparx Systems\EA\hoTools_LastSql.txt (The SQL string send to database)
+- %APPDATA%\Sparx Systems\EA\hoTools_SqlTemplatesAndMacros.txt (hoTools Macros and templates, after first SQL execution)
 
-
-### References
+## References
 
 - [Edit SQL Search](SqlExternalEdit)
 - [Execute Search](ExecuteSearch)
@@ -102,12 +104,13 @@ The files are also accessable via hoTools, Help menu.
 - [MdgCompilation: Advanced Searches and more](MdgCompilation)
 - [Manage Add-Ins](http://www.sparxsystems.com/enterprise_architect_user_guide/13.0/automation/addinmanager.html)
 - [Develop an EA Add-In installer with WIX](AddInWithoutAdmin)
-- MDG
-  - [SPARX: Import MDG Technology to Model](http://sparxsystems.com/enterprise_architect_user_guide/13.0/modeling_tools/importmdgtechnologies.html)
-  - [SPARX: Manage MDG Technologies](http://sparxsystems.com/enterprise_architect_user_guide/13.0/modeling_tools/manage_mdg_technologies.html)
+- [MDG](MDG)
+  - [hoMdgBasic](MdgBasic)
+  - [hoMdgCompilation](MdgCompilation)
+  - [hoMdgHybridScripting](MdgHybridScripting)
+  - [hoModelView](hoModelViewMDG)
 
-
-#### Books
+### Books
 
 - [Fifty Enterprise Architect tricks, by Peter Doomen](https://leanpub.com/entarch)
 - [Scripting Enterprise Architect, by Thomas Kilian](https://leanpub.com/ScriptingEA)
