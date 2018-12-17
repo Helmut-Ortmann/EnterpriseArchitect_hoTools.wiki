@@ -106,12 +106,12 @@ Have a look on the two SPARX Resources:
 
 Critical for success is to easyly find the files to execute. Some possible solutions are:
 
-#### C#
+#### C# configuration
 
 - Use the Windows Environment variable %PATH% to find the *.exe files you want to use for Hybrid Scripting.
 - EA Local path ID
 
-#### Java
+#### Java configuration
 
 - Make sure the 'java' is find. E.g. use the Windows Environment variable %PATH% to find java.
 - Make sure that EA finds javac (compiler) during the build.
