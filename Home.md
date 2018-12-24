@@ -1,4 +1,5 @@
 ![hoTools compact](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/images/OverviewHoTools.png)
+
 ## Why hoTools?
 
 I like when things run smoothly and easyly, without searching or thinking a lot. An [EA SQL error message](SqlError) with means almost nothing to me was the start. Thinking, searching - ah remember, there was something, a file were I can get this message - just....
@@ -13,7 +14,6 @@ After learning and get experienced with C# I was frustrated with the Scripting L
 It's easy, being frustrated and finding a solution which will enjoy me often. That was the first step to hoTools, a remedy against bothering, searching, pressing a lot of keys and more.
 
 **Besides, I enjoy to automate and make things run smoothly.**
-
 
 ## What is hoTools?
 
@@ -41,8 +41,6 @@ The main features are:
 - [Add-In support, ShapScript & more](addin)
 - [Overview](Overview)  Overview with all features
 
-
-
 ## Installation
 
 - [Installation](Installation)
@@ -53,8 +51,8 @@ The main features are:
 - [Implementation](Implementation)
 
 ## Thanks a lot
-Thanks a lot to [Geert Bellekens](https://bellekens.com). I've got a lot of ideas and code from his great:
 
+Thanks a lot to [Geert Bellekens](https://bellekens.com). I've got a lot of ideas and code from his great:
 
 - Navigator
 - EA-Matic
@@ -62,6 +60,7 @@ Thanks a lot to [Geert Bellekens](https://bellekens.com). I've got a lot of idea
 - Shapescript Library
 
 Thanks a lot to Thomas Kilian, his great e-books about EA and his countless contributions to the EA Forum:
+
 - Inside EA
 - ScriptingEA
 - Shapescript
@@ -112,16 +111,16 @@ Have a look. It's worth the effort!
   - [Export EA *.csv from Clipboard to Excel](Export#clipboard-to-excel)
   - [Update Glossary from *.csv](Import)
 - Settings
-  * [General](SettingsGeneral)
-  * [LineStyle](Settings_Default_Linestyle)
-  * [Toolbar](SettingsForToolbarsAndServices)
-  * [Global Keys](Settings-Global-Keys)
-  * [SQL + Script ](SettingsSqlAndScript) 
+  - [General](SettingsGeneral)
+  - [LineStyle](Settings_Default_Linestyle)
+  - [Toolbar](SettingsForToolbarsAndServices)
+  - [Global Keys](Settings-Global-Keys)
+  - [SQL + Script ](SettingsSqlAndScript)
 - Advanced
   - [LINQPad, Interactive test your Code Snippet, LINQ to SQL](LINQPad), the powerful alternative to SQL (write once use everywhere)
   - [LINQ to SQL](LinqToSql), the powerful alternative to SQL for your [Add-In](AddIn) (write once use everywhere)
   - [AddInSimple the show case to develop yout Add-In](AddinSimple)
   - [Hybrid Scripting](HybridScripting)
 - Insides
-  -  [Installation](Installation)
-  -  [Implementation](Implementation)  
+  - [Installation](Installation)
+  - [Implementation](Implementation)  
