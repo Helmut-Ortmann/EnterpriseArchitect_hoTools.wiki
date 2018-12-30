@@ -6,6 +6,19 @@ For processes like SPICE you need
 - What is traces
 - What isn't trced
 
+## Check sql
+
+- [EXISTS](https://www.w3schools.com/sql/sql_exists.asp)
+- [ANY](https://www.w3schools.com/sql/sql_any_all.asp), true if any of the sub-query values meet the condition
+- [ALL](https://www.w3schools.com/sql/sql_any_all.asp), true if all of the sub-query values meet the condition
+- [JOIN](https://www.w3schools.com/sql/sql_join.asp)
+  - [LEFT JOIN](https://www.w3schools.com/sql/sql_join_left.asp)
+  - [RIGHT JOIN](https://www.w3schools.com/sql/sql_join_right.asp)
+- [Subquery](https://community.modeanalytics.com/sql/tutorial/sql-subqueries/)
+- Functions
+  - [ACCESS](https://www.w3schools.com/sql/sql_ref_msaccess.asp)
+- [UNION](https://www.w3schools.com/sql/sql_union.asp)
+
 ## Combine Multiple columns
 
 ```sql
