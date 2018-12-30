@@ -1,10 +1,10 @@
 # Metric
 
-For processes like SPICE you need
+For processes like SPICE and Functional Safety you need
 
 - Metrics
-- What is traces
-- What isn't trced
+  - Amount what is traced
+  - Amount what isn't traced
 
 ## Check sql
 
