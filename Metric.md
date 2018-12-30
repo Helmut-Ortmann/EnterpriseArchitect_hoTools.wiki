@@ -137,7 +137,7 @@ group by p.Name,pASIL.Value
 order by 1,2
 ```
 
-![ModelView](images/MetricsModelView.png)
+![ModelView](images/MetricModelView.png)
 
 ### Edit the View
 
@@ -148,5 +148,5 @@ With Context Menu, Edit List View you have powerfull list functions:
 - Choose column
 - Navigate to  Browser/Diagram
 
-![ModelView](images/MetricsModelViewEditModelView.png)
-![ModelView](images/MetricsModelViewEdit.png)
+![ModelView](images/MetricModelViewEditListView.png)
+![ModelView](images/MetricModelViewEdit.png)
