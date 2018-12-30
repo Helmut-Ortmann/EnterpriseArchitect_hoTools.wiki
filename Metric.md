@@ -13,9 +13,9 @@ Beneath you see some mechanism to accomplish metrics and visualisations. Always 
 
 - Diagrams are powerful to communicate understanding
 - Tables and Matrixes are powerful to find and analyse
-- [Charts](Chart) help you get the big picture
+- [Charts](Charts) help you get the big picture
 - [Excel & Co](#Excel) suits you well for advanced requirements
-- Scripts and advanced analyse-tools like [LinqPad](https://www.linqpad.net/) help you to dig deep in the data
+- [Scripts](https://github.com/Helmut-Ortmann/EnterpriseArchitect_ScriptDotNet) and advanced analyse-tools like [LinqPad](https://www.linqpad.net/) help you to dig deep in the data
 
 ## Check sql
 
