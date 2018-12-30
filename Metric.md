@@ -76,7 +76,7 @@ Order by 1
 
 ## Package, Tagged Value
 
-You have to use a LEFT JOIN for Tagged values because of possible NULL Values
+You have to use a LEFT JOIN for Tagged Values because of possible NULL values
 
 ```sql
 select o.ea_guid AS CLASSGUID , o.object_type AS CLASSTYPE, 
