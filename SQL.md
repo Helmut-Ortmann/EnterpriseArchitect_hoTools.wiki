@@ -29,13 +29,13 @@ Note: hoTools also supports [LINQPad (not part of hoTools)](LinqPad) and [LINQ t
 
 Find and run arbitrary [Search](EaSearch).
 
-![](images/ToolbarSearch1.png)
+![Find Search](images/ToolbarSearch1.png)
 
 ### SQL Editor
 
 Own SQL Editor to support advanced features like macros and templates.
 
-![](http://i.imgur.com/X5k9J44.png)
+![SQL Editor](http://i.imgur.com/X5k9J44.png)
 
 hoTools SQL has the Search features I have missed in daily project work. There are  [Macros](EaSqlMacros) I missed in EA, [Templates](EaSqlTemplates) to start from, [tabbed editing](#tab-editing) to quickly switch between SQLs and of course all the benefits of using files and using my beloved [SQL Editor](SqlExternalEdit).
 
@@ -44,7 +44,7 @@ It's integrated in [hoTools](hoTools) so you can:
 - Execute SQL from freely definable [Global Keys](Settings-Global-Keys)
 - Execute SQL from [Toolbar](Toolbar)
 - Execute SQL by [Quick Search](QuickSearch)
-- Find SQL by [Auto Complete](FindSearch#autocomplete), [Fuzzy Find](FindSearch#find-search) or just typing the SQL name 
+- Find SQL by [Auto Complete](FindSearch#autocomplete), [Fuzzy Find](FindSearch#find-search) or just typing the SQL name
 - [Get SQL error](SqlError)
 
 Part of [installation](Installation) is a sql.zip file with a lot of example scripts. You can start with these or with elaborate [SQL Templates](EaSqlTemplates).
@@ -79,7 +79,7 @@ If you like to combine the SQL like query language with the flexibility of a com
 - Recent files
 - [Comments](#comments)
 - DB specific as you know from EA
-- [Wild cards](WildCards) transformation to current used database ('*','%','_','?','#WC#') 
+- [Wild cards](WildCards) transformation to current used database ('*','%','_','?','#WC#')
 - [Export csv in Clipboard to Excel](Export)
 - [Export to Excel](Export)
 - Keys
@@ -89,14 +89,14 @@ If you like to combine the SQL like query language with the flexibility of a com
   - CTRL+SHIFT+S  Store all
 - [Help, SQL Error](SqlError)
   - Show last error
-  - Show SQL as send to EA 
+  - Show SQL as send to EA
 - You may edit it outside EA with your favorite Editor (change monitoring)
 
 ## Tab Editing
 
 Tabbed Editor. You may also use this as a separated EA Window (see [SQL Settings](SettingsSqlAndScript))
 
-![](http://i.imgur.com/X5k9J44.png)
+![tab Editing](http://i.imgur.com/X5k9J44.png)
 
 ## Run SQL Query
 
@@ -109,7 +109,7 @@ Enter your &lt;Search Term&gt;, here 'XX', and
   - CTRL+R (Run)
 - The results you show in the EA Model Search Window  
 
-![](http://i.imgur.com/wHKZ961.png)
+![Run SQL Query](http://i.imgur.com/wHKZ961.png)
 
 ## Comment
 
@@ -124,15 +124,14 @@ Enter your &lt;Search Term&gt;, here 'XX', and
 Almost every input field has a detailed Tooltip. Just hover the Mouse over the field of entry.
 For most tasks, you don't need any Documentation or [WiKi](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki).
 
-![](images/SqlToolTipAdvanced.png) 
+![Tool Tips](images/SqlToolTipAdvanced.png)
 
 ## Settings
 
 see also: [Settings SQL](SettingsSqlAndScript)
 
-![](images/SettingsQueryAndScript.png) 
+![Settings](images/SettingsQueryAndScript.png)
 
- 
 ## References
 
 - [Edit SQL with External Editor](SqlExternalEdit)
@@ -145,6 +144,7 @@ see also: [Settings SQL](SettingsSqlAndScript)
 - [LINQPad (not part of hoTools)](LinqPad)
 - [LINQ to SQL)](LinqToSql)
 - [Macros to link to EA](EaSqlMacros)
+- [Metrics](Metric)
 - [Settings SQL](SettingsSqlAndScript)
 - [SQL Macros](EaSqlMacros)
 - [SQL](SQL)
