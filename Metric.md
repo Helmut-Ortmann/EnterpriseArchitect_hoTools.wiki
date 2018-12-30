@@ -76,18 +76,18 @@ Order by 1
 
 ## Package, Tagged Value
 
-You have to use a LEFT JOIN for Tagged Values because of possible NULL values
+You have to use a LEFT JOIN for Tagged Values because of possible NULL values.
 
 ```sql
-select o.ea_guid AS CLASSGUID , o.object_type AS CLASSTYPE, 
+select o.ea_guid AS CLASSGUID , o.object_type AS CLASSTYPE,
     p.Name as [Package], o.name As [Requirement],  
-    Left(o.Note,100) As [Description], 
+    Left(o.Note,100) As [Description],
     pASIL.Value  As ASIL
 from (t_object o
 inner join t_package p on o.Package_id = p.Package_id)
 left join t_objectproperties pASIL on pASIL.object_id = o.object_id
 
-where 
+where
 o.object_type = "Requirement"
 order by 3, 4, 6
 ````
