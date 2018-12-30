@@ -51,6 +51,7 @@
   * [Export to Excel](Export)
   * [Find Search](FindSearch)
   * [Macros](EaSqlMacros)
+  * [Metrics](Metric)
   * [Tab Editing](SQL#tab-editing)
   * [Templates](EaSqlTemplates)
   * [Show last SQL error](SqlError)
