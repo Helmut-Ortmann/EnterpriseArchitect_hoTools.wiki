@@ -116,3 +116,37 @@ order by 1,2
 ````
 
 ![Tagged Values](images/MetricsGroupBy.png)
+
+## Use Model View
+
+### SQL
+
+```sql
+select
+    p.Name as [Package],
+    pASIL.Value As ASIL,
+    count(2) As Count
+from (t_object o
+inner join t_package p on o.Package_id = p.Package_id)
+left join t_objectproperties pASIL on pASIL.object_id = o.object_id
+
+where
+o.object_type = "Requirement"
+
+group by p.Name,pASIL.Value
+order by 1,2
+```
+
+![ModelView](images/MetricsModelView.png)
+
+### Edit the View
+
+With Context Menu, Edit List View you have powerfull list functions:
+
+- Filter
+- Sort
+- Choose column
+- Navigate to  Browser/Diagram
+
+![ModelView](images/MetricsModelViewEditModelView.png)
+![ModelView](images/MetricsModelViewEdit.png)
