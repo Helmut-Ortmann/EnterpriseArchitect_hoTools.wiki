@@ -118,7 +118,7 @@
   * [SQL](SQL)
     * [External Editor](sqlExternalEdit)
     * [Export to Excel](Export)
-    * [Metrics](Metrics)
+    * [Metrics](Metric)
     * [SQL Macros](EaSqlMacros)
     * [SQL Templates](EaSqlTemplates)
     * [SQL Error](SqlError)
