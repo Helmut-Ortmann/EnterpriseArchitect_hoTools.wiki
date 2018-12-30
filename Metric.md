@@ -7,8 +7,19 @@ For processes like SPICE and Functional Safety you need
   - Amount what isn't traced
   - [Charts](#Charts)
   - [Analyze with Excel & Co](#Excel)
+- Tables and Matrixes
+
+Beneath you see some mechanism to accomplish metrics and visualisations. Always keep in mind:
+
+- Diagrams are powerful to communicate understanding
+- Tables and Matrixes are powerful to find and analyse
+- [Charts](Chart) help you get the big picture
+- [Excel & Co](#Excel) suits you well for advanced requirements
+- Scripts and advanced analyse-tools like [LinqPad](https://www.linqpad.net/) help you to dig deep in the data
 
 ## Check sql
+
+SQL is your basic tool to accomplish this. Here you find some useful references.
 
 - [EXISTS](https://www.w3schools.com/sql/sql_exists.asp)
 - [ANY](https://www.w3schools.com/sql/sql_any_all.asp), true if any of the sub-query values meet the condition
@@ -204,3 +215,6 @@ You can export Searches to Excel & Co for further analysis.
 - [EA Charts](https://sparxsystems.com/enterprise_architect_user_guide/14.0/model_publishing/charts.html)
 - [EA Charts pdf](https://www.sparxsystems.com/resources/user-guides/publish/charts.pdf)
 - [hoTools Export to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
+- [LinqQPad](https://www.linqpad.net/)
+- [Why LINQ beats SQL](https://www.linqpad.net/WhyLINQBeatsSQL.aspx)
+- [Scripting with .NET, C#, VB, F#, C++, Java](https://github.com/Helmut-Ortmann/EnterpriseArchitect_ScriptDotNet)
