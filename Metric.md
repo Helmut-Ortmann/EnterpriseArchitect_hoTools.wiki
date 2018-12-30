@@ -11,6 +11,7 @@ For processes like SPICE and Functional Safety you need
 - [EXISTS](https://www.w3schools.com/sql/sql_exists.asp)
 - [ANY](https://www.w3schools.com/sql/sql_any_all.asp), true if any of the sub-query values meet the condition
 - [ALL](https://www.w3schools.com/sql/sql_any_all.asp), true if all of the sub-query values meet the condition
+- [Group by](https://www.w3schools.com/sql/sql_groupby.asp)
 - [JOIN](https://www.w3schools.com/sql/sql_join.asp)
   - [LEFT JOIN](https://www.w3schools.com/sql/sql_join_left.asp)
   - [RIGHT JOIN](https://www.w3schools.com/sql/sql_join_right.asp)
@@ -93,3 +94,25 @@ order by 3, 4, 6
 ````
 
 ![Tagged Values](images/MetricsTaggedValues.png)
+
+## GROUP BY
+
+Use the column number, here count(2), instead of count(pASIL.Value), to also count NULL values of the ASIL level.
+
+```sql
+select
+    p.Name as [Package],
+    pASIL.Value As ASIL,
+    count(2) As Count
+from (t_object o
+inner join t_package p on o.Package_id = p.Package_id)
+left join t_objectproperties pASIL on pASIL.object_id = o.object_id
+
+where
+o.object_type = "Requirement"
+
+group by p.Name,pASIL.Value
+order by 1,2
+````
+
+![Tagged Values](images/MetricsGroupBy.png)
