@@ -73,3 +73,23 @@ Order by 1
 ```
 
 ![Multiple Rows and Comumns](images/MetricsMultipleRowsAndColumns.png)
+
+## Package, Tagged Value
+
+You have to use a LEFT JOIN for Tagged values because of possible NULL Values
+
+```sql
+select o.ea_guid AS CLASSGUID , o.object_type AS CLASSTYPE, 
+    p.Name as [Package], o.name As [Requirement],  
+    Left(o.Note,100) As [Description], 
+    pASIL.Value  As ASIL
+from (t_object o
+inner join t_package p on o.Package_id = p.Package_id)
+left join t_objectproperties pASIL on pASIL.object_id = o.object_id
+
+where 
+o.object_type = "Requirement"
+order by 3, 4, 6
+````
+
+![Tagged Values](images/MetricsTaggedValues.png)
