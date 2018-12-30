@@ -5,8 +5,8 @@ For processes like SPICE and Functional Safety you need
 - Metrics
   - Amount what is traced
   - Amount what isn't traced
-  - Charts
-  - Analyze with Excel & Co.
+  - [Charts](#Charts)
+  - [Analyze with Excel & Co](#Excel-&-Co)
 
 ## Check sql
 
@@ -153,13 +153,13 @@ With Context Menu, Edit List View you have powerfull list functions:
 ![ModelView](images/MetricModelViewEditListView.png)
 ![ModelView](images/MetricModelViewEdit.png)
 
-## Consider Charts
+## Charts
 
 ![Different Visualisations](images/MetricsCharts.png)
 
 ### Bar
 
-![Different Visualisations](MetricStandardChartBar.png)
+![Different Visualisations](images/MetricStandardChartBar.png)
 
 ```sql
 select    pASIL.Value As [Series],
@@ -174,7 +174,7 @@ o.object_type = "Requirement"
 
 ### Pie
 
-![Different Visualisations](MetricStandardChartPie.png)
+![Different Visualisations](images/MetricStandardChartPie.png)
 
 ```sql
 select    pASIL.Value As [Series]
@@ -188,7 +188,7 @@ o.object_type = "Requirement"
 
 ## Excel & Co
 
-You can export Searches to Excel & Co. for further analysis. 
+You can export Searches to Excel & Co. for further analysis.
 
 ### EA Standard
 
