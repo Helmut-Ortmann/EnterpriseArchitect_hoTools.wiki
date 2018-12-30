@@ -5,6 +5,8 @@ For processes like SPICE and Functional Safety you need
 - Metrics
   - Amount what is traced
   - Amount what isn't traced
+  - Charts
+  - Analyze with Excel & Co.
 
 ## Check sql
 
@@ -150,3 +152,55 @@ With Context Menu, Edit List View you have powerfull list functions:
 
 ![ModelView](images/MetricModelViewEditListView.png)
 ![ModelView](images/MetricModelViewEdit.png)
+
+## Consider Charts
+
+![Different Visualisations](images/MetricsCharts.png)
+
+### Bar
+
+![Different Visualisations](MetricStandardChartBar.png)
+
+```sql
+select    pASIL.Value As [Series],
+    p.Name As [GroupName]
+from (t_object o
+inner join t_package p on o.Package_id = p.Package_id)
+left join t_objectproperties pASIL on pASIL.object_id = o.object_id
+
+where
+o.object_type = "Requirement"
+```
+
+### Pie
+
+![Different Visualisations](MetricStandardChartPie.png)
+
+```sql
+select    pASIL.Value As [Series]
+from (t_object o
+inner join t_package p on o.Package_id = p.Package_id)
+left join t_objectproperties pASIL on pASIL.object_id = o.object_id
+
+where
+o.object_type = "Requirement"
+```
+
+## Excel & Co
+
+You can export Searches to Excel & Co. for further analysis. 
+
+### EA Standard
+
+1. Run the SQL Query with EA
+2. Export to CSV or use the Clipboard
+
+### hoTools
+
+[hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools) allows you to run Queries to Excel, [Export to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export).
+
+## References
+
+- [EA Charts](https://sparxsystems.com/enterprise_architect_user_guide/14.0/model_publishing/charts.html)
+- [EA Charts pdf](https://www.sparxsystems.com/resources/user-guides/publish/charts.pdf)
+- [hoTools Export to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
