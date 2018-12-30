@@ -6,7 +6,7 @@ For processes like SPICE and Functional Safety you need
   - Amount what is traced
   - Amount what isn't traced
   - [Charts](#Charts)
-  - [Analyze with Excel & Co](#Excel-&-Co)
+  - [Analyze with Excel & Co](#Excel)
 
 ## Check sql
 
@@ -186,9 +186,9 @@ where
 o.object_type = "Requirement"
 ```
 
-## Excel & Co
+## Excel
 
-You can export Searches to Excel & Co. for further analysis.
+You can export Searches to Excel & Co for further analysis.
 
 ### EA Standard
 
