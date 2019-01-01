@@ -3,11 +3,29 @@
 For processes like SPICE and Functional Safety you need
 
 - Metrics
-  - Amount what is traced
-  - Amount what isn't traced
+  - Amount what is traced, verified
+  - Amount what isn't traced, implemented
   - [Charts](#Charts)
-  - [Analyze with Excel & Co](#Excel)
+  - Dig deep into the unknown
 - Tables and Matrixes
+  - Filter
+  - Find
+  - Group
+- Analysis
+  - [Analyze with Excel & Co](#Excel)
+  - Write Scripts
+  - Use ad-hoc tools like
+    - SQL, [a tutorial](https://www.w3schools.com/sql/)
+    - [LinqQPad](https://www.linqpad.net/)
+
+This page shows you with the focus on metrics:
+
+- SQL
+- Visualization in EA
+
+The Examples you find at GitHub, [ScriptDotNet.eap](https://github.com/Helmut-Ortmann/EnterpriseArchitect_ScriptDotNet/blob/master/ScriptDotNet.eap)
+
+## Mechanismn
 
 Beneath you see some mechanism to accomplish metrics and visualisations. Always keep in mind:
 
@@ -210,11 +228,30 @@ You can export Searches to Excel & Co for further analysis.
 
 [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools) allows you to run Queries to Excel, [Export to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export).
 
+## Remember
+
+- [Insert related Elements in Diagram](https://sparxsystems.com/enterprise_architect_user_guide/14.0/modeling_tools/insertrelatedelements.html)
+- [Heat Maps](https://www.sparxsystems.com.au/enterprise_architect_user_guide/14.0/model_publishing/heat_maps.html)
+- [Model Views](https://sparxsystems.com/enterprise_architect_user_guide/14.0/model_navigation/model_views.html)
+- [Relationship Matrix](https://sparxsystems.com/enterprise_architect_user_guide/14.0/model_navigation/elementrelationshipmatrix.html)
+- [Relationship Window](https://sparxsystems.com/enterprise_architect_user_guide/14.0/model_navigation/linktab.html) CTRL+Shift+2
+- [Traceability Window](https://sparxsystems.com/enterprise_architect_user_guide/14.0/model_navigation/hierarchy.html) CTRL+Shift+4
+
+## Glossary
+
+| Term | Description  |
+| ---  | ------------ |
+| Heat Map | A heat map uses a warm-to-cool color spectrum to quickly show you important things.A heat map is a two-dimensional representation of data in which values are represented by colors. A simple heat map provides an immediate visual summary of information. More elaborate heat maps allow the viewer to understand complex data sets. A powerful tool to intuively understand complex data |
+
 ## References
 
 - [EA Charts](https://sparxsystems.com/enterprise_architect_user_guide/14.0/model_publishing/charts.html)
 - [EA Charts pdf](https://www.sparxsystems.com/resources/user-guides/publish/charts.pdf)
+- [EA Enhanced Reporting](https://sparxsystems.com/resources/demos/reporting/webinar-20121219-enhanced-reporting.html)
+- [EA Tools for Traceability](https://sparxsystems.com/resources/demos/traceabilitytools/traceability.htm)
+- [EA Relationship Matrix Row & Column Highlights](https://www.youtube.com/watch?v=tQkvkvejSao)
 - [hoTools Export to Excel](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Export)
 - [LinqPad](https://www.linqpad.net/)
-- [Why LINQ beats SQL](https://www.linqpad.net/WhyLINQBeatsSQL.aspx)
 - [Scripting with .NET, C#, VB, F#, C++, Java](https://github.com/Helmut-Ortmann/EnterpriseArchitect_ScriptDotNet)
+- [SQL Tutorial](https://www.w3schools.com/sql/)
+- [Why LINQ beats SQL](https://www.linqpad.net/WhyLINQBeatsSQL.aspx)
