@@ -6,14 +6,14 @@ For processes like SPICE and Functional Safety you need
   - Amount what is traced, verified
   - Amount what isn't traced, implemented
   - [Charts](#Charts)
-  - Dig deep into the unknown
 - Tables and Matrixes
   - Filter
   - Find
   - Group
 - Analysis
   - [Analyze with Excel & Co](#Excel)
-  - Write Scripts
+  - [Write Scripts](https://github.com/Helmut-Ortmann/EnterpriseArchitect_ScriptDotNet)
+  - Dig deep into the unknown
   - Use ad-hoc tools like
     - SQL, [a tutorial](https://www.w3schools.com/sql/)
     - [LinqQPad](https://www.linqpad.net/)
