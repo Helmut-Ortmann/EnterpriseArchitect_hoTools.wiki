@@ -45,6 +45,7 @@ The main features are:
 
 - [Installation](Installation)
 - [WIX installer to install without admin privileges](AddinWithoutAdmin)
+- [x64 AddIn](x64)
 
 ## Implementation
 
@@ -123,4 +124,5 @@ Have a look. It's worth the effort!
   - [Hybrid Scripting](HybridScripting)
 - Insides
   - [Installation](Installation)
+  - [x64](x64)
   - [Implementation](Implementation)  
