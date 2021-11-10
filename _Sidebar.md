@@ -75,6 +75,7 @@
   * [Add Note/Constraint](AddNoteOrConstraint)
   * [Bulk change Element](BulkEaItemChange)
   * [Change Author](ChangeAuthor)
+  * [EA16](EA16)
   * [Execute Search](ExecuteSearch)
   * [Export to Excel](Export)
   * [Create Activity from Operation](CreateActivityFromOperation)
@@ -130,3 +131,4 @@
 * [Tips & Tricks](tips&tricks)
 * [Update Hyperlinks in Notes](UpdateHyperlinksInNotes)
 * [Update Activity Parameter](UpdateParameter)
+* [x64](x64)
